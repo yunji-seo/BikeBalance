@@ -1,0 +1,10 @@
+{
+  "snapshot": "2026-10-24",
+  "issue_utc": "2026-10-24T17:53:54Z",
+  "training_start": "2026-08-03T00:00:00-04:00",
+  "training_end": "2026-09-28T00:00:00-04:00",
+  "model_available_at": "2026-10-06T00:00:00-04:00",
+  "horizon_minutes": 60,
+  "replications": 1000,
+  "seed": 1125
+}

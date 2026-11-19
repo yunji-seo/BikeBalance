@@ -1,0 +1,8 @@
+{
+  "demand_recipe": "demand_scenario.json",
+  "optimization_window_stop": "2026-09-01T00:00:00-04:00",
+  "movement_budgets": [12, 20],
+  "max_iterations": 30,
+  "max_evaluations": 10000,
+  "routing_time_limit": 2.0
+}

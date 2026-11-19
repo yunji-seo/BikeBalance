@@ -1,0 +1,19 @@
+station_id,name,directory_lat,directory_lon,municipality,station_type
+0208190e-851c-417d-8bc7-1b218db97fbf,Main Street/Albany Street/Technology Square,42.362902,-71.091567,Cambridge,classic
+13918b3b-9ac5-4968-a74d-e40dd3bc952e,Galileo Galilei Way at Main Street,42.363004,-71.089740,Cambridge,classic
+2241260819676115550,Center Plaza,42.364275,-71.087730,Cambridge,classic
+533620e8-00ff-494a-b288-bd67602bc98e,MIT Hayward St at Amherst St,42.360859,-71.085519,Cambridge,classic
+70f20fcb-8e63-4015-9007-b97c525ab0a9,Harvard St at Greene-Rose Heritage Park,42.365994,-71.095222,Cambridge,classic
+986068c4-d11a-465a-b8d0-bd0960c57f51,Mass Ave/Lafayette Square,42.363565,-71.100442,Cambridge,classic
+ce55d1b1-4267-40a9-ad44-5eab888ce18a,Broadway at Kittie Knox Bike Path,42.364127,-71.087386,Cambridge,classic
+dd05a440-f881-410c-a071-864da11c634a,Ames St at Broadway,42.363693,-71.087567,Cambridge,classic
+f1cafe36-f800-41f6-b74d-73953cb6394c,MIT Carleton St at Amherst St,42.360542,-71.086698,Cambridge,classic
+f6df6c1a-064f-428a-951c-2069a081b9df,Mass Ave at Albany St,42.361358,-71.096703,Cambridge,classic
+f83493c0-0de8-11e7-991c-3863bb43a7d0,MIT at Mass Ave / Amherst St,42.358306,-71.093272,Cambridge,classic
+f8349824-0de8-11e7-991c-3863bb43a7d0,Lafayette Square at Mass Ave / Main St / Columbia St,42.363465,-71.100573,Cambridge,classic
+f8349de4-0de8-11e7-991c-3863bb43a7d0,MIT Stata Center at Vassar St / Main St,42.362131,-71.091156,Cambridge,classic
+f834a7d1-0de8-11e7-991c-3863bb43a7d0,One Kendall Square at Hampshire St / Portland St,42.366277,-71.091690,Cambridge,classic
+f834b99d-0de8-11e7-991c-3863bb43a7d0,Ames St at Main St,42.362500,-71.088220,Cambridge,classic
+f83513a7-0de8-11e7-991c-3863bb43a7d0,University Park,42.362648,-71.100061,Cambridge,classic
+f835141c-0de8-11e7-991c-3863bb43a7d0,MIT Pacific St at Purrington St,42.359573,-71.101295,Cambridge,classic
+f8351e42-0de8-11e7-991c-3863bb43a7d0,Kendall T,42.362428,-71.084955,Cambridge,classic

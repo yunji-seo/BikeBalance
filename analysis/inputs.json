@@ -1,0 +1,32 @@
+{
+  "202608-bluebikes-tripdata.zip": {
+    "url": "https://s3.amazonaws.com/hubway-data/202608-bluebikes-tripdata.zip",
+    "bytes": 22461227,
+    "sha256": "bbefb7b2d77bcd9ccaad50d1228a7226ab434c19006357a415a86f5b2dc18c23"
+  },
+  "202608-blue-bikes-stats.parquet": {
+    "url": "https://data.citybik.es/dumps/by-network/2026/202608-blue-bikes-stats.parquet",
+    "bytes": 12878141,
+    "sha256": "d41d90aff52b34fac10f2701bc5fb8b2969d14344ad725de178e885c7fbd8ba4"
+  },
+  "202609-bluebikes-tripdata.csv": {
+    "url": "https://s3.amazonaws.com/hubway-data/202609-bluebikes-tripdata.csv",
+    "bytes": 132839377,
+    "sha256": "291694b1c66e62eeafa6f458a7188e5f3b5aaa8f035b68e9d8702fde6fc71ce3"
+  },
+  "202609-blue-bikes-stats.parquet": {
+    "url": "https://data.citybik.es/dumps/by-network/2026/202609-blue-bikes-stats.parquet",
+    "bytes": 12011774,
+    "sha256": "ff56afea64f34ad96451649c25823f881d5be01b3c33225d26f933dff6627221"
+  },
+  "weather.csv": {
+    "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?network=MA_ASOS&station=BOS&data=tmpf&data=sknt&data=p01i&year1=2026&month1=8&day1=1&year2=2026&month2=10&day2=1&tz=Etc%2FUTC&format=onlycomma&missing=M&trace=T&report_type=3",
+    "bytes": 53782,
+    "sha256": "680cd461a1ee12a3511cb24979ecc7666728344d43ee82cf7529d68f8ba72c4f"
+  },
+  "cambridge-check.json": {
+    "url": "https://data.cambridgema.gov/resource/bdjh-g8un.json?%24select=start_station_id%2Ccount%28%2A%29+as+rides&%24where=started_at+%3E%3D+%272026-09-14T00%3A00%3A00%27+AND+started_at+%3C+%272026-09-15T00%3A00%3A00%27+AND+start_station_location%3D%27Cambridge%27&%24group=start_station_id&%24order=start_station_id&%24limit=5000",
+    "bytes": 4338,
+    "sha256": "a3308832c4e81195c170b6a7f94300993e5d7630431fe0bbacad4d53a8ac927b"
+  }
+}

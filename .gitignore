@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Private preparation and local runtime files
+midpoint/
+*.log
+.env
+.env.*
+.streamlit/secrets.toml

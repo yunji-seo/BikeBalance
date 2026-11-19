@@ -1,0 +1,3145 @@
+{
+  "scenario": {
+    "demand_recipe": "demand_scenario.json",
+    "optimization_window_stop": "2026-09-01T00:00:00-04:00",
+    "movement_budgets": [
+      12,
+      20
+    ],
+    "max_iterations": 30,
+    "max_evaluations": 10000,
+    "routing_time_limit": 2.0
+  },
+  "issue_utc": "2026-10-24T17:53:54Z",
+  "optimization_windows": [
+    "2026-08-08T17:53:54+00:00",
+    "2026-08-09T17:53:54+00:00",
+    "2026-08-15T17:53:54+00:00",
+    "2026-08-16T17:53:54+00:00",
+    "2026-08-22T17:53:54+00:00",
+    "2026-08-23T17:53:54+00:00",
+    "2026-08-29T17:53:54+00:00",
+    "2026-08-30T17:53:54+00:00"
+  ],
+  "evaluation_windows": [
+    "2026-09-05T17:53:54+00:00",
+    "2026-09-06T17:53:54+00:00",
+    "2026-09-12T17:53:54+00:00",
+    "2026-09-13T17:53:54+00:00",
+    "2026-09-19T17:53:54+00:00",
+    "2026-09-20T17:53:54+00:00",
+    "2026-09-26T17:53:54+00:00",
+    "2026-09-27T17:53:54+00:00"
+  ],
+  "station_names": {
+    "0208190e-851c-417d-8bc7-1b218db97fbf": "Main Street/Albany Street/Technology Square",
+    "13918b3b-9ac5-4968-a74d-e40dd3bc952e": "Galileo Galilei Way at Main Street",
+    "2241260819676115550": "Center Plaza",
+    "533620e8-00ff-494a-b288-bd67602bc98e": "MIT Hayward St at Amherst St",
+    "70f20fcb-8e63-4015-9007-b97c525ab0a9": "Harvard St at Greene-Rose Heritage Park",
+    "986068c4-d11a-465a-b8d0-bd0960c57f51": "Mass Ave/Lafayette Square",
+    "ce55d1b1-4267-40a9-ad44-5eab888ce18a": "Broadway at Kittie Knox Bike Path",
+    "dd05a440-f881-410c-a071-864da11c634a": "Ames St at Broadway",
+    "f1cafe36-f800-41f6-b74d-73953cb6394c": "MIT Carleton St at Amherst St",
+    "f6df6c1a-064f-428a-951c-2069a081b9df": "Mass Ave at Albany St",
+    "f83493c0-0de8-11e7-991c-3863bb43a7d0": "MIT at Mass Ave / Amherst St",
+    "f8349824-0de8-11e7-991c-3863bb43a7d0": "Lafayette Square at Mass Ave / Main St / Columbia St",
+    "f8349de4-0de8-11e7-991c-3863bb43a7d0": "MIT Stata Center at Vassar St / Main St",
+    "f834a7d1-0de8-11e7-991c-3863bb43a7d0": "One Kendall Square at Hampshire St / Portland St",
+    "f834b99d-0de8-11e7-991c-3863bb43a7d0": "Ames St at Main St",
+    "f83513a7-0de8-11e7-991c-3863bb43a7d0": "University Park",
+    "f835141c-0de8-11e7-991c-3863bb43a7d0": "MIT Pacific St at Purrington St",
+    "f8351e42-0de8-11e7-991c-3863bb43a7d0": "Kendall T"
+  },
+  "initial_station_data": {
+    "0208190e-851c-417d-8bc7-1b218db97fbf": {
+      "available_bikes": 2,
+      "usable_capacity": 23,
+      "default_target": 11
+    },
+    "13918b3b-9ac5-4968-a74d-e40dd3bc952e": {
+      "available_bikes": 10,
+      "usable_capacity": 19,
+      "default_target": 9
+    },
+    "2241260819676115550": {
+      "available_bikes": 0,
+      "usable_capacity": 25,
+      "default_target": 12
+    },
+    "533620e8-00ff-494a-b288-bd67602bc98e": {
+      "available_bikes": 14,
+      "usable_capacity": 27,
+      "default_target": 13
+    },
+    "70f20fcb-8e63-4015-9007-b97c525ab0a9": {
+      "available_bikes": 3,
+      "usable_capacity": 18,
+      "default_target": 9
+    },
+    "986068c4-d11a-465a-b8d0-bd0960c57f51": {
+      "available_bikes": 9,
+      "usable_capacity": 13,
+      "default_target": 6
+    },
+    "ce55d1b1-4267-40a9-ad44-5eab888ce18a": {
+      "available_bikes": 5,
+      "usable_capacity": 23,
+      "default_target": 11
+    },
+    "dd05a440-f881-410c-a071-864da11c634a": {
+      "available_bikes": 7,
+      "usable_capacity": 18,
+      "default_target": 9
+    },
+    "f1cafe36-f800-41f6-b74d-73953cb6394c": {
+      "available_bikes": 9,
+      "usable_capacity": 26,
+      "default_target": 13
+    },
+    "f6df6c1a-064f-428a-951c-2069a081b9df": {
+      "available_bikes": 11,
+      "usable_capacity": 18,
+      "default_target": 9
+    },
+    "f83493c0-0de8-11e7-991c-3863bb43a7d0": {
+      "available_bikes": 14,
+      "usable_capacity": 29,
+      "default_target": 14
+    },
+    "f8349824-0de8-11e7-991c-3863bb43a7d0": {
+      "available_bikes": 3,
+      "usable_capacity": 14,
+      "default_target": 7
+    },
+    "f8349de4-0de8-11e7-991c-3863bb43a7d0": {
+      "available_bikes": 21,
+      "usable_capacity": 35,
+      "default_target": 17
+    },
+    "f834a7d1-0de8-11e7-991c-3863bb43a7d0": {
+      "available_bikes": 2,
+      "usable_capacity": 18,
+      "default_target": 9
+    },
+    "f834b99d-0de8-11e7-991c-3863bb43a7d0": {
+      "available_bikes": 9,
+      "usable_capacity": 19,
+      "default_target": 9
+    },
+    "f83513a7-0de8-11e7-991c-3863bb43a7d0": {
+      "available_bikes": 1,
+      "usable_capacity": 17,
+      "default_target": 8
+    },
+    "f835141c-0de8-11e7-991c-3863bb43a7d0": {
+      "available_bikes": 1,
+      "usable_capacity": 18,
+      "default_target": 9
+    },
+    "f8351e42-0de8-11e7-991c-3863bb43a7d0": {
+      "available_bikes": 14,
+      "usable_capacity": 23,
+      "default_target": 11
+    }
+  },
+  "small_examples": {
+    "service_improves": {
+      "No Action": {
+        "bikes_moved": 0,
+        "bike_km": 0.0,
+        "transfers": [],
+        "post_rebalancing_inventory": {
+          "A": 1,
+          "B": 1
+        },
+        "optimization": {
+          "unmet_pickups": 1.0,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.0,
+          "expected_stations_ever_empty": 1.0,
+          "expected_stations_ever_full": 0.0,
+          "per_station": {
+            "A": {
+              "unmet_pickups": 1.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.0
+            },
+            "B": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 1.0
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 1,
+              "unmet_returns": 0
+            }
+          ]
+        },
+        "evaluation": {
+          "unmet_pickups": 1.0,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.0,
+          "expected_stations_ever_empty": 1.0,
+          "expected_stations_ever_full": 0.0,
+          "per_station": {
+            "A": {
+              "unmet_pickups": 1.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.0
+            },
+            "B": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 1.0
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 1,
+              "unmet_returns": 0
+            }
+          ]
+        }
+      },
+      "Inventory MILP": {
+        "bikes_moved": 0,
+        "bike_km": 0.0,
+        "transfers": [],
+        "post_rebalancing_inventory": {
+          "A": 1,
+          "B": 1
+        },
+        "optimization": {
+          "unmet_pickups": 1.0,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.0,
+          "expected_stations_ever_empty": 1.0,
+          "expected_stations_ever_full": 0.0,
+          "per_station": {
+            "A": {
+              "unmet_pickups": 1.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.0
+            },
+            "B": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 1.0
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 1,
+              "unmet_returns": 0
+            }
+          ]
+        },
+        "evaluation": {
+          "unmet_pickups": 1.0,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.0,
+          "expected_stations_ever_empty": 1.0,
+          "expected_stations_ever_full": 0.0,
+          "per_station": {
+            "A": {
+              "unmet_pickups": 1.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.0
+            },
+            "B": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 1.0
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 1,
+              "unmet_returns": 0
+            }
+          ]
+        }
+      },
+      "Demand-aware": {
+        "bikes_moved": 1,
+        "bike_km": 1.111949,
+        "transfers": [
+          {
+            "origin": "B",
+            "destination": "A",
+            "bikes": 1
+          }
+        ],
+        "post_rebalancing_inventory": {
+          "A": 2,
+          "B": 0
+        },
+        "optimization": {
+          "unmet_pickups": 0.0,
+          "unmet_returns": 0.0,
+          "unmet_total": 0.0,
+          "expected_stations_ever_empty": 2.0,
+          "expected_stations_ever_full": 1.0,
+          "per_station": {
+            "A": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 1.0,
+              "remaining": 0.0
+            },
+            "B": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.0
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            }
+          ]
+        },
+        "evaluation": {
+          "unmet_pickups": 0.0,
+          "unmet_returns": 0.0,
+          "unmet_total": 0.0,
+          "expected_stations_ever_empty": 2.0,
+          "expected_stations_ever_full": 1.0,
+          "per_station": {
+            "A": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 1.0,
+              "remaining": 0.0
+            },
+            "B": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.0
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            }
+          ]
+        }
+      }
+    },
+    "inventory_equally_effective": {
+      "No Action": {
+        "bikes_moved": 0,
+        "bike_km": 0.0,
+        "transfers": [],
+        "post_rebalancing_inventory": {
+          "A": 0,
+          "B": 2
+        },
+        "optimization": {
+          "unmet_pickups": 1.0,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.0,
+          "expected_stations_ever_empty": 1.0,
+          "expected_stations_ever_full": 1.0,
+          "per_station": {
+            "A": {
+              "unmet_pickups": 1.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.0
+            },
+            "B": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 1.0,
+              "remaining": 2.0
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 1,
+              "unmet_returns": 0
+            }
+          ]
+        },
+        "evaluation": {
+          "unmet_pickups": 1.0,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.0,
+          "expected_stations_ever_empty": 1.0,
+          "expected_stations_ever_full": 1.0,
+          "per_station": {
+            "A": {
+              "unmet_pickups": 1.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.0
+            },
+            "B": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 1.0,
+              "remaining": 2.0
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 1,
+              "unmet_returns": 0
+            }
+          ]
+        }
+      },
+      "Inventory MILP": {
+        "bikes_moved": 1,
+        "bike_km": 1.111949,
+        "transfers": [
+          {
+            "origin": "B",
+            "destination": "A",
+            "bikes": 1
+          }
+        ],
+        "post_rebalancing_inventory": {
+          "A": 1,
+          "B": 1
+        },
+        "optimization": {
+          "unmet_pickups": 0.0,
+          "unmet_returns": 0.0,
+          "unmet_total": 0.0,
+          "expected_stations_ever_empty": 1.0,
+          "expected_stations_ever_full": 0.0,
+          "per_station": {
+            "A": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.0
+            },
+            "B": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 1.0
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            }
+          ]
+        },
+        "evaluation": {
+          "unmet_pickups": 0.0,
+          "unmet_returns": 0.0,
+          "unmet_total": 0.0,
+          "expected_stations_ever_empty": 1.0,
+          "expected_stations_ever_full": 0.0,
+          "per_station": {
+            "A": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.0
+            },
+            "B": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 1.0
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            }
+          ]
+        }
+      },
+      "Demand-aware": {
+        "bikes_moved": 1,
+        "bike_km": 1.111949,
+        "transfers": [
+          {
+            "origin": "B",
+            "destination": "A",
+            "bikes": 1
+          }
+        ],
+        "post_rebalancing_inventory": {
+          "A": 1,
+          "B": 1
+        },
+        "optimization": {
+          "unmet_pickups": 0.0,
+          "unmet_returns": 0.0,
+          "unmet_total": 0.0,
+          "expected_stations_ever_empty": 1.0,
+          "expected_stations_ever_full": 0.0,
+          "per_station": {
+            "A": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.0
+            },
+            "B": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 1.0
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            }
+          ]
+        },
+        "evaluation": {
+          "unmet_pickups": 0.0,
+          "unmet_returns": 0.0,
+          "unmet_total": 0.0,
+          "expected_stations_ever_empty": 1.0,
+          "expected_stations_ever_full": 0.0,
+          "per_station": {
+            "A": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.0
+            },
+            "B": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 1.0
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            }
+          ]
+        }
+      }
+    },
+    "linked_return": {
+      "No Action": {
+        "bikes_moved": 0,
+        "bike_km": 0.0,
+        "transfers": [],
+        "post_rebalancing_inventory": {
+          "A": 0,
+          "B": 2
+        },
+        "optimization": {
+          "unmet_pickups": 1.0,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.0,
+          "expected_stations_ever_empty": 1.0,
+          "expected_stations_ever_full": 1.0,
+          "per_station": {
+            "A": {
+              "unmet_pickups": 1.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.0
+            },
+            "B": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 1.0,
+              "remaining": 2.0
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 1,
+              "unmet_returns": 0
+            }
+          ]
+        },
+        "evaluation": {
+          "unmet_pickups": 1.0,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.0,
+          "expected_stations_ever_empty": 1.0,
+          "expected_stations_ever_full": 1.0,
+          "per_station": {
+            "A": {
+              "unmet_pickups": 1.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.0
+            },
+            "B": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 1.0,
+              "remaining": 2.0
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 1,
+              "unmet_returns": 0
+            }
+          ]
+        }
+      },
+      "Inventory MILP": {
+        "bikes_moved": 1,
+        "bike_km": 1.111949,
+        "transfers": [
+          {
+            "origin": "B",
+            "destination": "A",
+            "bikes": 1
+          }
+        ],
+        "post_rebalancing_inventory": {
+          "A": 1,
+          "B": 1
+        },
+        "optimization": {
+          "unmet_pickups": 0.0,
+          "unmet_returns": 0.0,
+          "unmet_total": 0.0,
+          "expected_stations_ever_empty": 1.0,
+          "expected_stations_ever_full": 1.0,
+          "per_station": {
+            "A": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.0
+            },
+            "B": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 1.0,
+              "remaining": 2.0
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            }
+          ]
+        },
+        "evaluation": {
+          "unmet_pickups": 0.0,
+          "unmet_returns": 0.0,
+          "unmet_total": 0.0,
+          "expected_stations_ever_empty": 1.0,
+          "expected_stations_ever_full": 1.0,
+          "per_station": {
+            "A": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.0
+            },
+            "B": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 1.0,
+              "remaining": 2.0
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            }
+          ]
+        }
+      },
+      "Demand-aware": {
+        "bikes_moved": 1,
+        "bike_km": 1.111949,
+        "transfers": [
+          {
+            "origin": "B",
+            "destination": "A",
+            "bikes": 1
+          }
+        ],
+        "post_rebalancing_inventory": {
+          "A": 1,
+          "B": 1
+        },
+        "optimization": {
+          "unmet_pickups": 0.0,
+          "unmet_returns": 0.0,
+          "unmet_total": 0.0,
+          "expected_stations_ever_empty": 1.0,
+          "expected_stations_ever_full": 1.0,
+          "per_station": {
+            "A": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.0
+            },
+            "B": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 1.0,
+              "remaining": 2.0
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            }
+          ]
+        },
+        "evaluation": {
+          "unmet_pickups": 0.0,
+          "unmet_returns": 0.0,
+          "unmet_total": 0.0,
+          "expected_stations_ever_empty": 1.0,
+          "expected_stations_ever_full": 1.0,
+          "per_station": {
+            "A": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.0
+            },
+            "B": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 1.0,
+              "remaining": 2.0
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "budgets": {
+    "12": {
+      "No Action": {
+        "bikes_moved": 0,
+        "bike_km": 0.0,
+        "transfers": [],
+        "post_rebalancing_inventory": {
+          "0208190e-851c-417d-8bc7-1b218db97fbf": 2,
+          "13918b3b-9ac5-4968-a74d-e40dd3bc952e": 10,
+          "2241260819676115550": 0,
+          "533620e8-00ff-494a-b288-bd67602bc98e": 14,
+          "70f20fcb-8e63-4015-9007-b97c525ab0a9": 3,
+          "986068c4-d11a-465a-b8d0-bd0960c57f51": 9,
+          "ce55d1b1-4267-40a9-ad44-5eab888ce18a": 5,
+          "dd05a440-f881-410c-a071-864da11c634a": 7,
+          "f1cafe36-f800-41f6-b74d-73953cb6394c": 9,
+          "f6df6c1a-064f-428a-951c-2069a081b9df": 11,
+          "f83493c0-0de8-11e7-991c-3863bb43a7d0": 14,
+          "f8349824-0de8-11e7-991c-3863bb43a7d0": 3,
+          "f8349de4-0de8-11e7-991c-3863bb43a7d0": 21,
+          "f834a7d1-0de8-11e7-991c-3863bb43a7d0": 2,
+          "f834b99d-0de8-11e7-991c-3863bb43a7d0": 9,
+          "f83513a7-0de8-11e7-991c-3863bb43a7d0": 1,
+          "f835141c-0de8-11e7-991c-3863bb43a7d0": 1,
+          "f8351e42-0de8-11e7-991c-3863bb43a7d0": 14
+        },
+        "optimization": {
+          "unmet_pickups": 5.25,
+          "unmet_returns": 0.875,
+          "unmet_total": 6.125,
+          "expected_stations_ever_empty": 3.875,
+          "expected_stations_ever_full": 0.5,
+          "per_station": {
+            "0208190e-851c-417d-8bc7-1b218db97fbf": {
+              "unmet_pickups": 0.375,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.5,
+              "p_ever_full": 0.0,
+              "remaining": 2.875
+            },
+            "13918b3b-9ac5-4968-a74d-e40dd3bc952e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 10.75
+            },
+            "2241260819676115550": {
+              "unmet_pickups": 0.125,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.125
+            },
+            "533620e8-00ff-494a-b288-bd67602bc98e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 14.875
+            },
+            "70f20fcb-8e63-4015-9007-b97c525ab0a9": {
+              "unmet_pickups": 0.375,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 3.375
+            },
+            "986068c4-d11a-465a-b8d0-bd0960c57f51": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.75,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.25,
+              "remaining": 7.875
+            },
+            "ce55d1b1-4267-40a9-ad44-5eab888ce18a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 6.125
+            },
+            "dd05a440-f881-410c-a071-864da11c634a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 7.125
+            },
+            "f1cafe36-f800-41f6-b74d-73953cb6394c": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 9.125
+            },
+            "f6df6c1a-064f-428a-951c-2069a081b9df": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 9.125
+            },
+            "f83493c0-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 16.75
+            },
+            "f8349824-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.25,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.25,
+              "p_ever_full": 0.0,
+              "remaining": 2.875
+            },
+            "f8349de4-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 22.75
+            },
+            "f834a7d1-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.75,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.375,
+              "p_ever_full": 0.0,
+              "remaining": 4.0
+            },
+            "f834b99d-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.125,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.125,
+              "remaining": 10.125
+            },
+            "f83513a7-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.75,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.75,
+              "p_ever_full": 0.0,
+              "remaining": 1.375
+            },
+            "f835141c-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 2.625,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.875,
+              "p_ever_full": 0.0,
+              "remaining": 2.0
+            },
+            "f8351e42-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.125,
+              "remaining": 16.125
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 5,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 3,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 14,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 13,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 2,
+              "unmet_returns": 5
+            },
+            {
+              "unmet_pickups": 1,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 2
+            },
+            {
+              "unmet_pickups": 4,
+              "unmet_returns": 0
+            }
+          ]
+        },
+        "evaluation": {
+          "unmet_pickups": 2.5,
+          "unmet_returns": 0.25,
+          "unmet_total": 2.75,
+          "expected_stations_ever_empty": 3.375,
+          "expected_stations_ever_full": 0.25,
+          "per_station": {
+            "0208190e-851c-417d-8bc7-1b218db97fbf": {
+              "unmet_pickups": 0.5,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.375,
+              "p_ever_full": 0.0,
+              "remaining": 1.75
+            },
+            "13918b3b-9ac5-4968-a74d-e40dd3bc952e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 10.25
+            },
+            "2241260819676115550": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.0
+            },
+            "533620e8-00ff-494a-b288-bd67602bc98e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 13.5
+            },
+            "70f20fcb-8e63-4015-9007-b97c525ab0a9": {
+              "unmet_pickups": 0.25,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 2.75
+            },
+            "986068c4-d11a-465a-b8d0-bd0960c57f51": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.25,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.25,
+              "remaining": 7.875
+            },
+            "ce55d1b1-4267-40a9-ad44-5eab888ce18a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 5.75
+            },
+            "dd05a440-f881-410c-a071-864da11c634a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 8.25
+            },
+            "f1cafe36-f800-41f6-b74d-73953cb6394c": {
+              "unmet_pickups": 0.25,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 7.0
+            },
+            "f6df6c1a-064f-428a-951c-2069a081b9df": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 8.875
+            },
+            "f83493c0-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.375,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 11.0
+            },
+            "f8349824-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.25,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.25,
+              "p_ever_full": 0.0,
+              "remaining": 2.375
+            },
+            "f8349de4-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 21.125
+            },
+            "f834a7d1-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.375,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.25,
+              "p_ever_full": 0.0,
+              "remaining": 2.75
+            },
+            "f834b99d-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 7.875
+            },
+            "f83513a7-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.5,
+              "p_ever_full": 0.0,
+              "remaining": 0.625
+            },
+            "f835141c-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.5,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.625,
+              "p_ever_full": 0.0,
+              "remaining": 1.375
+            },
+            "f8351e42-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 14.5
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 6,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 2,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 4,
+              "unmet_returns": 1
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 6,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 1
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 2,
+              "unmet_returns": 0
+            }
+          ]
+        },
+        "status": "fixed_plan",
+        "message": "Feasible reference",
+        "planning_seconds": 0.0
+      },
+      "Inventory MILP": {
+        "bikes_moved": 12,
+        "bike_km": 1.430439,
+        "transfers": [
+          {
+            "origin": "13918b3b-9ac5-4968-a74d-e40dd3bc952e",
+            "destination": "0208190e-851c-417d-8bc7-1b218db97fbf",
+            "bikes": 1
+          },
+          {
+            "origin": "533620e8-00ff-494a-b288-bd67602bc98e",
+            "destination": "f1cafe36-f800-41f6-b74d-73953cb6394c",
+            "bikes": 1
+          },
+          {
+            "origin": "986068c4-d11a-465a-b8d0-bd0960c57f51",
+            "destination": "f8349824-0de8-11e7-991c-3863bb43a7d0",
+            "bikes": 3
+          },
+          {
+            "origin": "f8349de4-0de8-11e7-991c-3863bb43a7d0",
+            "destination": "0208190e-851c-417d-8bc7-1b218db97fbf",
+            "bikes": 4
+          },
+          {
+            "origin": "f8351e42-0de8-11e7-991c-3863bb43a7d0",
+            "destination": "f1cafe36-f800-41f6-b74d-73953cb6394c",
+            "bikes": 3
+          }
+        ],
+        "post_rebalancing_inventory": {
+          "0208190e-851c-417d-8bc7-1b218db97fbf": 7,
+          "13918b3b-9ac5-4968-a74d-e40dd3bc952e": 9,
+          "2241260819676115550": 0,
+          "533620e8-00ff-494a-b288-bd67602bc98e": 13,
+          "70f20fcb-8e63-4015-9007-b97c525ab0a9": 3,
+          "986068c4-d11a-465a-b8d0-bd0960c57f51": 6,
+          "ce55d1b1-4267-40a9-ad44-5eab888ce18a": 5,
+          "dd05a440-f881-410c-a071-864da11c634a": 7,
+          "f1cafe36-f800-41f6-b74d-73953cb6394c": 13,
+          "f6df6c1a-064f-428a-951c-2069a081b9df": 11,
+          "f83493c0-0de8-11e7-991c-3863bb43a7d0": 14,
+          "f8349824-0de8-11e7-991c-3863bb43a7d0": 6,
+          "f8349de4-0de8-11e7-991c-3863bb43a7d0": 17,
+          "f834a7d1-0de8-11e7-991c-3863bb43a7d0": 2,
+          "f834b99d-0de8-11e7-991c-3863bb43a7d0": 9,
+          "f83513a7-0de8-11e7-991c-3863bb43a7d0": 1,
+          "f835141c-0de8-11e7-991c-3863bb43a7d0": 1,
+          "f8351e42-0de8-11e7-991c-3863bb43a7d0": 11
+        },
+        "optimization": {
+          "unmet_pickups": 4.625,
+          "unmet_returns": 0.375,
+          "unmet_total": 5.0,
+          "expected_stations_ever_empty": 3.25,
+          "expected_stations_ever_full": 0.25,
+          "per_station": {
+            "0208190e-851c-417d-8bc7-1b218db97fbf": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 7.5
+            },
+            "13918b3b-9ac5-4968-a74d-e40dd3bc952e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 9.75
+            },
+            "2241260819676115550": {
+              "unmet_pickups": 0.125,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.125
+            },
+            "533620e8-00ff-494a-b288-bd67602bc98e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 13.875
+            },
+            "70f20fcb-8e63-4015-9007-b97c525ab0a9": {
+              "unmet_pickups": 0.375,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 3.375
+            },
+            "986068c4-d11a-465a-b8d0-bd0960c57f51": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.25,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.125,
+              "remaining": 5.375
+            },
+            "ce55d1b1-4267-40a9-ad44-5eab888ce18a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 6.125
+            },
+            "dd05a440-f881-410c-a071-864da11c634a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 7.125
+            },
+            "f1cafe36-f800-41f6-b74d-73953cb6394c": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 13.25
+            },
+            "f6df6c1a-064f-428a-951c-2069a081b9df": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 9.125
+            },
+            "f83493c0-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 16.75
+            },
+            "f8349824-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 5.625
+            },
+            "f8349de4-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 18.75
+            },
+            "f834a7d1-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.75,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.375,
+              "p_ever_full": 0.0,
+              "remaining": 4.0
+            },
+            "f834b99d-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.125,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.125,
+              "remaining": 10.125
+            },
+            "f83513a7-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.75,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.75,
+              "p_ever_full": 0.0,
+              "remaining": 1.375
+            },
+            "f835141c-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 2.625,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.875,
+              "p_ever_full": 0.0,
+              "remaining": 2.0
+            },
+            "f8351e42-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 13.125
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 4,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 3,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 11,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 13,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 2,
+              "unmet_returns": 2
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 1
+            },
+            {
+              "unmet_pickups": 4,
+              "unmet_returns": 0
+            }
+          ]
+        },
+        "evaluation": {
+          "unmet_pickups": 1.5,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.5,
+          "expected_stations_ever_empty": 2.75,
+          "expected_stations_ever_full": 0.0,
+          "per_station": {
+            "0208190e-851c-417d-8bc7-1b218db97fbf": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 6.25
+            },
+            "13918b3b-9ac5-4968-a74d-e40dd3bc952e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 9.25
+            },
+            "2241260819676115550": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.0
+            },
+            "533620e8-00ff-494a-b288-bd67602bc98e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 12.5
+            },
+            "70f20fcb-8e63-4015-9007-b97c525ab0a9": {
+              "unmet_pickups": 0.25,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 2.75
+            },
+            "986068c4-d11a-465a-b8d0-bd0960c57f51": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 5.125
+            },
+            "ce55d1b1-4267-40a9-ad44-5eab888ce18a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 5.75
+            },
+            "dd05a440-f881-410c-a071-864da11c634a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 8.25
+            },
+            "f1cafe36-f800-41f6-b74d-73953cb6394c": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 10.75
+            },
+            "f6df6c1a-064f-428a-951c-2069a081b9df": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 8.875
+            },
+            "f83493c0-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.375,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 11.0
+            },
+            "f8349824-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 5.125
+            },
+            "f8349de4-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 17.25
+            },
+            "f834a7d1-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.375,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.25,
+              "p_ever_full": 0.0,
+              "remaining": 2.75
+            },
+            "f834b99d-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 7.875
+            },
+            "f83513a7-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.5,
+              "p_ever_full": 0.0,
+              "remaining": 0.625
+            },
+            "f835141c-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.5,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.625,
+              "p_ever_full": 0.0,
+              "remaining": 1.375
+            },
+            "f8351e42-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 11.5
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 4,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 2,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 4,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 2,
+              "unmet_returns": 0
+            }
+          ]
+        },
+        "status": "inventory_optimal",
+        "message": "Certified balance and distance for the original target model",
+        "planning_seconds": 0.0058
+      },
+      "Demand-aware": {
+        "bikes_moved": 12,
+        "bike_km": 3.322451,
+        "transfers": [
+          {
+            "origin": "13918b3b-9ac5-4968-a74d-e40dd3bc952e",
+            "destination": "f834a7d1-0de8-11e7-991c-3863bb43a7d0",
+            "bikes": 1
+          },
+          {
+            "origin": "986068c4-d11a-465a-b8d0-bd0960c57f51",
+            "destination": "f8349824-0de8-11e7-991c-3863bb43a7d0",
+            "bikes": 2
+          },
+          {
+            "origin": "986068c4-d11a-465a-b8d0-bd0960c57f51",
+            "destination": "f83513a7-0de8-11e7-991c-3863bb43a7d0",
+            "bikes": 1
+          },
+          {
+            "origin": "986068c4-d11a-465a-b8d0-bd0960c57f51",
+            "destination": "f835141c-0de8-11e7-991c-3863bb43a7d0",
+            "bikes": 1
+          },
+          {
+            "origin": "ce55d1b1-4267-40a9-ad44-5eab888ce18a",
+            "destination": "2241260819676115550",
+            "bikes": 1
+          },
+          {
+            "origin": "f6df6c1a-064f-428a-951c-2069a081b9df",
+            "destination": "f835141c-0de8-11e7-991c-3863bb43a7d0",
+            "bikes": 4
+          },
+          {
+            "origin": "f8349de4-0de8-11e7-991c-3863bb43a7d0",
+            "destination": "0208190e-851c-417d-8bc7-1b218db97fbf",
+            "bikes": 1
+          },
+          {
+            "origin": "f834b99d-0de8-11e7-991c-3863bb43a7d0",
+            "destination": "f834a7d1-0de8-11e7-991c-3863bb43a7d0",
+            "bikes": 1
+          }
+        ],
+        "post_rebalancing_inventory": {
+          "0208190e-851c-417d-8bc7-1b218db97fbf": 3,
+          "13918b3b-9ac5-4968-a74d-e40dd3bc952e": 9,
+          "2241260819676115550": 1,
+          "533620e8-00ff-494a-b288-bd67602bc98e": 14,
+          "70f20fcb-8e63-4015-9007-b97c525ab0a9": 3,
+          "986068c4-d11a-465a-b8d0-bd0960c57f51": 5,
+          "ce55d1b1-4267-40a9-ad44-5eab888ce18a": 4,
+          "dd05a440-f881-410c-a071-864da11c634a": 7,
+          "f1cafe36-f800-41f6-b74d-73953cb6394c": 9,
+          "f6df6c1a-064f-428a-951c-2069a081b9df": 7,
+          "f83493c0-0de8-11e7-991c-3863bb43a7d0": 14,
+          "f8349824-0de8-11e7-991c-3863bb43a7d0": 5,
+          "f8349de4-0de8-11e7-991c-3863bb43a7d0": 20,
+          "f834a7d1-0de8-11e7-991c-3863bb43a7d0": 4,
+          "f834b99d-0de8-11e7-991c-3863bb43a7d0": 8,
+          "f83513a7-0de8-11e7-991c-3863bb43a7d0": 2,
+          "f835141c-0de8-11e7-991c-3863bb43a7d0": 6,
+          "f8351e42-0de8-11e7-991c-3863bb43a7d0": 14
+        },
+        "optimization": {
+          "unmet_pickups": 1.5,
+          "unmet_returns": 0.125,
+          "unmet_total": 1.625,
+          "expected_stations_ever_empty": 2.0,
+          "expected_stations_ever_full": 0.25,
+          "per_station": {
+            "0208190e-851c-417d-8bc7-1b218db97fbf": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.375,
+              "p_ever_full": 0.0,
+              "remaining": 3.5
+            },
+            "13918b3b-9ac5-4968-a74d-e40dd3bc952e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 9.75
+            },
+            "2241260819676115550": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 1.0
+            },
+            "533620e8-00ff-494a-b288-bd67602bc98e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 15.0
+            },
+            "70f20fcb-8e63-4015-9007-b97c525ab0a9": {
+              "unmet_pickups": 0.375,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 3.375
+            },
+            "986068c4-d11a-465a-b8d0-bd0960c57f51": {
+              "unmet_pickups": 0.125,
+              "unmet_returns": 0.125,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.125,
+              "remaining": 4.625
+            },
+            "ce55d1b1-4267-40a9-ad44-5eab888ce18a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 5.125
+            },
+            "dd05a440-f881-410c-a071-864da11c634a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 7.25
+            },
+            "f1cafe36-f800-41f6-b74d-73953cb6394c": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 9.25
+            },
+            "f6df6c1a-064f-428a-951c-2069a081b9df": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 5.25
+            },
+            "f83493c0-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 16.75
+            },
+            "f8349824-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 4.625
+            },
+            "f8349de4-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 21.875
+            },
+            "f834a7d1-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.25,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.25,
+              "p_ever_full": 0.0,
+              "remaining": 5.5
+            },
+            "f834b99d-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.125,
+              "remaining": 9.625
+            },
+            "f83513a7-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.25,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.5,
+              "p_ever_full": 0.0,
+              "remaining": 1.875
+            },
+            "f835141c-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.5,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.25,
+              "p_ever_full": 0.0,
+              "remaining": 5.125
+            },
+            "f8351e42-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 16.0
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 2,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 1,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 4,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 5,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 1
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            }
+          ]
+        },
+        "evaluation": {
+          "unmet_pickups": 1.25,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.25,
+          "expected_stations_ever_empty": 1.25,
+          "expected_stations_ever_full": 0.0,
+          "per_station": {
+            "0208190e-851c-417d-8bc7-1b218db97fbf": {
+              "unmet_pickups": 0.125,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.25,
+              "p_ever_full": 0.0,
+              "remaining": 2.5
+            },
+            "13918b3b-9ac5-4968-a74d-e40dd3bc952e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 9.25
+            },
+            "2241260819676115550": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 1.0
+            },
+            "533620e8-00ff-494a-b288-bd67602bc98e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 13.5
+            },
+            "70f20fcb-8e63-4015-9007-b97c525ab0a9": {
+              "unmet_pickups": 0.25,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 2.75
+            },
+            "986068c4-d11a-465a-b8d0-bd0960c57f51": {
+              "unmet_pickups": 0.125,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.25,
+              "p_ever_full": 0.0,
+              "remaining": 4.25
+            },
+            "ce55d1b1-4267-40a9-ad44-5eab888ce18a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 4.75
+            },
+            "dd05a440-f881-410c-a071-864da11c634a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 8.375
+            },
+            "f1cafe36-f800-41f6-b74d-73953cb6394c": {
+              "unmet_pickups": 0.25,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 7.125
+            },
+            "f6df6c1a-064f-428a-951c-2069a081b9df": {
+              "unmet_pickups": 0.125,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 5.0
+            },
+            "f83493c0-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.375,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 11.125
+            },
+            "f8349824-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 4.125
+            },
+            "f8349de4-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 20.25
+            },
+            "f834a7d1-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 4.375
+            },
+            "f834b99d-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 6.875
+            },
+            "f83513a7-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 1.625
+            },
+            "f835141c-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 5.875
+            },
+            "f8351e42-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 14.5
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 3,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 2,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 5,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            }
+          ]
+        },
+        "status": "local_optimum",
+        "message": "no improving feasible one-bike inventory exchange",
+        "planning_seconds": 14.5498,
+        "search": {
+          "iterations": 17,
+          "inventories_evaluated": 2245,
+          "routing_calls": 405,
+          "global_optimal": false
+        }
+      }
+    },
+    "20": {
+      "No Action": {
+        "bikes_moved": 0,
+        "bike_km": 0.0,
+        "transfers": [],
+        "post_rebalancing_inventory": {
+          "0208190e-851c-417d-8bc7-1b218db97fbf": 2,
+          "13918b3b-9ac5-4968-a74d-e40dd3bc952e": 10,
+          "2241260819676115550": 0,
+          "533620e8-00ff-494a-b288-bd67602bc98e": 14,
+          "70f20fcb-8e63-4015-9007-b97c525ab0a9": 3,
+          "986068c4-d11a-465a-b8d0-bd0960c57f51": 9,
+          "ce55d1b1-4267-40a9-ad44-5eab888ce18a": 5,
+          "dd05a440-f881-410c-a071-864da11c634a": 7,
+          "f1cafe36-f800-41f6-b74d-73953cb6394c": 9,
+          "f6df6c1a-064f-428a-951c-2069a081b9df": 11,
+          "f83493c0-0de8-11e7-991c-3863bb43a7d0": 14,
+          "f8349824-0de8-11e7-991c-3863bb43a7d0": 3,
+          "f8349de4-0de8-11e7-991c-3863bb43a7d0": 21,
+          "f834a7d1-0de8-11e7-991c-3863bb43a7d0": 2,
+          "f834b99d-0de8-11e7-991c-3863bb43a7d0": 9,
+          "f83513a7-0de8-11e7-991c-3863bb43a7d0": 1,
+          "f835141c-0de8-11e7-991c-3863bb43a7d0": 1,
+          "f8351e42-0de8-11e7-991c-3863bb43a7d0": 14
+        },
+        "optimization": {
+          "unmet_pickups": 5.25,
+          "unmet_returns": 0.875,
+          "unmet_total": 6.125,
+          "expected_stations_ever_empty": 3.875,
+          "expected_stations_ever_full": 0.5,
+          "per_station": {
+            "0208190e-851c-417d-8bc7-1b218db97fbf": {
+              "unmet_pickups": 0.375,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.5,
+              "p_ever_full": 0.0,
+              "remaining": 2.875
+            },
+            "13918b3b-9ac5-4968-a74d-e40dd3bc952e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 10.75
+            },
+            "2241260819676115550": {
+              "unmet_pickups": 0.125,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.125
+            },
+            "533620e8-00ff-494a-b288-bd67602bc98e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 14.875
+            },
+            "70f20fcb-8e63-4015-9007-b97c525ab0a9": {
+              "unmet_pickups": 0.375,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 3.375
+            },
+            "986068c4-d11a-465a-b8d0-bd0960c57f51": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.75,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.25,
+              "remaining": 7.875
+            },
+            "ce55d1b1-4267-40a9-ad44-5eab888ce18a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 6.125
+            },
+            "dd05a440-f881-410c-a071-864da11c634a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 7.125
+            },
+            "f1cafe36-f800-41f6-b74d-73953cb6394c": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 9.125
+            },
+            "f6df6c1a-064f-428a-951c-2069a081b9df": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 9.125
+            },
+            "f83493c0-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 16.75
+            },
+            "f8349824-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.25,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.25,
+              "p_ever_full": 0.0,
+              "remaining": 2.875
+            },
+            "f8349de4-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 22.75
+            },
+            "f834a7d1-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.75,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.375,
+              "p_ever_full": 0.0,
+              "remaining": 4.0
+            },
+            "f834b99d-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.125,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.125,
+              "remaining": 10.125
+            },
+            "f83513a7-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.75,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.75,
+              "p_ever_full": 0.0,
+              "remaining": 1.375
+            },
+            "f835141c-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 2.625,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.875,
+              "p_ever_full": 0.0,
+              "remaining": 2.0
+            },
+            "f8351e42-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.125,
+              "remaining": 16.125
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 5,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 3,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 14,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 13,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 2,
+              "unmet_returns": 5
+            },
+            {
+              "unmet_pickups": 1,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 2
+            },
+            {
+              "unmet_pickups": 4,
+              "unmet_returns": 0
+            }
+          ]
+        },
+        "evaluation": {
+          "unmet_pickups": 2.5,
+          "unmet_returns": 0.25,
+          "unmet_total": 2.75,
+          "expected_stations_ever_empty": 3.375,
+          "expected_stations_ever_full": 0.25,
+          "per_station": {
+            "0208190e-851c-417d-8bc7-1b218db97fbf": {
+              "unmet_pickups": 0.5,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.375,
+              "p_ever_full": 0.0,
+              "remaining": 1.75
+            },
+            "13918b3b-9ac5-4968-a74d-e40dd3bc952e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 10.25
+            },
+            "2241260819676115550": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.0
+            },
+            "533620e8-00ff-494a-b288-bd67602bc98e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 13.5
+            },
+            "70f20fcb-8e63-4015-9007-b97c525ab0a9": {
+              "unmet_pickups": 0.25,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 2.75
+            },
+            "986068c4-d11a-465a-b8d0-bd0960c57f51": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.25,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.25,
+              "remaining": 7.875
+            },
+            "ce55d1b1-4267-40a9-ad44-5eab888ce18a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 5.75
+            },
+            "dd05a440-f881-410c-a071-864da11c634a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 8.25
+            },
+            "f1cafe36-f800-41f6-b74d-73953cb6394c": {
+              "unmet_pickups": 0.25,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 7.0
+            },
+            "f6df6c1a-064f-428a-951c-2069a081b9df": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 8.875
+            },
+            "f83493c0-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.375,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 11.0
+            },
+            "f8349824-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.25,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.25,
+              "p_ever_full": 0.0,
+              "remaining": 2.375
+            },
+            "f8349de4-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 21.125
+            },
+            "f834a7d1-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.375,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.25,
+              "p_ever_full": 0.0,
+              "remaining": 2.75
+            },
+            "f834b99d-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 7.875
+            },
+            "f83513a7-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.5,
+              "p_ever_full": 0.0,
+              "remaining": 0.625
+            },
+            "f835141c-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.5,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.625,
+              "p_ever_full": 0.0,
+              "remaining": 1.375
+            },
+            "f8351e42-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 14.5
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 6,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 2,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 4,
+              "unmet_returns": 1
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 6,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 1
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 2,
+              "unmet_returns": 0
+            }
+          ]
+        },
+        "status": "fixed_plan",
+        "message": "Feasible reference",
+        "planning_seconds": 0.0
+      },
+      "Inventory MILP": {
+        "bikes_moved": 14,
+        "bike_km": 2.052329,
+        "transfers": [
+          {
+            "origin": "13918b3b-9ac5-4968-a74d-e40dd3bc952e",
+            "destination": "0208190e-851c-417d-8bc7-1b218db97fbf",
+            "bikes": 1
+          },
+          {
+            "origin": "533620e8-00ff-494a-b288-bd67602bc98e",
+            "destination": "f1cafe36-f800-41f6-b74d-73953cb6394c",
+            "bikes": 1
+          },
+          {
+            "origin": "986068c4-d11a-465a-b8d0-bd0960c57f51",
+            "destination": "f8349824-0de8-11e7-991c-3863bb43a7d0",
+            "bikes": 3
+          },
+          {
+            "origin": "f6df6c1a-064f-428a-951c-2069a081b9df",
+            "destination": "f83513a7-0de8-11e7-991c-3863bb43a7d0",
+            "bikes": 2
+          },
+          {
+            "origin": "f8349de4-0de8-11e7-991c-3863bb43a7d0",
+            "destination": "0208190e-851c-417d-8bc7-1b218db97fbf",
+            "bikes": 4
+          },
+          {
+            "origin": "f8351e42-0de8-11e7-991c-3863bb43a7d0",
+            "destination": "f1cafe36-f800-41f6-b74d-73953cb6394c",
+            "bikes": 3
+          }
+        ],
+        "post_rebalancing_inventory": {
+          "0208190e-851c-417d-8bc7-1b218db97fbf": 7,
+          "13918b3b-9ac5-4968-a74d-e40dd3bc952e": 9,
+          "2241260819676115550": 0,
+          "533620e8-00ff-494a-b288-bd67602bc98e": 13,
+          "70f20fcb-8e63-4015-9007-b97c525ab0a9": 3,
+          "986068c4-d11a-465a-b8d0-bd0960c57f51": 6,
+          "ce55d1b1-4267-40a9-ad44-5eab888ce18a": 5,
+          "dd05a440-f881-410c-a071-864da11c634a": 7,
+          "f1cafe36-f800-41f6-b74d-73953cb6394c": 13,
+          "f6df6c1a-064f-428a-951c-2069a081b9df": 9,
+          "f83493c0-0de8-11e7-991c-3863bb43a7d0": 14,
+          "f8349824-0de8-11e7-991c-3863bb43a7d0": 6,
+          "f8349de4-0de8-11e7-991c-3863bb43a7d0": 17,
+          "f834a7d1-0de8-11e7-991c-3863bb43a7d0": 2,
+          "f834b99d-0de8-11e7-991c-3863bb43a7d0": 9,
+          "f83513a7-0de8-11e7-991c-3863bb43a7d0": 3,
+          "f835141c-0de8-11e7-991c-3863bb43a7d0": 1,
+          "f8351e42-0de8-11e7-991c-3863bb43a7d0": 11
+        },
+        "optimization": {
+          "unmet_pickups": 4.0,
+          "unmet_returns": 0.375,
+          "unmet_total": 4.375,
+          "expected_stations_ever_empty": 2.625,
+          "expected_stations_ever_full": 0.25,
+          "per_station": {
+            "0208190e-851c-417d-8bc7-1b218db97fbf": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 7.5
+            },
+            "13918b3b-9ac5-4968-a74d-e40dd3bc952e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 9.75
+            },
+            "2241260819676115550": {
+              "unmet_pickups": 0.125,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.125
+            },
+            "533620e8-00ff-494a-b288-bd67602bc98e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 13.875
+            },
+            "70f20fcb-8e63-4015-9007-b97c525ab0a9": {
+              "unmet_pickups": 0.375,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 3.375
+            },
+            "986068c4-d11a-465a-b8d0-bd0960c57f51": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.25,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.125,
+              "remaining": 5.375
+            },
+            "ce55d1b1-4267-40a9-ad44-5eab888ce18a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 6.125
+            },
+            "dd05a440-f881-410c-a071-864da11c634a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 7.25
+            },
+            "f1cafe36-f800-41f6-b74d-73953cb6394c": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 13.25
+            },
+            "f6df6c1a-064f-428a-951c-2069a081b9df": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 7.125
+            },
+            "f83493c0-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 16.75
+            },
+            "f8349824-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 5.625
+            },
+            "f8349de4-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 18.75
+            },
+            "f834a7d1-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.75,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.375,
+              "p_ever_full": 0.0,
+              "remaining": 4.0
+            },
+            "f834b99d-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.125,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.125,
+              "remaining": 10.125
+            },
+            "f83513a7-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.125,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 2.75
+            },
+            "f835141c-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 2.625,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.875,
+              "p_ever_full": 0.0,
+              "remaining": 2.0
+            },
+            "f8351e42-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 13.125
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 2,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 2,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 11,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 12,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 2,
+              "unmet_returns": 2
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 1
+            },
+            {
+              "unmet_pickups": 3,
+              "unmet_returns": 0
+            }
+          ]
+        },
+        "evaluation": {
+          "unmet_pickups": 1.5,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.5,
+          "expected_stations_ever_empty": 2.25,
+          "expected_stations_ever_full": 0.0,
+          "per_station": {
+            "0208190e-851c-417d-8bc7-1b218db97fbf": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 6.25
+            },
+            "13918b3b-9ac5-4968-a74d-e40dd3bc952e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 9.25
+            },
+            "2241260819676115550": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 1.0,
+              "p_ever_full": 0.0,
+              "remaining": 0.0
+            },
+            "533620e8-00ff-494a-b288-bd67602bc98e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 12.5
+            },
+            "70f20fcb-8e63-4015-9007-b97c525ab0a9": {
+              "unmet_pickups": 0.25,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 2.75
+            },
+            "986068c4-d11a-465a-b8d0-bd0960c57f51": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 5.125
+            },
+            "ce55d1b1-4267-40a9-ad44-5eab888ce18a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 5.75
+            },
+            "dd05a440-f881-410c-a071-864da11c634a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 8.25
+            },
+            "f1cafe36-f800-41f6-b74d-73953cb6394c": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 10.75
+            },
+            "f6df6c1a-064f-428a-951c-2069a081b9df": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 6.875
+            },
+            "f83493c0-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.375,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 11.0
+            },
+            "f8349824-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 5.125
+            },
+            "f8349de4-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 17.25
+            },
+            "f834a7d1-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.375,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.25,
+              "p_ever_full": 0.0,
+              "remaining": 2.75
+            },
+            "f834b99d-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 7.875
+            },
+            "f83513a7-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 2.625
+            },
+            "f835141c-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.5,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.625,
+              "p_ever_full": 0.0,
+              "remaining": 1.375
+            },
+            "f8351e42-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 11.5
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 4,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 2,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 4,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 2,
+              "unmet_returns": 0
+            }
+          ]
+        },
+        "status": "inventory_optimal",
+        "message": "Certified balance and distance for the original target model",
+        "planning_seconds": 0.0096
+      },
+      "Demand-aware": {
+        "bikes_moved": 20,
+        "bike_km": 6.862431,
+        "transfers": [
+          {
+            "origin": "13918b3b-9ac5-4968-a74d-e40dd3bc952e",
+            "destination": "f834a7d1-0de8-11e7-991c-3863bb43a7d0",
+            "bikes": 3
+          },
+          {
+            "origin": "986068c4-d11a-465a-b8d0-bd0960c57f51",
+            "destination": "f8349824-0de8-11e7-991c-3863bb43a7d0",
+            "bikes": 2
+          },
+          {
+            "origin": "986068c4-d11a-465a-b8d0-bd0960c57f51",
+            "destination": "f83513a7-0de8-11e7-991c-3863bb43a7d0",
+            "bikes": 3
+          },
+          {
+            "origin": "ce55d1b1-4267-40a9-ad44-5eab888ce18a",
+            "destination": "2241260819676115550",
+            "bikes": 1
+          },
+          {
+            "origin": "f6df6c1a-064f-428a-951c-2069a081b9df",
+            "destination": "f835141c-0de8-11e7-991c-3863bb43a7d0",
+            "bikes": 4
+          },
+          {
+            "origin": "f83493c0-0de8-11e7-991c-3863bb43a7d0",
+            "destination": "f835141c-0de8-11e7-991c-3863bb43a7d0",
+            "bikes": 2
+          },
+          {
+            "origin": "f8349de4-0de8-11e7-991c-3863bb43a7d0",
+            "destination": "0208190e-851c-417d-8bc7-1b218db97fbf",
+            "bikes": 1
+          },
+          {
+            "origin": "f8349de4-0de8-11e7-991c-3863bb43a7d0",
+            "destination": "70f20fcb-8e63-4015-9007-b97c525ab0a9",
+            "bikes": 3
+          },
+          {
+            "origin": "f834b99d-0de8-11e7-991c-3863bb43a7d0",
+            "destination": "f834a7d1-0de8-11e7-991c-3863bb43a7d0",
+            "bikes": 1
+          }
+        ],
+        "post_rebalancing_inventory": {
+          "0208190e-851c-417d-8bc7-1b218db97fbf": 3,
+          "13918b3b-9ac5-4968-a74d-e40dd3bc952e": 7,
+          "2241260819676115550": 1,
+          "533620e8-00ff-494a-b288-bd67602bc98e": 14,
+          "70f20fcb-8e63-4015-9007-b97c525ab0a9": 6,
+          "986068c4-d11a-465a-b8d0-bd0960c57f51": 4,
+          "ce55d1b1-4267-40a9-ad44-5eab888ce18a": 4,
+          "dd05a440-f881-410c-a071-864da11c634a": 7,
+          "f1cafe36-f800-41f6-b74d-73953cb6394c": 9,
+          "f6df6c1a-064f-428a-951c-2069a081b9df": 7,
+          "f83493c0-0de8-11e7-991c-3863bb43a7d0": 12,
+          "f8349824-0de8-11e7-991c-3863bb43a7d0": 5,
+          "f8349de4-0de8-11e7-991c-3863bb43a7d0": 17,
+          "f834a7d1-0de8-11e7-991c-3863bb43a7d0": 6,
+          "f834b99d-0de8-11e7-991c-3863bb43a7d0": 8,
+          "f83513a7-0de8-11e7-991c-3863bb43a7d0": 4,
+          "f835141c-0de8-11e7-991c-3863bb43a7d0": 7,
+          "f8351e42-0de8-11e7-991c-3863bb43a7d0": 14
+        },
+        "optimization": {
+          "unmet_pickups": 0.625,
+          "unmet_returns": 0.0,
+          "unmet_total": 0.625,
+          "expected_stations_ever_empty": 1.625,
+          "expected_stations_ever_full": 0.25,
+          "per_station": {
+            "0208190e-851c-417d-8bc7-1b218db97fbf": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.375,
+              "p_ever_full": 0.0,
+              "remaining": 3.5
+            },
+            "13918b3b-9ac5-4968-a74d-e40dd3bc952e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 7.75
+            },
+            "2241260819676115550": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 1.0
+            },
+            "533620e8-00ff-494a-b288-bd67602bc98e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 15.0
+            },
+            "70f20fcb-8e63-4015-9007-b97c525ab0a9": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 6.0
+            },
+            "986068c4-d11a-465a-b8d0-bd0960c57f51": {
+              "unmet_pickups": 0.25,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.375,
+              "p_ever_full": 0.125,
+              "remaining": 3.875
+            },
+            "ce55d1b1-4267-40a9-ad44-5eab888ce18a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 5.125
+            },
+            "dd05a440-f881-410c-a071-864da11c634a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 7.25
+            },
+            "f1cafe36-f800-41f6-b74d-73953cb6394c": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 9.25
+            },
+            "f6df6c1a-064f-428a-951c-2069a081b9df": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 5.25
+            },
+            "f83493c0-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 14.75
+            },
+            "f8349824-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 4.625
+            },
+            "f8349de4-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 18.875
+            },
+            "f834a7d1-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 7.25
+            },
+            "f834b99d-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.125,
+              "remaining": 9.625
+            },
+            "f83513a7-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 3.625
+            },
+            "f835141c-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.375,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 6.0
+            },
+            "f8351e42-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 16.0
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 2,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 3,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            }
+          ]
+        },
+        "evaluation": {
+          "unmet_pickups": 1.625,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.625,
+          "expected_stations_ever_empty": 1.125,
+          "expected_stations_ever_full": 0.0,
+          "per_station": {
+            "0208190e-851c-417d-8bc7-1b218db97fbf": {
+              "unmet_pickups": 0.125,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.25,
+              "p_ever_full": 0.0,
+              "remaining": 2.5
+            },
+            "13918b3b-9ac5-4968-a74d-e40dd3bc952e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 7.375
+            },
+            "2241260819676115550": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 1.0
+            },
+            "533620e8-00ff-494a-b288-bd67602bc98e": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 13.5
+            },
+            "70f20fcb-8e63-4015-9007-b97c525ab0a9": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 5.5
+            },
+            "986068c4-d11a-465a-b8d0-bd0960c57f51": {
+              "unmet_pickups": 0.375,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.25,
+              "p_ever_full": 0.0,
+              "remaining": 3.5
+            },
+            "ce55d1b1-4267-40a9-ad44-5eab888ce18a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 4.75
+            },
+            "dd05a440-f881-410c-a071-864da11c634a": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 8.375
+            },
+            "f1cafe36-f800-41f6-b74d-73953cb6394c": {
+              "unmet_pickups": 0.25,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 7.125
+            },
+            "f6df6c1a-064f-428a-951c-2069a081b9df": {
+              "unmet_pickups": 0.125,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 5.0
+            },
+            "f83493c0-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.75,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.25,
+              "p_ever_full": 0.0,
+              "remaining": 9.5
+            },
+            "f8349824-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.125,
+              "p_ever_full": 0.0,
+              "remaining": 4.125
+            },
+            "f8349de4-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 17.25
+            },
+            "f834a7d1-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 6.375
+            },
+            "f834b99d-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 6.875
+            },
+            "f83513a7-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 3.625
+            },
+            "f835141c-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 6.875
+            },
+            "f8351e42-0de8-11e7-991c-3863bb43a7d0": {
+              "unmet_pickups": 0.0,
+              "unmet_returns": 0.0,
+              "p_ever_empty": 0.0,
+              "p_ever_full": 0.0,
+              "remaining": 14.5
+            }
+          },
+          "path_losses": [
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 5,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 8,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            },
+            {
+              "unmet_pickups": 0,
+              "unmet_returns": 0
+            }
+          ]
+        },
+        "status": "local_optimum",
+        "message": "no improving feasible one-bike inventory exchange",
+        "planning_seconds": 23.1069,
+        "search": {
+          "iterations": 20,
+          "inventories_evaluated": 4205,
+          "routing_calls": 612,
+          "global_optimal": false
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools==75.1.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bikebalance"
+version = "0.1.0"
+description = "A validated Bluebikes snapshot for 18 Cambridge stations"
+requires-python = ">=3.12,<3.13"
+dependencies = ["pandas==2.2.2", "numpy==1.26.4", "scipy==1.13.1",
+                "streamlit==1.48.1", "plotly==6.3.0", "pyarrow==17.0.0"]
+
+[project.optional-dependencies]
+test = ["pytest==7.4.4"]
+
+[tool.setuptools.package-data]
+bikebalance = ["data/*.csv", "data/*.json", "data/snapshots/*/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

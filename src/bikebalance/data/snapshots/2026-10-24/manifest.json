@@ -1,0 +1,20 @@
+{
+  "version": "1.1",
+  "retrieved_at": null,
+  "feeds": {
+    "station_information": {
+      "url": "https://gbfs.lyft.com/gbfs/1.1/bos/en/station_information.json",
+      "sha256": "c3ee787216bccaf98d309a9729a4bb2589c837620f89f3f3df665dfbdd442a4d",
+      "last_updated": 1792864434
+    },
+    "station_status": {
+      "url": "https://gbfs.lyft.com/gbfs/1.1/bos/en/station_status.json",
+      "sha256": "cdf214f99f165b202e2203e1a6260ee0d7e86189b6547ffda0274cd497f322c3",
+      "last_updated": 1792864434
+    }
+  },
+  "prototype_station_list_sha256": "d92a05e7d78d88f795ab00d148c6e6aadc02028c856b378dc858f7b64f6c8137",
+  "cohort_sha256": "8e66953e3fea9ef21cbfb3dfac67da62fa0a078071e762ce19655172ebf959a4",
+  "directory_url": "https://assets.ctfassets.net/p6ae3zqfb1e3/3BswRZgQMp0f8XWBLY6T19/60da57a4630102788a127902bfda9888/-External-_Bluebikes_Station_List__updated_08.21.26_.csv",
+  "directory_sha256": "8dd73472d1e77813ff04b91a8595097eb587ca895894e3debc0112be84a01509"
+}

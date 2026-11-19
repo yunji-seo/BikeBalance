@@ -1,0 +1,3 @@
+# Preserve the bytes covered by the provenance hashes across platforms.
+src/bikebalance/data/snapshots/*/station_*.json -text
+src/bikebalance/data/cambridge_stations.csv -text

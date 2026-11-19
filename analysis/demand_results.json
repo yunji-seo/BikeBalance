@@ -1,0 +1,259 @@
+{
+  "accuracy": [
+    {
+      "split": "validation",
+      "model": "station_average",
+      "station_hours": 1728,
+      "pickup_mae": 3.5331,
+      "return_mae": 3.4292
+    },
+    {
+      "split": "validation",
+      "model": "station_clock",
+      "station_hours": 1728,
+      "pickup_mae": 2.2312,
+      "return_mae": 2.1703
+    },
+    {
+      "split": "test",
+      "model": "station_average",
+      "station_hours": 6048,
+      "pickup_mae": 3.6376,
+      "return_mae": 3.5666
+    },
+    {
+      "split": "test",
+      "model": "station_clock",
+      "station_hours": 6048,
+      "pickup_mae": 2.1571,
+      "return_mae": 2.0973
+    }
+  ],
+  "observed_check": {
+    "eligible_pairs": 226,
+    "candidate_pairs": 504,
+    "results": {
+      "empty": {
+        "observed": 0.2345,
+        "predicted": 0.1375,
+        "brier": 0.1573,
+        "persistence_brier": 0.2478
+      },
+      "full": {
+        "observed": 0.1283,
+        "predicted": 0.0638,
+        "brier": 0.1028,
+        "persistence_brier": 0.1327
+      }
+    }
+  },
+  "example": {
+    "A": {
+      "remaining": 0,
+      "ever_empty": true,
+      "ever_full": true,
+      "pickups": 2,
+      "returns": 1,
+      "unmet_pickups": 1,
+      "unmet_returns": 0
+    },
+    "B": {
+      "remaining": 0,
+      "ever_empty": true,
+      "ever_full": true,
+      "pickups": 1,
+      "returns": 1,
+      "unmet_pickups": 0,
+      "unmet_returns": 1
+    }
+  },
+  "historical_windows": 16,
+  "forecast": {
+    "pickups": 80.0625,
+    "returns": 80.25
+  },
+  "exact_path_means": {
+    "unmet_pickups": 3.875,
+    "unmet_returns": 0.5625,
+    "remaining": 137.5
+  },
+  "network": {
+    "unmet_pickups": {
+      "mean": 3.69,
+      "p05": 0,
+      "p95": 14,
+      "mc_se": 0.1287
+    },
+    "unmet_returns": {
+      "mean": 0.608,
+      "p05": 0,
+      "p95": 5,
+      "mc_se": 0.0416
+    },
+    "remaining": {
+      "mean": 137.998,
+      "p05": 91,
+      "p95": 174,
+      "mc_se": 0.6028
+    }
+  },
+  "simulated_counts": {
+    "carry_in": 2.887,
+    "inbound_presented": 60.724,
+    "outbound_served": 56.179,
+    "still_traveling": 3.826,
+    "undocked": 0.608,
+    "canceled_returns": 1.006,
+    "pickups": 77.978,
+    "returns": 77.894,
+    "unmet_pickups": 3.69,
+    "unmet_returns": 0.608,
+    "remaining": 137.998
+  },
+  "stations": {
+    "0208190e-851c-417d-8bc7-1b218db97fbf": {
+      "name": "Main Street/Albany Street/Technology Square",
+      "unmet_pickups": 0.421,
+      "unmet_returns": 0.0,
+      "p_ever_empty": 0.417,
+      "p_ever_full": 0.0,
+      "remaining": 2.389
+    },
+    "13918b3b-9ac5-4968-a74d-e40dd3bc952e": {
+      "name": "Galileo Galilei Way at Main Street",
+      "unmet_pickups": 0.0,
+      "unmet_returns": 0.0,
+      "p_ever_empty": 0.0,
+      "p_ever_full": 0.0,
+      "remaining": 10.487
+    },
+    "2241260819676115550": {
+      "name": "Center Plaza",
+      "unmet_pickups": 0.058,
+      "unmet_returns": 0.0,
+      "p_ever_empty": 1.0,
+      "p_ever_full": 0.0,
+      "remaining": 0.05
+    },
+    "533620e8-00ff-494a-b288-bd67602bc98e": {
+      "name": "MIT Hayward St at Amherst St",
+      "unmet_pickups": 0.0,
+      "unmet_returns": 0.0,
+      "p_ever_empty": 0.0,
+      "p_ever_full": 0.0,
+      "remaining": 14.201
+    },
+    "70f20fcb-8e63-4015-9007-b97c525ab0a9": {
+      "name": "Harvard St at Greene-Rose Heritage Park",
+      "unmet_pickups": 0.325,
+      "unmet_returns": 0.0,
+      "p_ever_empty": 0.13,
+      "p_ever_full": 0.0,
+      "remaining": 3.039
+    },
+    "986068c4-d11a-465a-b8d0-bd0960c57f51": {
+      "name": "Mass Ave/Lafayette Square",
+      "unmet_pickups": 0.0,
+      "unmet_returns": 0.534,
+      "p_ever_empty": 0.0,
+      "p_ever_full": 0.266,
+      "remaining": 7.99
+    },
+    "ce55d1b1-4267-40a9-ad44-5eab888ce18a": {
+      "name": "Broadway at Kittie Knox Bike Path",
+      "unmet_pickups": 0.0,
+      "unmet_returns": 0.0,
+      "p_ever_empty": 0.0,
+      "p_ever_full": 0.0,
+      "remaining": 5.925
+    },
+    "dd05a440-f881-410c-a071-864da11c634a": {
+      "name": "Ames St at Broadway",
+      "unmet_pickups": 0.0,
+      "unmet_returns": 0.0,
+      "p_ever_empty": 0.0,
+      "p_ever_full": 0.0,
+      "remaining": 7.648
+    },
+    "f1cafe36-f800-41f6-b74d-73953cb6394c": {
+      "name": "MIT Carleton St at Amherst St",
+      "unmet_pickups": 0.124,
+      "unmet_returns": 0.0,
+      "p_ever_empty": 0.062,
+      "p_ever_full": 0.0,
+      "remaining": 8.089
+    },
+    "f6df6c1a-064f-428a-951c-2069a081b9df": {
+      "name": "Mass Ave at Albany St",
+      "unmet_pickups": 0.0,
+      "unmet_returns": 0.0,
+      "p_ever_empty": 0.0,
+      "p_ever_full": 0.0,
+      "remaining": 9.105
+    },
+    "f83493c0-0de8-11e7-991c-3863bb43a7d0": {
+      "name": "MIT at Mass Ave / Amherst St",
+      "unmet_pickups": 0.159,
+      "unmet_returns": 0.0,
+      "p_ever_empty": 0.053,
+      "p_ever_full": 0.0,
+      "remaining": 13.908
+    },
+    "f8349824-0de8-11e7-991c-3863bb43a7d0": {
+      "name": "Lafayette Square at Mass Ave / Main St / Columbia St",
+      "unmet_pickups": 0.234,
+      "unmet_returns": 0.0,
+      "p_ever_empty": 0.237,
+      "p_ever_full": 0.0,
+      "remaining": 2.648
+    },
+    "f8349de4-0de8-11e7-991c-3863bb43a7d0": {
+      "name": "MIT Stata Center at Vassar St / Main St",
+      "unmet_pickups": 0.0,
+      "unmet_returns": 0.0,
+      "p_ever_empty": 0.0,
+      "p_ever_full": 0.0,
+      "remaining": 22.051
+    },
+    "f834a7d1-0de8-11e7-991c-3863bb43a7d0": {
+      "name": "One Kendall Square at Hampshire St / Portland St",
+      "unmet_pickups": 0.545,
+      "unmet_returns": 0.0,
+      "p_ever_empty": 0.292,
+      "p_ever_full": 0.0,
+      "remaining": 3.431
+    },
+    "f834b99d-0de8-11e7-991c-3863bb43a7d0": {
+      "name": "Ames St at Main St",
+      "unmet_pickups": 0.0,
+      "unmet_returns": 0.074,
+      "p_ever_empty": 0.0,
+      "p_ever_full": 0.074,
+      "remaining": 9.116
+    },
+    "f83513a7-0de8-11e7-991c-3863bb43a7d0": {
+      "name": "University Park",
+      "unmet_pickups": 0.347,
+      "unmet_returns": 0.0,
+      "p_ever_empty": 0.619,
+      "p_ever_full": 0.0,
+      "remaining": 1.007
+    },
+    "f835141c-0de8-11e7-991c-3863bb43a7d0": {
+      "name": "MIT Pacific St at Purrington St",
+      "unmet_pickups": 1.477,
+      "unmet_returns": 0.0,
+      "p_ever_empty": 0.746,
+      "p_ever_full": 0.0,
+      "remaining": 1.688
+    },
+    "f8351e42-0de8-11e7-991c-3863bb43a7d0": {
+      "name": "Kendall T",
+      "unmet_pickups": 0.0,
+      "unmet_returns": 0.0,
+      "p_ever_empty": 0.0,
+      "p_ever_full": 0.058,
+      "remaining": 15.226
+    }
+  }
+}
