@@ -5,7 +5,7 @@ from html import escape
 import pandas as pd
 import streamlit as st
 
-from bikebalance import dashboard, gbfs
+from bikebalance import dashboard, gbfs, recipe
 from bikebalance.charts import station_figure
 from bikebalance.demo import four_station_frame
 from bikebalance.scenario import Scenario
@@ -13,6 +13,7 @@ from bikebalance.scenario import Scenario
 
 CAMBRIDGE = "Cambridge network"
 SYNTHETIC = "Four-station example"
+SERVICE = "Demand-aware comparison"
 st.set_page_config(page_title="BikeBalance · Station planning", page_icon="🚲", layout="wide")
 st.html("""<style>
   [data-testid="stMainBlockContainer"] {padding-top:3.5rem}
@@ -111,13 +112,22 @@ def main():
     with st.sidebar:
         st.markdown("## :material/directions_bike: BikeBalance")
         st.divider()
-        network = st.selectbox("Scenario", [CAMBRIDGE, SYNTHETIC])
-        synthetic = network == SYNTHETIC
-        refresh = not synthetic and st.button("Try live Bluebikes data")
+        network = st.selectbox("Scenario", [CAMBRIDGE, SYNTHETIC, SERVICE])
+        if network == SERVICE:
+            refresh = False
+        else:
+            synthetic = network == SYNTHETIC
+            refresh = not synthetic and st.button("Try live Bluebikes data")
+    if network == SERVICE:
+        from service_view import render
+        render()
+        return
     restore = state.pop("restore_archive", False)
 
     new_source = network != state.get("active_network") or refresh or restore
     if new_source:
+        state.pop("recipe_targets", None)
+        state.pop("recipe_budget", None)
         state.active_network = network
         state.generation = state.get("generation", 0) + 1
         state.comparison = None
@@ -155,13 +165,13 @@ def main():
     gen = state.generation
     with st.sidebar:
         budget = st.number_input("Maximum bikes moved", min_value=0, step=1,
-                                 value=2 if synthetic else 12, key=f"budget_{gen}")
+                                 value=state.get("recipe_budget", 2 if synthetic else 12), key=f"budget_{gen}")
         run_slot = st.empty()
         st.caption("Edit station targets in the main panel. Loading a scenario resets its inputs.")
     names = dict(zip(frame.station_id, frame.name))
     # Keep the immutable ID index throughout editing, including when rows are sorted by name.
     try:
-        initial = Scenario.from_frame(frame, budget=budget)
+        initial = Scenario.from_frame(frame, budget=budget, targets=state.get("recipe_targets"))
     except ValueError as exc:
         st.error(f"Invalid scenario. {exc}")
         run_slot.button("Run all strategies", type="primary", disabled=True, key="run")
@@ -188,7 +198,23 @@ def main():
         scenario = None
     run = run_slot.button("Run all strategies", type="primary", use_container_width=True,
                           disabled=scenario is None, key="run")
-    if scenario is not None and (new_source or run):
+    with st.sidebar.expander("Save or reload scenario"):
+        if scenario is not None:
+            st.download_button("Download scenario", recipe.dumps(scenario), "bikebalance-scenario.json",
+                               mime="application/json")
+        uploaded = st.file_uploader("Reload scenario JSON", type=["json"])
+        if st.button("Apply saved scenario", disabled=uploaded is None):
+            try:
+                restored = recipe.loads(uploaded.getvalue(), initial)
+                state.recipe_targets = {s.station_id: s.target for s in restored.stations}
+                state.recipe_budget = restored.budget
+                state.generation += 1
+                state.comparison = None
+                st.rerun()
+            except ValueError as exc:
+                st.error(str(exc))
+        st.caption("Recipes preserve targets and budget for this exact station snapshot. Different stock is rejected.")
+    if scenario is not None and (new_source or run or state.get("comparison") is None):
         with st.spinner("Comparing transfer plans…"):
             state.comparison = dashboard.compare(scenario)
     result = state.get("comparison")
@@ -212,6 +238,8 @@ def main():
             st.write(f"Greedy pairs {pairing(greedy_plan)}. MILP pairs {pairing(optimal_plan)}, "
                      f"achieving the same balance with {saving:g} fewer bike-km.")
     show_details(result, names, synthetic)
+    st.caption("Transfers occur before the planning horizon. Bike-km is a movement-cost proxy, not a vehicle route. "
+               "Better inventory balance does not by itself establish better rider service.")
 
 
 main()
