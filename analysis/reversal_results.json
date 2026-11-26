@@ -1,0 +1,741 @@
+{
+  "interpretation": "Exploratory August/September diagnostics; not model selection on October",
+  "exact_enumeration": true,
+  "training_paths": 8,
+  "evaluation_paths": 8,
+  "budget_diagnostics": {
+    "12": {
+      "paired": [
+        {
+          "date": "2026-09-05T17:53:54+00:00",
+          "difference": -4,
+          "stations": {
+            "f834a7d1-0de8-11e7-991c-3863bb43a7d0": {
+              "name": "One Kendall Square at Hampshire St / Portland St",
+              "difference": -2
+            },
+            "f835141c-0de8-11e7-991c-3863bb43a7d0": {
+              "name": "MIT Pacific St at Purrington St",
+              "difference": -2
+            }
+          },
+          "service_canceled": 0,
+          "inventory_canceled": 1
+        },
+        {
+          "date": "2026-09-06T17:53:54+00:00",
+          "difference": 3,
+          "stations": {
+            "986068c4-d11a-465a-b8d0-bd0960c57f51": {
+              "name": "Mass Ave/Lafayette Square",
+              "difference": 1
+            },
+            "f1cafe36-f800-41f6-b74d-73953cb6394c": {
+              "name": "MIT Carleton St at Amherst St",
+              "difference": 2
+            }
+          },
+          "service_canceled": 0,
+          "inventory_canceled": 0
+        },
+        {
+          "date": "2026-09-12T17:53:54+00:00",
+          "difference": 0,
+          "stations": {},
+          "service_canceled": 1,
+          "inventory_canceled": 1
+        },
+        {
+          "date": "2026-09-13T17:53:54+00:00",
+          "difference": 0,
+          "stations": {},
+          "service_canceled": 0,
+          "inventory_canceled": 0
+        },
+        {
+          "date": "2026-09-19T17:53:54+00:00",
+          "difference": 1,
+          "stations": {
+            "0208190e-851c-417d-8bc7-1b218db97fbf": {
+              "name": "Main Street/Albany Street/Technology Square",
+              "difference": 1
+            },
+            "f6df6c1a-064f-428a-951c-2069a081b9df": {
+              "name": "Mass Ave at Albany St",
+              "difference": 1
+            },
+            "f834a7d1-0de8-11e7-991c-3863bb43a7d0": {
+              "name": "One Kendall Square at Hampshire St / Portland St",
+              "difference": -1
+            }
+          },
+          "service_canceled": 0,
+          "inventory_canceled": 1
+        },
+        {
+          "date": "2026-09-20T17:53:54+00:00",
+          "difference": 0,
+          "stations": {},
+          "service_canceled": 0,
+          "inventory_canceled": 0
+        },
+        {
+          "date": "2026-09-26T17:53:54+00:00",
+          "difference": 0,
+          "stations": {},
+          "service_canceled": 0,
+          "inventory_canceled": 0
+        },
+        {
+          "date": "2026-09-27T17:53:54+00:00",
+          "difference": -2,
+          "stations": {
+            "f835141c-0de8-11e7-991c-3863bb43a7d0": {
+              "name": "MIT Pacific St at Purrington St",
+              "difference": -2
+            }
+          },
+          "service_canceled": 0,
+          "inventory_canceled": 2
+        }
+      ],
+      "training": {
+        "No Action": {
+          "unmet_pickups": 5.25,
+          "unmet_returns": 0.875,
+          "unmet_total": 6.125
+        },
+        "Greedy": {
+          "unmet_pickups": 4.625,
+          "unmet_returns": 0.375,
+          "unmet_total": 5.0
+        },
+        "Inventory MILP": {
+          "unmet_pickups": 4.625,
+          "unmet_returns": 0.375,
+          "unmet_total": 5.0
+        },
+        "Demand-aware": {
+          "unmet_pickups": 1.5,
+          "unmet_returns": 0.125,
+          "unmet_total": 1.625
+        }
+      },
+      "evaluation": {
+        "No Action": {
+          "unmet_pickups": 2.5,
+          "unmet_returns": 0.25,
+          "unmet_total": 2.75
+        },
+        "Greedy": {
+          "unmet_pickups": 1.5,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.5
+        },
+        "Inventory MILP": {
+          "unmet_pickups": 1.5,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.5
+        },
+        "Demand-aware": {
+          "unmet_pickups": 1.25,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.25
+        }
+      },
+      "expected_ever_empty": {
+        "No Action": 3.375,
+        "Greedy": 2.75,
+        "Inventory MILP": 2.75,
+        "Demand-aware": 1.25
+      },
+      "unlinked_evaluation": {
+        "No Action": {
+          "unmet_pickups": 2.375,
+          "unmet_returns": 0.25,
+          "unmet_total": 2.625
+        },
+        "Greedy": {
+          "unmet_pickups": 1.5,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.5
+        },
+        "Inventory MILP": {
+          "unmet_pickups": 1.5,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.5
+        },
+        "Demand-aware": {
+          "unmet_pickups": 1.25,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.25
+        }
+      },
+      "budget_checks": {
+        "No Action": {
+          "budget": 12,
+          "actual_moves": 0,
+          "net_half_l1": 0,
+          "total_stock": 135,
+          "deviation": 79,
+          "bike_km": 0.0
+        },
+        "Greedy": {
+          "budget": 12,
+          "actual_moves": 12,
+          "net_half_l1": 12,
+          "total_stock": 135,
+          "deviation": 55,
+          "bike_km": 1.430439
+        },
+        "Inventory MILP": {
+          "budget": 12,
+          "actual_moves": 12,
+          "net_half_l1": 12,
+          "total_stock": 135,
+          "deviation": 55,
+          "bike_km": 1.430439
+        },
+        "Demand-aware": {
+          "budget": 12,
+          "actual_moves": 12,
+          "net_half_l1": 12,
+          "total_stock": 135,
+          "deviation": 65,
+          "bike_km": 3.322451
+        }
+      }
+    },
+    "20": {
+      "paired": [
+        {
+          "date": "2026-09-05T17:53:54+00:00",
+          "difference": -4,
+          "stations": {
+            "f834a7d1-0de8-11e7-991c-3863bb43a7d0": {
+              "name": "One Kendall Square at Hampshire St / Portland St",
+              "difference": -2
+            },
+            "f835141c-0de8-11e7-991c-3863bb43a7d0": {
+              "name": "MIT Pacific St at Purrington St",
+              "difference": -2
+            }
+          },
+          "service_canceled": 0,
+          "inventory_canceled": 1
+        },
+        {
+          "date": "2026-09-06T17:53:54+00:00",
+          "difference": 5,
+          "stations": {
+            "986068c4-d11a-465a-b8d0-bd0960c57f51": {
+              "name": "Mass Ave/Lafayette Square",
+              "difference": 2
+            },
+            "f1cafe36-f800-41f6-b74d-73953cb6394c": {
+              "name": "MIT Carleton St at Amherst St",
+              "difference": 2
+            },
+            "f83493c0-0de8-11e7-991c-3863bb43a7d0": {
+              "name": "MIT at Mass Ave / Amherst St",
+              "difference": 1
+            }
+          },
+          "service_canceled": 0,
+          "inventory_canceled": 0
+        },
+        {
+          "date": "2026-09-12T17:53:54+00:00",
+          "difference": -2,
+          "stations": {
+            "70f20fcb-8e63-4015-9007-b97c525ab0a9": {
+              "name": "Harvard St at Greene-Rose Heritage Park",
+              "difference": -2
+            }
+          },
+          "service_canceled": 0,
+          "inventory_canceled": 1
+        },
+        {
+          "date": "2026-09-13T17:53:54+00:00",
+          "difference": 0,
+          "stations": {},
+          "service_canceled": 0,
+          "inventory_canceled": 0
+        },
+        {
+          "date": "2026-09-19T17:53:54+00:00",
+          "difference": 4,
+          "stations": {
+            "0208190e-851c-417d-8bc7-1b218db97fbf": {
+              "name": "Main Street/Albany Street/Technology Square",
+              "difference": 1
+            },
+            "986068c4-d11a-465a-b8d0-bd0960c57f51": {
+              "name": "Mass Ave/Lafayette Square",
+              "difference": 1
+            },
+            "f6df6c1a-064f-428a-951c-2069a081b9df": {
+              "name": "Mass Ave at Albany St",
+              "difference": 1
+            },
+            "f83493c0-0de8-11e7-991c-3863bb43a7d0": {
+              "name": "MIT at Mass Ave / Amherst St",
+              "difference": 2
+            },
+            "f834a7d1-0de8-11e7-991c-3863bb43a7d0": {
+              "name": "One Kendall Square at Hampshire St / Portland St",
+              "difference": -1
+            }
+          },
+          "service_canceled": 0,
+          "inventory_canceled": 1
+        },
+        {
+          "date": "2026-09-20T17:53:54+00:00",
+          "difference": 0,
+          "stations": {},
+          "service_canceled": 0,
+          "inventory_canceled": 0
+        },
+        {
+          "date": "2026-09-26T17:53:54+00:00",
+          "difference": 0,
+          "stations": {},
+          "service_canceled": 0,
+          "inventory_canceled": 0
+        },
+        {
+          "date": "2026-09-27T17:53:54+00:00",
+          "difference": -2,
+          "stations": {
+            "f835141c-0de8-11e7-991c-3863bb43a7d0": {
+              "name": "MIT Pacific St at Purrington St",
+              "difference": -2
+            }
+          },
+          "service_canceled": 0,
+          "inventory_canceled": 2
+        }
+      ],
+      "training": {
+        "No Action": {
+          "unmet_pickups": 5.25,
+          "unmet_returns": 0.875,
+          "unmet_total": 6.125
+        },
+        "Greedy": {
+          "unmet_pickups": 4.0,
+          "unmet_returns": 0.375,
+          "unmet_total": 4.375
+        },
+        "Inventory MILP": {
+          "unmet_pickups": 4.0,
+          "unmet_returns": 0.375,
+          "unmet_total": 4.375
+        },
+        "Demand-aware": {
+          "unmet_pickups": 0.625,
+          "unmet_returns": 0.0,
+          "unmet_total": 0.625
+        }
+      },
+      "evaluation": {
+        "No Action": {
+          "unmet_pickups": 2.5,
+          "unmet_returns": 0.25,
+          "unmet_total": 2.75
+        },
+        "Greedy": {
+          "unmet_pickups": 1.5,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.5
+        },
+        "Inventory MILP": {
+          "unmet_pickups": 1.5,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.5
+        },
+        "Demand-aware": {
+          "unmet_pickups": 1.625,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.625
+        }
+      },
+      "expected_ever_empty": {
+        "No Action": 3.375,
+        "Greedy": 2.25,
+        "Inventory MILP": 2.25,
+        "Demand-aware": 1.125
+      },
+      "unlinked_evaluation": {
+        "No Action": {
+          "unmet_pickups": 2.375,
+          "unmet_returns": 0.25,
+          "unmet_total": 2.625
+        },
+        "Greedy": {
+          "unmet_pickups": 1.5,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.5
+        },
+        "Inventory MILP": {
+          "unmet_pickups": 1.5,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.5
+        },
+        "Demand-aware": {
+          "unmet_pickups": 1.625,
+          "unmet_returns": 0.0,
+          "unmet_total": 1.625
+        }
+      },
+      "budget_checks": {
+        "No Action": {
+          "budget": 20,
+          "actual_moves": 0,
+          "net_half_l1": 0,
+          "total_stock": 135,
+          "deviation": 79,
+          "bike_km": 0.0
+        },
+        "Greedy": {
+          "budget": 20,
+          "actual_moves": 14,
+          "net_half_l1": 14,
+          "total_stock": 135,
+          "deviation": 51,
+          "bike_km": 2.052329
+        },
+        "Inventory MILP": {
+          "budget": 20,
+          "actual_moves": 14,
+          "net_half_l1": 14,
+          "total_stock": 135,
+          "deviation": 51,
+          "bike_km": 2.052329
+        },
+        "Demand-aware": {
+          "budget": 20,
+          "actual_moves": 20,
+          "net_half_l1": 20,
+          "total_stock": 135,
+          "deviation": 59,
+          "bike_km": 6.862431
+        }
+      }
+    }
+  },
+  "sensitivity": [
+    {
+      "budget": 12,
+      "variant": "even_training_windows",
+      "fitted_paths": 4,
+      "status": "local_optimum",
+      "inventories_evaluated": 2071,
+      "training": {
+        "unmet_pickups": 2.25,
+        "unmet_returns": 0.0,
+        "unmet_total": 2.25
+      },
+      "evaluation": {
+        "unmet_pickups": 2.25,
+        "unmet_returns": 0.0,
+        "unmet_total": 2.25
+      },
+      "bike_km": 3.45844,
+      "same_inventory_as_original": false
+    },
+    {
+      "budget": 12,
+      "variant": "odd_training_windows",
+      "fitted_paths": 4,
+      "status": "local_optimum",
+      "inventories_evaluated": 3290,
+      "training": {
+        "unmet_pickups": 1.75,
+        "unmet_returns": 0.875,
+        "unmet_total": 2.625
+      },
+      "evaluation": {
+        "unmet_pickups": 1.75,
+        "unmet_returns": 0.25,
+        "unmet_total": 2.0
+      },
+      "bike_km": 3.947159,
+      "same_inventory_as_original": false
+    },
+    {
+      "budget": 12,
+      "variant": "no_inventory_warm_start",
+      "fitted_paths": 8,
+      "status": "local_optimum",
+      "inventories_evaluated": 3247,
+      "training": {
+        "unmet_pickups": 1.5,
+        "unmet_returns": 0.125,
+        "unmet_total": 1.625
+      },
+      "evaluation": {
+        "unmet_pickups": 1.25,
+        "unmet_returns": 0.0,
+        "unmet_total": 1.25
+      },
+      "bike_km": 3.322451,
+      "same_inventory_as_original": true
+    },
+    {
+      "budget": 12,
+      "variant": "expanded_search_limits",
+      "fitted_paths": 8,
+      "status": "local_optimum",
+      "inventories_evaluated": 2245,
+      "training": {
+        "unmet_pickups": 1.5,
+        "unmet_returns": 0.125,
+        "unmet_total": 1.625
+      },
+      "evaluation": {
+        "unmet_pickups": 1.25,
+        "unmet_returns": 0.0,
+        "unmet_total": 1.25
+      },
+      "bike_km": 3.322451,
+      "same_inventory_as_original": true
+    },
+    {
+      "budget": 20,
+      "variant": "even_training_windows",
+      "fitted_paths": 4,
+      "status": "local_optimum",
+      "inventories_evaluated": 4472,
+      "training": {
+        "unmet_pickups": 1.875,
+        "unmet_returns": 0.0,
+        "unmet_total": 1.875
+      },
+      "evaluation": {
+        "unmet_pickups": 3.125,
+        "unmet_returns": 0.0,
+        "unmet_total": 3.125
+      },
+      "bike_km": 5.431055,
+      "same_inventory_as_original": false
+    },
+    {
+      "budget": 20,
+      "variant": "odd_training_windows",
+      "fitted_paths": 4,
+      "status": "local_optimum",
+      "inventories_evaluated": 5491,
+      "training": {
+        "unmet_pickups": 1.375,
+        "unmet_returns": 0.375,
+        "unmet_total": 1.75
+      },
+      "evaluation": {
+        "unmet_pickups": 1.5,
+        "unmet_returns": 0.0,
+        "unmet_total": 1.5
+      },
+      "bike_km": 5.467634,
+      "same_inventory_as_original": false
+    },
+    {
+      "budget": 20,
+      "variant": "no_inventory_warm_start",
+      "fitted_paths": 8,
+      "status": "local_optimum",
+      "inventories_evaluated": 5448,
+      "training": {
+        "unmet_pickups": 0.625,
+        "unmet_returns": 0.0,
+        "unmet_total": 0.625
+      },
+      "evaluation": {
+        "unmet_pickups": 1.625,
+        "unmet_returns": 0.0,
+        "unmet_total": 1.625
+      },
+      "bike_km": 6.862431,
+      "same_inventory_as_original": true
+    },
+    {
+      "budget": 20,
+      "variant": "expanded_search_limits",
+      "fitted_paths": 8,
+      "status": "local_optimum",
+      "inventories_evaluated": 4205,
+      "training": {
+        "unmet_pickups": 0.625,
+        "unmet_returns": 0.0,
+        "unmet_total": 0.625
+      },
+      "evaluation": {
+        "unmet_pickups": 1.625,
+        "unmet_returns": 0.0,
+        "unmet_total": 1.625
+      },
+      "bike_km": 6.862431,
+      "same_inventory_as_original": true
+    }
+  ],
+  "forecast_error": {
+    "pickups": {
+      "mean_station_bias": 0.3541666666666667,
+      "mean_station_absolute_error": 0.9930555555555556,
+      "stations": {
+        "0208190e-851c-417d-8bc7-1b218db97fbf": {
+          "forecast": 3.25,
+          "evaluation_mean": 2.375
+        },
+        "13918b3b-9ac5-4968-a74d-e40dd3bc952e": {
+          "forecast": 2.0,
+          "evaluation_mean": 1.5
+        },
+        "2241260819676115550": {
+          "forecast": 0.125,
+          "evaluation_mean": 0.0
+        },
+        "533620e8-00ff-494a-b288-bd67602bc98e": {
+          "forecast": 1.875,
+          "evaluation_mean": 2.5
+        },
+        "70f20fcb-8e63-4015-9007-b97c525ab0a9": {
+          "forecast": 2.75,
+          "evaluation_mean": 2.0
+        },
+        "986068c4-d11a-465a-b8d0-bd0960c57f51": {
+          "forecast": 8.625,
+          "evaluation_mean": 6.625
+        },
+        "ce55d1b1-4267-40a9-ad44-5eab888ce18a": {
+          "forecast": 0.375,
+          "evaluation_mean": 0.125
+        },
+        "dd05a440-f881-410c-a071-864da11c634a": {
+          "forecast": 2.125,
+          "evaluation_mean": 1.375
+        },
+        "f1cafe36-f800-41f6-b74d-73953cb6394c": {
+          "forecast": 4.625,
+          "evaluation_mean": 6.125
+        },
+        "f6df6c1a-064f-428a-951c-2069a081b9df": {
+          "forecast": 7.375,
+          "evaluation_mean": 6.125
+        },
+        "f83493c0-0de8-11e7-991c-3863bb43a7d0": {
+          "forecast": 16.5,
+          "evaluation_mean": 20.0
+        },
+        "f8349824-0de8-11e7-991c-3863bb43a7d0": {
+          "forecast": 4.25,
+          "evaluation_mean": 2.75
+        },
+        "f8349de4-0de8-11e7-991c-3863bb43a7d0": {
+          "forecast": 4.0,
+          "evaluation_mean": 4.0
+        },
+        "f834a7d1-0de8-11e7-991c-3863bb43a7d0": {
+          "forecast": 3.75,
+          "evaluation_mean": 2.5
+        },
+        "f834b99d-0de8-11e7-991c-3863bb43a7d0": {
+          "forecast": 5.125,
+          "evaluation_mean": 4.75
+        },
+        "f83513a7-0de8-11e7-991c-3863bb43a7d0": {
+          "forecast": 4.0,
+          "evaluation_mean": 1.625
+        },
+        "f835141c-0de8-11e7-991c-3863bb43a7d0": {
+          "forecast": 7.0,
+          "evaluation_mean": 6.875
+        },
+        "f8351e42-0de8-11e7-991c-3863bb43a7d0": {
+          "forecast": 5.5,
+          "evaluation_mean": 5.625
+        }
+      }
+    },
+    "returns": {
+      "mean_station_bias": 1.3611111111111112,
+      "mean_station_absolute_error": 1.5277777777777777,
+      "stations": {
+        "0208190e-851c-417d-8bc7-1b218db97fbf": {
+          "forecast": 3.75,
+          "evaluation_mean": 1.75
+        },
+        "13918b3b-9ac5-4968-a74d-e40dd3bc952e": {
+          "forecast": 2.75,
+          "evaluation_mean": 1.875
+        },
+        "2241260819676115550": {
+          "forecast": 0.125,
+          "evaluation_mean": 0.0
+        },
+        "533620e8-00ff-494a-b288-bd67602bc98e": {
+          "forecast": 2.875,
+          "evaluation_mean": 2.0
+        },
+        "70f20fcb-8e63-4015-9007-b97c525ab0a9": {
+          "forecast": 2.75,
+          "evaluation_mean": 1.5
+        },
+        "986068c4-d11a-465a-b8d0-bd0960c57f51": {
+          "forecast": 8.25,
+          "evaluation_mean": 5.75
+        },
+        "ce55d1b1-4267-40a9-ad44-5eab888ce18a": {
+          "forecast": 1.5,
+          "evaluation_mean": 0.875
+        },
+        "dd05a440-f881-410c-a071-864da11c634a": {
+          "forecast": 2.375,
+          "evaluation_mean": 2.75
+        },
+        "f1cafe36-f800-41f6-b74d-73953cb6394c": {
+          "forecast": 4.875,
+          "evaluation_mean": 4.0
+        },
+        "f6df6c1a-064f-428a-951c-2069a081b9df": {
+          "forecast": 5.625,
+          "evaluation_mean": 4.0
+        },
+        "f83493c0-0de8-11e7-991c-3863bb43a7d0": {
+          "forecast": 19.25,
+          "evaluation_mean": 16.75
+        },
+        "f8349824-0de8-11e7-991c-3863bb43a7d0": {
+          "forecast": 3.875,
+          "evaluation_mean": 1.875
+        },
+        "f8349de4-0de8-11e7-991c-3863bb43a7d0": {
+          "forecast": 5.875,
+          "evaluation_mean": 4.25
+        },
+        "f834a7d1-0de8-11e7-991c-3863bb43a7d0": {
+          "forecast": 5.0,
+          "evaluation_mean": 2.875
+        },
+        "f834b99d-0de8-11e7-991c-3863bb43a7d0": {
+          "forecast": 6.75,
+          "evaluation_mean": 3.625
+        },
+        "f83513a7-0de8-11e7-991c-3863bb43a7d0": {
+          "forecast": 3.625,
+          "evaluation_mean": 1.25
+        },
+        "f835141c-0de8-11e7-991c-3863bb43a7d0": {
+          "forecast": 5.625,
+          "evaluation_mean": 6.75
+        },
+        "f8351e42-0de8-11e7-991c-3863bb43a7d0": {
+          "forecast": 7.625,
+          "evaluation_mean": 6.125
+        }
+      }
+    }
+  }
+}

@@ -1,4 +1,3 @@
-from dataclasses import replace
 import json
 
 import pytest
@@ -30,3 +29,19 @@ def test_recipe_rejects_different_snapshot(field):
 def test_recipe_malformed(payload):
     with pytest.raises(ValueError):
         recipe.loads(payload, Scenario.from_frame(four_station_frame(), budget=2))
+
+
+def test_uploaded_recipe_applies_budget_targets_and_reruns(monkeypatch):
+    from pathlib import Path
+    from types import SimpleNamespace
+    import streamlit as st
+    from streamlit.testing.v1 import AppTest
+    from bikebalance.gbfs import load_snapshot
+    base = Scenario.from_frame(load_snapshot().stations, budget=20)
+    edited = base.with_targets({base.stations[0].station_id: 0})
+    monkeypatch.setattr(st, "file_uploader", lambda *a, **k: SimpleNamespace(getvalue=lambda: recipe.dumps(edited)))
+    app = AppTest.from_file(str(Path(__file__).resolve().parents[1] / "app.py"), default_timeout=30).run()
+    next(b for b in app.button if b.label == "Apply saved scenario").click().run()
+    assert not app.exception
+    assert app.session_state["comparison"].scenario == edited
+    assert app.number_input[0].value == 20

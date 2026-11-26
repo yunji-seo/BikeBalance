@@ -1,0 +1,18 @@
+# Final demonstration: BikeBalance
+
+Use the local dashboard (`python -m streamlit run app.py`). The saved examples work offline; no analysis needs to run during the presentation. Aim for roughly four minutes unless the final course instructions specify another length.
+
+| Time | Screen/action | Explain |
+|---|---|---|
+| 0:00–0:25 | Open Cambridge network at budget 12. | “BikeBalance helps a planner decide where to move a limited number of bikes across 18 Cambridge stations. It compares balance, simulated service and movement cost.” |
+| 0:25–1:00 | Choose Four-station example; switch Greedy/MILP. | “Both reach the same target inventories. Greedy spends 10 bike-kilometers; MILP spends 6. The arrows show why. A separate validator checks every plan, and the two solver stages certify balance first, then distance.” |
+| 1:00–1:50 | Choose Demand-aware comparison, budget 12. Show comparison and Inventory and demand tab (full-screen/scroll as needed); locate MIT Pacific. | “The forecast uses eight August windows. Every plan is evaluated against the same eight September paths. Inventory MILP gives 55 bikes of target deviation and 1.50 simulated unmet requests. Demand-aware search accepts worse balance—65—to reduce that estimate to 1.25, using 3.322 instead of 1.430 bike-kilometers. These are estimates, not observed failed riders.” |
+| 1:50–2:20 | Change budget to 20; point to reversal message. | “More budget is not a guarantee. The fitted loss falls, but evaluation rises to 1.625 versus inventory MILP's 1.50. Two held-out days drive the reversal. Training-day sensitivity changes the result; larger search limits and removing the warm start do not fix it.” |
+| 2:20–2:55 | Open Observed availability and broader validation. | “I froze a separate test before downloading October outcomes: 28 dates and three times per day. Demand-aware plans reduce simulated losses by 4.82 and 7.00 requests per hour on average, but are worse in two and three periods. Date-level uncertainty and every unfavorable case remain in the report.” |
+| 2:55–3:20 | Show empty/full Brier table and its caption. | “468 eligible station-hours test predicted point availability against reported states. The model beats persistence but underpredicts empty and full stations. Availability reports do not count failed rider transactions.” |
+| 3:20–3:45 | Open `simulation.py`, show canceled-return branch and final ledger; optionally show `service_optimize.py`. | “A failed internal pickup cancels its linked return. Otherwise a bike that never left would appear elsewhere. Optimization, independent validation, simulation and presentation remain separate.” |
+| 3:45–4:00 | Return to map/assumptions. | “All moves happen before the horizon. Bike-kilometers are not a vehicle route. The service search is local, and fixed-stock historical replay cannot establish real-world rider gains. The contribution is a reproducible, testable comparison with transparent limits.” |
+
+Keep the fresh October averages distinct from the selected September illustration. Do not describe the service search as globally optimal or quote simulated losses as measured failures. If asked why two strategies have different allowable transfers, explain that inventory baselines enforce half-capacity surplus/deficit rules, while service search can use other physically feasible moves.
+
+Useful backup: zero budget in Cambridge; an unreachable target; scenario download/reload; the paired per-day chart; `analysis/final.md` for the diagnostic table; and the current passing test output. The final video itself must be rehearsed/recorded and submitted by the project owner.

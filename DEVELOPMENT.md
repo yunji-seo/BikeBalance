@@ -44,3 +44,16 @@ This covers the reviewers' focused demand dashboard and two-budget tradeoff (1),
 The dashboard will ship aggregate analytical results, not redistributable raw historical trips. Plans are independently revalidated on load. Reproduction scripts invoke the existing optimizer and simulator; the saved view works offline without a long solve. Inventory and demand objectives have different feasible target restrictions and are labeled accordingly. The original service validator's zero deviation is to routing targets, so presentation must recompute deviation against original half-capacity targets.
 
 Final completion, experiments, tests and commits are recorded below as work proceeds.
+
+## Completed final work
+
+- **Plan recovery/protocol:** committed `d47e624` before fresh October downloads.
+- **Integration/replay:** committed `e1fdd1d`. Added offline saved comparison, four policies, both budgets, forecasts, original-target deviation, maps/tables, local-search status, uncertainty and recipe download/reload. Existing numerical components remain intact. Rebuilt original demo from hashed sources: original values reproduced exactly.
+- **Fresh validation:** executed all 12 prespecified group/budget studies on October 1–28 and 468 eligible observed-state pairs. Saved complete path losses and paired date uncertainty; no final-test tuning. No download blocker remained after approved network access.
+- **Reversal:** executed eight sensitivity searches plus per-date/station accounting, forecast-error and fixed-plan linkage diagnostics. Doubled limits and absent warm starts reproduce the original allocations; half-window fits differ. Unfavorable results retained.
+- **Reliability:** 278 tests pass in the newly installed CPython 3.12 environment; `pip check` passes. Numerical examples reproduce. A November 26 live loader check accepts all 18 stations; the original archive is unchanged. Browser inspection verified both demand budgets, maps/tables and original four-station demo. Initial sandbox socket denial was resolved by the approved local server.
+- **Documentation:** README, final evidence report, exact feedback mapping, grading/readiness assessment, operational limits and four-minute presentation sequence completed. Raw historical inputs remain ignored; analytical summaries are packaged for offline use.
+
+The fresh October result favors service on average but not every period. This has not changed the model, scenario selection or original September evidence. Remaining empirical limits are fixed stock, one new month, censored completed trips, selective observation coverage, unmodeled diversion/operator moves and local rather than global service search. These are disclosed rather than hidden behind further interface features.
+
+Owner deliverable remaining: rehearse/record and submit the final presentation. The code deliverable is a feature branch based on the published baseline; merging it or hosting a public service is distinct from local completion. Clean-export and final branch delivery details are recorded in `docs/final-readiness.md`.

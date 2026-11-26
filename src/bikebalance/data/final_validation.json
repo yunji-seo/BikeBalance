@@ -1,0 +1,59 @@
+{
+  "comparison": [
+    {
+      "Budget": 12,
+      "No Action losses": 30.80952380952381,
+      "Inventory MILP losses": 28.214285714285715,
+      "Demand-aware losses": 23.392857142857142,
+      "Paired difference": -4.821428571428571,
+      "95% date-bootstrap": "[-5.738, -3.916]",
+      "Worse periods": 2,
+      "Periods": 84
+    },
+    {
+      "Budget": 20,
+      "No Action losses": 30.80952380952381,
+      "Inventory MILP losses": 27.595238095238095,
+      "Demand-aware losses": 20.595238095238095,
+      "Paired difference": -7.0,
+      "95% date-bootstrap": "[-8.369, -5.654]",
+      "Worse periods": 3,
+      "Periods": 84
+    }
+  ],
+  "observations": {
+    "quality": {
+      "archive_names_disagree": 0,
+      "archive_change_rows": 98855,
+      "rejected_status_rows": 44,
+      "stale_or_unknown_age": 4,
+      "restricted_or_unknown_service": 44,
+      "valid_status_rows": 98811,
+      "stations_with_status": 18,
+      "archive_empty_records": 6798,
+      "archive_full_records": 3198
+    },
+    "eligible_pairs": 468,
+    "candidate_pairs": 1008,
+    "results": {
+      "empty": {
+        "observed": 0.188,
+        "predicted": 0.1547,
+        "brier": 0.138,
+        "persistence_brier": 0.2073
+      },
+      "full": {
+        "observed": 0.0449,
+        "predicted": 0.0286,
+        "brier": 0.0378,
+        "persistence_brier": 0.0513
+      }
+    },
+    "meaning": "Point-state validation at eligible provider times; not rider failures or counterfactual plan validation"
+  },
+  "protocol": "DEVELOPMENT.md at d47e624",
+  "input_hashes": {
+    "202610-bluebikes-tripdata.zip": "fc8e9abb37ebae9c3ce4bba942fad44307b5aeb5c871693439787b64c6b01ded",
+    "202610-blue-bikes-stats.parquet": "cb659eeeeee9203f4ce93af0779de4447022d86a6d3faa4721b7bf93b8ce7459"
+  }
+}

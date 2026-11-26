@@ -100,12 +100,12 @@ def trips(stations, qc):
     return pd.concat(totals, axis=1), od.reset_index().sort_values("rides", ascending=False)
 
 
-def availability(stations, qc):
-    files = [RAW / f"{m}-blue-bikes-stats.parquet" for m in MONTHS]
+def availability(stations, qc, *, months=MONTHS, start=START, stop=STOP):
+    files = [RAW / f"{m}-blue-bikes-stats.parquet" for m in months]
     frames = [pd.read_parquet(p, filters=[("nuid", "in", stations.station_id.tolist())]) for p in files]
     a = pd.concat(frames, ignore_index=True).rename(columns={"nuid": "station_id"})
     a["seen"] = pd.to_datetime(a.timestamp, utc=True)
-    a = a.loc[a.seen.between(START, STOP, inclusive="left")].copy()
+    a = a.loc[a.seen.between(start, stop, inclusive="left")].copy()
     qc["archive_names_disagree"] = int(a.name.ne(a.station_id.map(stations.set_index("station_id").name)).sum())
     extra = pd.DataFrame.from_records(a.extra.map(json.loads).tolist(), index=a.index)
     assert extra.uid.eq(a.station_id).all() and a.tag.eq("blue-bikes").all()

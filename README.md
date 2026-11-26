@@ -2,15 +2,19 @@
 
 ## Project overview
 
-BikeBalance is my MIT 1.125 Agentic Engineering term project. It studies bicycle rebalancing across 18 fixed Bluebikes stations near MIT in Cambridge. The dashboard compares inventory-based transfer plans. Separate Python modules forecast completed pickup and return demand, simulate shortages, and choose initial inventories using demand scenarios.
+BikeBalance is my MIT 1.125 Agentic Engineering term project. It studies bicycle rebalancing across 18 fixed Bluebikes stations near MIT in Cambridge. The dashboard compares inventory-based plans and a reproducible demand-aware experiment, bringing inventory balance, forecast demand, simulated shortages and movement cost into one application.
+
+The [final validation report](analysis/final.md), [feedback response and readiness assessment](docs/final-readiness.md), [presentation walkthrough](docs/final-demo.md), and [development record](DEVELOPMENT.md) describe the completed final stretch.
 
 ## Features
 
 - **Dashboard:** load the saved Cambridge snapshot or try live GBFS data; edit targets and movement budget; compare No Action, deterministic Greedy and two-stage MILP; inspect maps, transfers, inventories and solver status.
 - **Forecasting and simulation:** station-specific clock and weekday/weekend profiles, chronological evaluation, linked-trip replay, separate pickup/return shortages and station risk summaries.
 - **Demand-aware optimization:** simulation-based local search over feasible initial inventories, with certified minimum transfer distance for each accepted inventory and separate evaluation paths.
+- **Integrated demand comparison:** precomputed, independently revalidated plans at budgets 12 and 20; separate simulated pickup/return losses; station forecasts, initial/post-transfer/end inventories, transfer maps, fitted versus evaluation results, paired variation and observed availability checks.
+- **Scenario replay:** download and reload inventory targets/budget, rejecting a recipe whose underlying station snapshot differs.
 
-Forecasting, simulation and demand-aware optimization run through Python and analysis scripts. **They are not integrated into the dashboard.** The project does not model vehicle routes, live dispatch or rider diversion.
+The demand view is a saved analytical experiment, not an on-demand forecast for edited or live stock. Its reproduction scripts call the existing forecast, optimizer and simulator. It runs offline without downloading individual trip histories or waiting for a service search. Editable inventory planning and the four-station example remain available. The project does not model vehicle routes, live dispatch or rider diversion.
 
 ## Installation and running the application
 
@@ -26,11 +30,15 @@ Open the local URL printed by Streamlit. On macOS/Linux, create the environment 
 
 The default Cambridge view uses a 12-bike budget. Edit targets or the budget, then select **Run all strategies**. **Plan details** contains the transfer map and tables; **MILP solver status** explains the numerical result. The sidebar's **Four-station example** demonstrates why nearest-pair Greedy can use more distance than MILP. [Dashboard walkthrough and inventory methods](docs/inventory.md)
 
+Select **Demand-aware comparison** in the sidebar, then toggle **Transfer budget (bikes)** between 12 and 20. The summary, station map, transfer list, forecast/stock table and uncertainty all refer to the selected saved plan. The original budget-20 reversal is explicitly retained. Expand **Observed availability and broader validation** for the separate October evaluation. Tables scroll horizontally and support full-screen viewing and CSV download. **Save or reload scenario** in inventory mode restores inputs only for the matching snapshot.
+
 ## Data sources
 
 The package includes one GBFS information/status capture dated **October 24, 2026, 17:53:54 UTC**, a verified 18-station cohort, and cropped Cambridge street centerlines for offline display. The capture comes from the earlier project prototype; its separate retrieval time was not recorded. The manifest preserves source URLs and hashes. Each selected station was matched to the operator's August 21 directory to verify Cambridge municipality and physical dock compatibility.
 
 The analysis uses August-September 2026 Bluebikes trips, CityBikes availability changes, Logan weather observations and MIT calendar dates. It retains trips connecting the cohort to the wider network. Historical downloads and joined databases are **not bundled**. Their URLs and hashes are in [analysis/inputs.json](analysis/inputs.json).
+
+The final evaluation adds October 1–28 trips and availability observations, with a protocol committed before downloading October outcomes. [October input URLs, retrieval times and hashes](analysis/final_inputs.json) preserve provenance. Only aggregate analytical outputs are bundled with the dashboard; raw October files remain ignored.
 
 See [data terms and attribution](DATA_LICENSES.md), the [source and join inventory](analysis/sources.md), and the [exploratory study](analysis/README.md). The full GBFS feed pair is retained as one integrated offline fixture so the loader's integrity checks and complete-snapshot fallback remain reproducible.
 
@@ -44,6 +52,8 @@ See [data terms and attribution](DATA_LICENSES.md), the [source and join invento
 | `dashboard.py`, `charts.py`, `app.py` | Streamlit controls, tables and offline Plotly maps |
 | `forecast.py`, `simulation.py` | Historical demand windows and linked pickup/return replay |
 | `service_optimize.py` | Demand-aware inventory search and independent physical-plan checks |
+| `experiments.py`, `service_dashboard.py`, root `service_view.py` | Shared scoring, validated saved-report loading and demand presentation |
+| `recipe.py` | Versioned inventory recipes bound to station stock and capacities |
 | `analysis/`, `examples/`, `tests/` | Reproducible studies, small examples and automated tests |
 
 Module filenames in the table are under `src/bikebalance/` unless a different location is shown.
@@ -66,6 +76,8 @@ For the saved 60-minute Cambridge scenario, the held-out results are:
 
 These are simulated means over eight September evaluation paths. The demand-aware plans were chosen on eight August paths. Budget 12 improves the held-out shortage result; budget 20 makes it worse despite lower optimization-sample loss. Both searches reached a one-bike local optimum, with global service optimality unproven.
 
+The broader frozen October evaluation covers **28 dates × three times of day**, with August-only fitting. Demand-aware minus inventory MILP differences average **−4.821** simulated requests/hour at budget 12 (date-bootstrap 95% interval **[−5.738, −3.916]**) and **−7.000** at budget 20 (**[−8.369, −5.654]**). Service was worse in **2/84** and **3/84** periods. These are fixed-stock counterfactual results for this cohort, not estimates of actual prevented rider failures. Movement distance increases, and inventory balance often worsens. [Complete results and reversal investigation](analysis/final.md)
+
 ## Testing and reproducibility
 
 ```powershell
@@ -74,7 +86,7 @@ These are simulated means over eight September evaluation paths. The demand-awar
 .\.venv\Scripts\python.exe examples/compare_baselines.py
 ```
 
-The publication baseline has **253 passing tests**. The suite covers loading and fallback, scenario and transfer validation, independent exhaustive optimization checks, solver failures, dashboard interactions, chronological forecasting, event ordering, OD cancellation, boundary conservation and demand-aware search.
+The midpoint baseline had **253 passing tests**. The final suite adds saved-report reconciliation, original-target deviation for service plans, paired date-level uncertainty, both dashboard budgets, artifact failures and scenario replay. The suite also covers loading and fallback, independent exhaustive optimization checks, solver failures, chronological forecasting, event ordering, OD cancellation and boundary conservation. See the [verification record](docs/final-readiness.md) for the final executed count and environment checks.
 
 The four-station example gives zero target deviation for both active plans: Greedy moves A→X and B→Y for **10 bike-km**, while MILP moves A→Y and B→X for the independently verified **6 bike-km** optimum.
 
@@ -92,8 +104,21 @@ The first command downloads approximately 175 MiB and verifies pinned hashes; ca
 
 Use the saved recipes, seed 1125 and locked dependencies to reproduce demand paths and objectives. Equal-cost MILP transfer lists may differ across solver/library versions; compare independently evaluated objective values and feasibility. Runtime is machine-dependent. Re-running the studies rewrites report files, including measured planning times.
 
+To reproduce the final dashboard and evaluation after fetching the original inputs (the original pilot need not be rebuilt for these commands):
+
+```powershell
+.\.venv\Scripts\python.exe analysis/final_fetch.py
+.\.venv\Scripts\python.exe analysis/build_dashboard.py
+.\.venv\Scripts\python.exe analysis/final_study.py
+.\.venv\Scripts\python.exe analysis/reversal_study.py
+```
+
+The October download is approximately 42 MiB. The scripts enumerate complete historical paths rather than sampling them; only descriptive date-bootstrap intervals use random draws (2,000, seed 20261126). Full evaluation takes several minutes depending on hardware. Final outputs are `analysis/final_results.json`, `analysis/reversal_results.json`, and the package's `service_demo.json`/`final_validation.json`. The saved dashboard is usable immediately after install without running any historical study.
+
 ## Limitations and acknowledgments
 
-Eight weeks of completed trips cannot identify latent requests, abandoned rides or all seasonal patterns. Irregular CityBikes observations support limited empty/full point-state checks, not continuous stockout durations or lost-demand validation. The October inventory is replayed against historical demand patterns as a counterfactual. Better inventory balance or lower fitted simulated loss does not establish improved rider service. All initial rebalancing is assumed complete before the planning horizon; travel operations, fleet types and diversion are not modeled.
+August training and the September/October evaluations cannot identify latent requests, abandoned rides or all seasonal patterns. Irregular CityBikes observations support limited empty/full point-state checks, not continuous stockout durations or lost-demand validation. The October inventory is replayed against historical demand patterns as a counterfactual. Better inventory balance or lower fitted simulated loss does not establish improved rider service. Transfers are assumed complete before the horizon; bike-kilometers are a movement-cost proxy, not a rebalancing vehicle route. A locally optimal inventory need not yield globally optimal service. Travel operations, fleet-type preferences and diversion are not modeled.
+
+The inventory methods restrict transfers to initial target surplus/deficit pairs. Demand-aware search permits other physically feasible direct net-donor/net-receiver moves. They share starting stock, capacities, distance convention, movement ceiling and evaluation paths, but differ in both objective and target restrictions. Reported performance therefore compares these policies; it does not isolate an objective-only treatment effect.
 
 The proposal, station selection and prototype are by Yunji Seo ([proposal repository](https://github.com/yunji-seo/ps06)). Bluebikes/Lyft, CityBikes contributors, Cambridge GIS, Iowa Environmental Mesonet and MIT Registrar supplied the referenced data. Python, pandas, NumPy, SciPy/HiGHS, Streamlit, Plotly, PyArrow and pytest support the implementation; Matplotlib generates the analysis figures. OpenAI Codex assisted with implementation, testing, verification and documentation. Data retain their providers' terms; see [DATA_LICENSES.md](DATA_LICENSES.md).

@@ -1,0 +1,16 @@
+{
+  "202610-bluebikes-tripdata.zip": {
+    "url": "https://s3.amazonaws.com/hubway-data/202610-bluebikes-tripdata.zip",
+    "retrieved_utc": "2026-11-26T22:41:21.334585+00:00",
+    "last_modified": "Thu, 05 Nov 2026 17:08:49 GMT",
+    "bytes": 31339802,
+    "sha256": "fc8e9abb37ebae9c3ce4bba942fad44307b5aeb5c871693439787b64c6b01ded"
+  },
+  "202610-blue-bikes-stats.parquet": {
+    "url": "https://data.citybik.es/dumps/by-network/2026/202610-blue-bikes-stats.parquet",
+    "retrieved_utc": "2026-11-26T22:41:25.754078+00:00",
+    "last_modified": "Fri, 20 Nov 2026 20:10:07 GMT",
+    "bytes": 12555096,
+    "sha256": "cb659eeeeee9203f4ce93af0779de4447022d86a6d3faa4721b7bf93b8ce7459"
+  }
+}
