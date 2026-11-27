@@ -1,5 +1,7 @@
 """Lexicographic local search on the full coupled simulation of fixed demand paths."""
 from dataclasses import dataclass, replace
+from math import isfinite
+from numbers import Real
 from time import perf_counter
 
 from .evaluate import Transfer, evaluate
@@ -113,7 +115,7 @@ class _SearchStop(Exception):
 
 def optimize_service(
     scenario: Scenario, paths, *, initial_plans=(), max_iterations=30,
-    max_evaluations=10_000, routing_time_limit=2.0,
+    max_evaluations=10_000, routing_time_limit=2.0, time_limit=None,
 ) -> ServiceOptimization:
     """Best-improvement one-bike search using fixed, equally weighted network paths.
 
@@ -125,11 +127,17 @@ def optimize_service(
     A complete final neighborhood certifies only a one-bike local optimum.
     Budget zero, or zero loss at zero distance, allows a global certificate.
     Limits and backend failures return the best fully validated incumbent.
+    Optional wall time is checked between evaluations/routing calls, after first
+    assessing No Action. An active simulation or bounded routing call may finish
+    after this soft deadline. None preserves the original unlimited behavior.
     """
     max_iterations = nonnegative_int(max_iterations, "max_iterations")
     max_evaluations = nonnegative_int(max_evaluations, "max_evaluations")
     if max_evaluations == 0:
         raise ValueError("max_evaluations must be positive")
+    if time_limit is not None and (isinstance(time_limit, bool) or not isinstance(time_limit, Real)
+                                   or not isfinite(time_limit) or time_limit <= 0):
+        raise ValueError("time_limit must be finite and positive")
     # Let the established optimizer validate its time-limit option, even at B=0.
     optimize(scenario.with_budget(0), time_limit=routing_time_limit)
     fixed = _fixed_paths(scenario, paths)
@@ -143,6 +151,10 @@ def optimize_service(
     best_stock = initial
     iterations = routing_calls = 0
     started = perf_counter()
+
+    def check_time():
+        if best_plan is not None and time_limit is not None and perf_counter() - started >= time_limit:
+            raise _SearchStop("time_limit", "wall-time limit reached; best validated incumbent returned")
 
     def result(status, message, *, certified=False):
         return ServiceOptimization(best_plan, best_loss, status, message, iterations,
@@ -163,6 +175,7 @@ def optimize_service(
     def route(stock):
         nonlocal routing_calls
         if stock not in routes:
+            check_time()
             routing_calls += 1
             target = scenario.with_targets(dict(zip(ids, stock, strict=True)))
             try:
@@ -184,6 +197,7 @@ def optimize_service(
 
     def consider(stock):
         nonlocal best_plan, best_loss, best_stock
+        check_time()
         loss = assess(stock)
         if best_loss is not None and loss.total > best_loss.total:
             return

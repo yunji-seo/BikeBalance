@@ -14,6 +14,7 @@ from bikebalance.scenario import Scenario
 CAMBRIDGE = "Cambridge network"
 SYNTHETIC = "Four-station example"
 SERVICE = "Demand-aware comparison"
+LIVE = "Live Planning"
 st.set_page_config(page_title="BikeBalance · Station planning", page_icon="🚲", layout="wide")
 st.html("""<style>
   [data-testid="stMainBlockContainer"] {padding-top:3.5rem}
@@ -112,12 +113,16 @@ def main():
     with st.sidebar:
         st.markdown("## :material/directions_bike: BikeBalance")
         st.divider()
-        network = st.selectbox("Scenario", [CAMBRIDGE, SYNTHETIC, SERVICE])
-        if network == SERVICE:
+        network = st.selectbox("Scenario", [CAMBRIDGE, SYNTHETIC, SERVICE, LIVE])
+        if network in (SERVICE, LIVE):
             refresh = False
         else:
             synthetic = network == SYNTHETIC
             refresh = not synthetic and st.button("Try live Bluebikes data")
+    if network == LIVE:
+        from live_view import render
+        render()
+        return
     if network == SERVICE:
         from service_view import render
         render()
