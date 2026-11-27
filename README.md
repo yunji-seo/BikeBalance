@@ -4,17 +4,20 @@
 
 BikeBalance is my MIT 1.125 Agentic Engineering term project. It studies bicycle rebalancing across 18 fixed Bluebikes stations near MIT in Cambridge. The dashboard compares inventory-based plans and a reproducible demand-aware experiment, bringing inventory balance, forecast demand, simulated shortages and movement cost into one application.
 
+**Live Planning** now retrieves current inventories and generates new 60-minute demand-aware plans directly in the dashboard. [Workflow, validation and limitations](docs/live-planning.md)
+
 The [final validation report](analysis/final.md), [feedback response and readiness assessment](docs/final-readiness.md), [presentation walkthrough](docs/final-demo.md), and [development record](DEVELOPMENT.md) describe the completed final stretch.
 
 ## Features
 
+- **Live Planning:** validated current inventories for all 18 stations, configurable bike budget including zero, current-clock forecasts, dynamic No Action/Greedy/Inventory MILP/Demand-aware comparison, independent feasibility checks, observed/forecast/post-transfer tables, interactive maps and measured solver/search runtime. Archived fallback is explicitly labeled and cannot generate a live plan.
 - **Dashboard:** load the saved Cambridge snapshot or try live GBFS data; edit targets and movement budget; compare No Action, deterministic Greedy and two-stage MILP; inspect maps, transfers, inventories and solver status.
 - **Forecasting and simulation:** station-specific clock and weekday/weekend profiles, chronological evaluation, linked-trip replay, separate pickup/return shortages and station risk summaries.
-- **Demand-aware optimization:** simulation-based local search over feasible initial inventories, with certified minimum transfer distance for each accepted inventory and separate evaluation paths.
+- **Demand-aware optimization:** simulation-based local search over feasible initial inventories, with certified minimum transfer distance for each accepted inventory; saved studies retain separate evaluation paths.
 - **Integrated demand comparison:** precomputed, independently revalidated plans at budgets 12 and 20; separate simulated pickup/return losses; station forecasts, initial/post-transfer/end inventories, transfer maps, fitted versus evaluation results, paired variation and observed availability checks.
 - **Scenario replay:** download and reload inventory targets/budget, rejecting a recipe whose underlying station snapshot differs.
 
-The demand view is a saved analytical experiment, not an on-demand forecast for edited or live stock. Its reproduction scripts call the existing forecast, optimizer and simulator. It runs offline without downloading individual trip histories or waiting for a service search. Editable inventory planning and the four-station example remain available. The project does not model vehicle routes, live dispatch or rider diversion.
+The **Demand-aware comparison** view remains the saved analytical experiment and runs offline. **Live Planning** is a separate current-data workflow; its service estimates use the same forecast paths as optimization and are not held-out results or observed improvements. Editable inventory planning, midpoint results, October validation and the four-station example remain available. The project does not model vehicle routes, live dispatch or rider diversion.
 
 ## Installation and running the application
 
@@ -27,6 +30,8 @@ python -m venv .venv
 ```
 
 Open the local URL printed by Streamlit. On macOS/Linux, create the environment with `python3.12 -m venv .venv` and use `.venv/bin/python` in place of the Windows executable. Installation needs internet access; the default dashboard and test suite then run offline. No map API key is needed.
+
+For current planning, select **Live Planning → Refresh live inventories**, set **Transfer budget**, then **Generate live plans**. First use automatically prepares the frozen August model from a checksum-verified 22 MB public download (or existing verified analysis input). The raw archive stays in ignored local storage; later runs reuse the model in memory. Live feeds still require network access. Inspect a strategy's transfers, post-transfer inventory and map. Refreshing or changing the budget clears the previous result. Data older than 15 minutes, missing stations or failed service/physical checks disable planning; the archive is never silently substituted into this mode.
 
 The default Cambridge view uses a 12-bike budget. Edit targets or the budget, then select **Run all strategies**. **Plan details** contains the transfer map and tables; **MILP solver status** explains the numerical result. The sidebar's **Four-station example** demonstrates why nearest-pair Greedy can use more distance than MILP. [Dashboard walkthrough and inventory methods](docs/inventory.md)
 
@@ -54,6 +59,7 @@ See [data terms and attribution](DATA_LICENSES.md), the [source and join invento
 | `service_optimize.py` | Demand-aware inventory search and independent physical-plan checks |
 | `experiments.py`, `service_dashboard.py`, root `service_view.py` | Shared scoring, validated saved-report loading and demand presentation |
 | `recipe.py` | Versioned inventory recipes bound to station stock and capacities |
+| `live_demand.py`, `live_planning.py`, root `live_view.py` | Verified frozen training source, fresh-data admission, dynamic four-policy orchestration and live dashboard |
 | `analysis/`, `examples/`, `tests/` | Reproducible studies, small examples and automated tests |
 
 Module filenames in the table are under `src/bikebalance/` unless a different location is shown.
@@ -86,7 +92,7 @@ The broader frozen October evaluation covers **28 dates × three times of day**,
 .\.venv\Scripts\python.exe examples/compare_baselines.py
 ```
 
-The midpoint baseline had **253 passing tests**. The final suite adds saved-report reconciliation, original-target deviation for service plans, paired date-level uncertainty, both dashboard budgets, artifact failures and scenario replay. The suite also covers loading and fallback, independent exhaustive optimization checks, solver failures, chronological forecasting, event ordering, OD cancellation and boundary conservation. See the [verification record](docs/final-readiness.md) for the final executed count and environment checks.
+The midpoint baseline had **253 passing tests**, and the preserved final integration had **278**. Live Planning adds tests for fresh/stale/incomplete feeds, hash-verified model preparation, current clock boundaries, zero/binding budgets, infeasible inputs, soft search deadlines, physical conservation, solver failures, rendered maps and repeated dashboard interactions. The suite also retains independent exhaustive optimization checks, chronological forecasting, event ordering, OD cancellation and boundary conservation. See the [live verification record](docs/live-planning.md) and [preserved final verification](docs/final-readiness.md).
 
 The four-station example gives zero target deviation for both active plans: Greedy moves A→X and B→Y for **10 bike-km**, while MILP moves A→Y and B→X for the independently verified **6 bike-km** optimum.
 
