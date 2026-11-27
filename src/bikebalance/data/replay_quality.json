@@ -1,0 +1,414 @@
+{
+  "records": 109581,
+  "stations_observed": 18,
+  "invalid_records": 5526,
+  "invalid_reasons": {
+    "physical;": 5482,
+    "service;": 38,
+    "service;provider_time;": 4,
+    "service;physical;": 2
+  },
+  "collector_provider_lag_seconds": {
+    "0.0": 11.0,
+    "0.5": 93.0,
+    "0.95": 157.0,
+    "1.0": 1051.0
+  },
+  "repeated_provider_timestamps_with_different_stock": 7331,
+  "stations": [
+    {
+      "station_id": "0208190e-851c-417d-8bc7-1b218db97fbf",
+      "records": 4418,
+      "invalid": 342,
+      "usable_capacity_min": 7,
+      "usable_capacity_max": 27,
+      "capacity_changes": 2677,
+      "collection_gap_median_seconds": 177.0,
+      "collection_gap_p95_seconds": 1993.1999999999898
+    },
+    {
+      "station_id": "13918b3b-9ac5-4968-a74d-e40dd3bc952e",
+      "records": 2892,
+      "invalid": 331,
+      "usable_capacity_min": 16,
+      "usable_capacity_max": 21,
+      "capacity_changes": 1812,
+      "collection_gap_median_seconds": 179.0,
+      "collection_gap_p95_seconds": 2820.0
+    },
+    {
+      "station_id": "2241260819676115550",
+      "records": 1161,
+      "invalid": 2,
+      "usable_capacity_min": 20,
+      "usable_capacity_max": 27,
+      "capacity_changes": 688,
+      "collection_gap_median_seconds": 238.0,
+      "collection_gap_p95_seconds": 9485.999999999995
+    },
+    {
+      "station_id": "533620e8-00ff-494a-b288-bd67602bc98e",
+      "records": 5705,
+      "invalid": 465,
+      "usable_capacity_min": 19,
+      "usable_capacity_max": 29,
+      "capacity_changes": 3534,
+      "collection_gap_median_seconds": 119.0,
+      "collection_gap_p95_seconds": 1381.0
+    },
+    {
+      "station_id": "70f20fcb-8e63-4015-9007-b97c525ab0a9",
+      "records": 4783,
+      "invalid": 360,
+      "usable_capacity_min": 0,
+      "usable_capacity_max": 21,
+      "capacity_changes": 3130,
+      "collection_gap_median_seconds": 180.0,
+      "collection_gap_p95_seconds": 1920.0
+    },
+    {
+      "station_id": "986068c4-d11a-465a-b8d0-bd0960c57f51",
+      "records": 8509,
+      "invalid": 29,
+      "usable_capacity_min": 8,
+      "usable_capacity_max": 17,
+      "capacity_changes": 5459,
+      "collection_gap_median_seconds": 119.0,
+      "collection_gap_p95_seconds": 959.0
+    },
+    {
+      "station_id": "ce55d1b1-4267-40a9-ad44-5eab888ce18a",
+      "records": 2037,
+      "invalid": 61,
+      "usable_capacity_min": 11,
+      "usable_capacity_max": 25,
+      "capacity_changes": 1227,
+      "collection_gap_median_seconds": 182.0,
+      "collection_gap_p95_seconds": 4920.25
+    },
+    {
+      "station_id": "dd05a440-f881-410c-a071-864da11c634a",
+      "records": 3630,
+      "invalid": 203,
+      "usable_capacity_min": 0,
+      "usable_capacity_max": 21,
+      "capacity_changes": 2288,
+      "collection_gap_median_seconds": 180.0,
+      "collection_gap_p95_seconds": 2460.0
+    },
+    {
+      "station_id": "f1cafe36-f800-41f6-b74d-73953cb6394c",
+      "records": 6202,
+      "invalid": 306,
+      "usable_capacity_min": 15,
+      "usable_capacity_max": 29,
+      "capacity_changes": 3845,
+      "collection_gap_median_seconds": 120.0,
+      "collection_gap_p95_seconds": 1379.0
+    },
+    {
+      "station_id": "f6df6c1a-064f-428a-951c-2069a081b9df",
+      "records": 7659,
+      "invalid": 418,
+      "usable_capacity_min": 11,
+      "usable_capacity_max": 21,
+      "capacity_changes": 4747,
+      "collection_gap_median_seconds": 120.0,
+      "collection_gap_p95_seconds": 1021.1499999999996
+    },
+    {
+      "station_id": "f83493c0-0de8-11e7-991c-3863bb43a7d0",
+      "records": 14935,
+      "invalid": 101,
+      "usable_capacity_min": 2,
+      "usable_capacity_max": 34,
+      "capacity_changes": 9969,
+      "collection_gap_median_seconds": 62.0,
+      "collection_gap_p95_seconds": 481.0
+    },
+    {
+      "station_id": "f8349824-0de8-11e7-991c-3863bb43a7d0",
+      "records": 3405,
+      "invalid": 242,
+      "usable_capacity_min": 12,
+      "usable_capacity_max": 17,
+      "capacity_changes": 2136,
+      "collection_gap_median_seconds": 180.0,
+      "collection_gap_p95_seconds": 2750.449999999995
+    },
+    {
+      "station_id": "f8349de4-0de8-11e7-991c-3863bb43a7d0",
+      "records": 7246,
+      "invalid": 307,
+      "usable_capacity_min": 29,
+      "usable_capacity_max": 38,
+      "capacity_changes": 4521,
+      "collection_gap_median_seconds": 119.0,
+      "collection_gap_p95_seconds": 1080.0
+    },
+    {
+      "station_id": "f834a7d1-0de8-11e7-991c-3863bb43a7d0",
+      "records": 6080,
+      "invalid": 434,
+      "usable_capacity_min": 3,
+      "usable_capacity_max": 22,
+      "capacity_changes": 3795,
+      "collection_gap_median_seconds": 121.0,
+      "collection_gap_p95_seconds": 1382.0
+    },
+    {
+      "station_id": "f834b99d-0de8-11e7-991c-3863bb43a7d0",
+      "records": 10531,
+      "invalid": 951,
+      "usable_capacity_min": 13,
+      "usable_capacity_max": 22,
+      "capacity_changes": 7112,
+      "collection_gap_median_seconds": 61.0,
+      "collection_gap_p95_seconds": 721.0
+    },
+    {
+      "station_id": "f83513a7-0de8-11e7-991c-3863bb43a7d0",
+      "records": 4157,
+      "invalid": 301,
+      "usable_capacity_min": 13,
+      "usable_capacity_max": 22,
+      "capacity_changes": 2652,
+      "collection_gap_median_seconds": 179.0,
+      "collection_gap_p95_seconds": 2176.0
+    },
+    {
+      "station_id": "f835141c-0de8-11e7-991c-3863bb43a7d0",
+      "records": 8798,
+      "invalid": 121,
+      "usable_capacity_min": 1,
+      "usable_capacity_max": 22,
+      "capacity_changes": 5524,
+      "collection_gap_median_seconds": 119.0,
+      "collection_gap_p95_seconds": 958.0
+    },
+    {
+      "station_id": "f8351e42-0de8-11e7-991c-3863bb43a7d0",
+      "records": 7433,
+      "invalid": 552,
+      "usable_capacity_min": 17,
+      "usable_capacity_max": 26,
+      "capacity_changes": 4777,
+      "collection_gap_median_seconds": 119.0,
+      "collection_gap_p95_seconds": 1020.0
+    }
+  ],
+  "full_network_candidates": 1792,
+  "full_network_eligible": 0,
+  "legacy_candidates": 84,
+  "legacy_eligible": 0,
+  "rejection_combinations": {
+    "stale_or_future;unsynchronized;capacity_changed_before_issue": 1325,
+    "stale_or_future;invalid_latest;unsynchronized;capacity_changed_before_issue": 397,
+    "stale_or_future;unsynchronized": 31,
+    "invalid_latest;capacity_changed_before_issue": 10,
+    "unsynchronized;capacity_changed_before_issue": 8,
+    "invalid_latest;unsynchronized;capacity_changed_before_issue": 7,
+    "missing;stale_or_future;unsynchronized;capacity_changed_before_issue": 6,
+    "stale_or_future;invalid_latest;unsynchronized": 6,
+    "capacity_changed_before_issue": 2
+  },
+  "full_network_issue_counts": {
+    "missing": 6,
+    "stale": 1765,
+    "invalid": 420,
+    "unstable_capacity": 1755
+  },
+  "full_network_synchronized": 12,
+  "ranking": [
+    {
+      "station_id": "f834a7d1-0de8-11e7-991c-3863bb43a7d0",
+      "name": "One Kendall Square at Hampshire St / Portland St",
+      "eligible_times": 418
+    },
+    {
+      "station_id": "f83513a7-0de8-11e7-991c-3863bb43a7d0",
+      "name": "University Park",
+      "eligible_times": 405
+    },
+    {
+      "station_id": "0208190e-851c-417d-8bc7-1b218db97fbf",
+      "name": "Main Street/Albany Street/Technology Square",
+      "eligible_times": 400
+    },
+    {
+      "station_id": "70f20fcb-8e63-4015-9007-b97c525ab0a9",
+      "name": "Harvard St at Greene-Rose Heritage Park",
+      "eligible_times": 391
+    },
+    {
+      "station_id": "dd05a440-f881-410c-a071-864da11c634a",
+      "name": "Ames St at Broadway",
+      "eligible_times": 386
+    },
+    {
+      "station_id": "f8349824-0de8-11e7-991c-3863bb43a7d0",
+      "name": "Lafayette Square at Mass Ave / Main St / Columbia St",
+      "eligible_times": 371
+    },
+    {
+      "station_id": "533620e8-00ff-494a-b288-bd67602bc98e",
+      "name": "MIT Hayward St at Amherst St",
+      "eligible_times": 359
+    },
+    {
+      "station_id": "13918b3b-9ac5-4968-a74d-e40dd3bc952e",
+      "name": "Galileo Galilei Way at Main Street",
+      "eligible_times": 346
+    },
+    {
+      "station_id": "986068c4-d11a-465a-b8d0-bd0960c57f51",
+      "name": "Mass Ave/Lafayette Square",
+      "eligible_times": 346
+    },
+    {
+      "station_id": "f1cafe36-f800-41f6-b74d-73953cb6394c",
+      "name": "MIT Carleton St at Amherst St",
+      "eligible_times": 346
+    },
+    {
+      "station_id": "f6df6c1a-064f-428a-951c-2069a081b9df",
+      "name": "Mass Ave at Albany St",
+      "eligible_times": 336
+    },
+    {
+      "station_id": "f8349de4-0de8-11e7-991c-3863bb43a7d0",
+      "name": "MIT Stata Center at Vassar St / Main St",
+      "eligible_times": 312
+    },
+    {
+      "station_id": "f835141c-0de8-11e7-991c-3863bb43a7d0",
+      "name": "MIT Pacific St at Purrington St",
+      "eligible_times": 310
+    },
+    {
+      "station_id": "ce55d1b1-4267-40a9-ad44-5eab888ce18a",
+      "name": "Broadway at Kittie Knox Bike Path",
+      "eligible_times": 307
+    },
+    {
+      "station_id": "f8351e42-0de8-11e7-991c-3863bb43a7d0",
+      "name": "Kendall T",
+      "eligible_times": 298
+    },
+    {
+      "station_id": "f834b99d-0de8-11e7-991c-3863bb43a7d0",
+      "name": "Ames St at Main St",
+      "eligible_times": 260
+    },
+    {
+      "station_id": "2241260819676115550",
+      "name": "Center Plaza",
+      "eligible_times": 186
+    },
+    {
+      "station_id": "f83493c0-0de8-11e7-991c-3863bb43a7d0",
+      "name": "MIT at Mass Ave / Amherst St",
+      "eligible_times": 144
+    }
+  ],
+  "selected_ids": [
+    "0208190e-851c-417d-8bc7-1b218db97fbf",
+    "70f20fcb-8e63-4015-9007-b97c525ab0a9",
+    "f834a7d1-0de8-11e7-991c-3863bb43a7d0",
+    "f83513a7-0de8-11e7-991c-3863bb43a7d0"
+  ],
+  "restricted_eligible": 7,
+  "eligible_calendar": [
+    {
+      "stale": 0,
+      "invalid": 0,
+      "unstable_capacity": 0,
+      "max_age_seconds": 888.0,
+      "collector_spread_seconds": 542.0,
+      "provider_spread_seconds": 587.0,
+      "missing": 0,
+      "reasons": "",
+      "eligible": true,
+      "issue_utc": "2026-10-02T01:00:00+00:00"
+    },
+    {
+      "stale": 0,
+      "invalid": 0,
+      "unstable_capacity": 0,
+      "max_age_seconds": 575.0,
+      "collector_spread_seconds": 242.0,
+      "provider_spread_seconds": 233.0,
+      "missing": 0,
+      "reasons": "",
+      "eligible": true,
+      "issue_utc": "2026-10-06T21:45:00+00:00"
+    },
+    {
+      "stale": 0,
+      "invalid": 0,
+      "unstable_capacity": 0,
+      "max_age_seconds": 693.0,
+      "collector_spread_seconds": 599.0,
+      "provider_spread_seconds": 520.0,
+      "missing": 0,
+      "reasons": "",
+      "eligible": true,
+      "issue_utc": "2026-10-08T12:30:00+00:00"
+    },
+    {
+      "stale": 0,
+      "invalid": 0,
+      "unstable_capacity": 0,
+      "max_age_seconds": 724.0,
+      "collector_spread_seconds": 419.0,
+      "provider_spread_seconds": 485.0,
+      "missing": 0,
+      "reasons": "",
+      "eligible": true,
+      "issue_utc": "2026-10-09T15:00:00+00:00"
+    },
+    {
+      "stale": 0,
+      "invalid": 0,
+      "unstable_capacity": 0,
+      "max_age_seconds": 639.0,
+      "collector_spread_seconds": 422.0,
+      "provider_spread_seconds": 496.0,
+      "missing": 0,
+      "reasons": "",
+      "eligible": true,
+      "issue_utc": "2026-10-14T19:30:00+00:00"
+    },
+    {
+      "stale": 0,
+      "invalid": 0,
+      "unstable_capacity": 0,
+      "max_age_seconds": 514.0,
+      "collector_spread_seconds": 420.0,
+      "provider_spread_seconds": 415.0,
+      "missing": 0,
+      "reasons": "",
+      "eligible": true,
+      "issue_utc": "2026-10-17T20:45:00+00:00"
+    },
+    {
+      "stale": 0,
+      "invalid": 0,
+      "unstable_capacity": 0,
+      "max_age_seconds": 691.0,
+      "collector_spread_seconds": 542.0,
+      "provider_spread_seconds": 533.0,
+      "missing": 0,
+      "reasons": "",
+      "eligible": true,
+      "issue_utc": "2026-10-20T01:30:00+00:00"
+    }
+  ],
+  "restriction": "Fixed top four by individual qualifying availability coverage; selected before trip outcomes",
+  "protocol": "docs/historical-replay-protocol.md",
+  "input_hashes": {
+    "202610-bluebikes-tripdata.zip": "fc8e9abb37ebae9c3ce4bba942fad44307b5aeb5c871693439787b64c6b01ded",
+    "202610-blue-bikes-stats.parquet": "cb659eeeeee9203f4ce93af0779de4447022d86a6d3faa4721b7bf93b8ce7459"
+  },
+  "training_hash": "bbefb7b2d77bcd9ccaad50d1228a7226ab434c19006357a415a86f5b2dc18c23"
+}

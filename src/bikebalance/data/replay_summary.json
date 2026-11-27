@@ -1,0 +1,221 @@
+{
+  "summaries": {
+    "actual": {
+      "12": {
+        "periods": 7,
+        "dates": 7,
+        "mean": 0.14285714285714285,
+        "sd": 0.37796447300922725,
+        "p05": 0.0,
+        "p95": 0.6999999999999993,
+        "bootstrap_95": [
+          0.0,
+          0.42857142857142855
+        ],
+        "better": 0,
+        "tied": 6,
+        "worse": 1
+      },
+      "20": {
+        "periods": 7,
+        "dates": 7,
+        "mean": 0.14285714285714285,
+        "sd": 0.37796447300922725,
+        "p05": 0.0,
+        "p95": 0.6999999999999993,
+        "bootstrap_95": [
+          0.0,
+          0.42857142857142855
+        ],
+        "better": 0,
+        "tied": 6,
+        "worse": 1
+      }
+    },
+    "fixed": {
+      "12": {
+        "periods": 7,
+        "dates": 7,
+        "mean": 0.0,
+        "sd": 1.0,
+        "p05": -1.0,
+        "p95": 1.3999999999999986,
+        "bootstrap_95": [
+          -0.5714285714285714,
+          0.7142857142857143
+        ],
+        "better": 2,
+        "tied": 4,
+        "worse": 1
+      },
+      "20": {
+        "periods": 7,
+        "dates": 7,
+        "mean": 0.0,
+        "sd": 1.0,
+        "p05": -1.0,
+        "p95": 1.3999999999999986,
+        "bootstrap_95": [
+          -0.5714285714285714,
+          0.7142857142857143
+        ],
+        "better": 2,
+        "tied": 4,
+        "worse": 1
+      }
+    }
+  },
+  "periods": 7,
+  "budgets": [
+    12,
+    20
+  ],
+  "cohort": [
+    "0208190e-851c-417d-8bc7-1b218db97fbf",
+    "70f20fcb-8e63-4015-9007-b97c525ab0a9",
+    "f834a7d1-0de8-11e7-991c-3863bb43a7d0",
+    "f83513a7-0de8-11e7-991c-3863bb43a7d0"
+  ],
+  "rows": [
+    {
+      "issue_utc": "2026-10-02T01:00:00+00:00",
+      "budget": 12,
+      "actual_total_bikes": 19,
+      "actual_total_capacity": 79,
+      "actual_seconds": 0.7608615000499412,
+      "capacity_changed": 2,
+      "actual_difference": 0.0,
+      "fixed_difference": 0.0
+    },
+    {
+      "issue_utc": "2026-10-02T01:00:00+00:00",
+      "budget": 20,
+      "actual_total_bikes": 19,
+      "actual_total_capacity": 79,
+      "actual_seconds": 0.7626276999944821,
+      "capacity_changed": 2,
+      "actual_difference": 0.0,
+      "fixed_difference": 0.0
+    },
+    {
+      "issue_utc": "2026-10-06T21:45:00+00:00",
+      "budget": 12,
+      "actual_total_bikes": 4,
+      "actual_total_capacity": 78,
+      "actual_seconds": 0.5101313999621198,
+      "capacity_changed": 4,
+      "actual_difference": 0.0,
+      "fixed_difference": 0.0
+    },
+    {
+      "issue_utc": "2026-10-06T21:45:00+00:00",
+      "budget": 20,
+      "actual_total_bikes": 4,
+      "actual_total_capacity": 78,
+      "actual_seconds": 0.44525830005295575,
+      "capacity_changed": 4,
+      "actual_difference": 0.0,
+      "fixed_difference": 0.0
+    },
+    {
+      "issue_utc": "2026-10-08T12:30:00+00:00",
+      "budget": 12,
+      "actual_total_bikes": 41,
+      "actual_total_capacity": 79,
+      "actual_seconds": 0.7675017999717966,
+      "capacity_changed": 4,
+      "actual_difference": 0.0,
+      "fixed_difference": -1.0
+    },
+    {
+      "issue_utc": "2026-10-08T12:30:00+00:00",
+      "budget": 20,
+      "actual_total_bikes": 41,
+      "actual_total_capacity": 79,
+      "actual_seconds": 0.4603151000337675,
+      "capacity_changed": 4,
+      "actual_difference": 0.0,
+      "fixed_difference": -1.0
+    },
+    {
+      "issue_utc": "2026-10-09T15:00:00+00:00",
+      "budget": 12,
+      "actual_total_bikes": 42,
+      "actual_total_capacity": 80,
+      "actual_seconds": 0.329939299961552,
+      "capacity_changed": 3,
+      "actual_difference": 0.0,
+      "fixed_difference": 2.0
+    },
+    {
+      "issue_utc": "2026-10-09T15:00:00+00:00",
+      "budget": 20,
+      "actual_total_bikes": 42,
+      "actual_total_capacity": 80,
+      "actual_seconds": 0.2665689999703318,
+      "capacity_changed": 3,
+      "actual_difference": 0.0,
+      "fixed_difference": 2.0
+    },
+    {
+      "issue_utc": "2026-10-14T19:30:00+00:00",
+      "budget": 12,
+      "actual_total_bikes": 29,
+      "actual_total_capacity": 77,
+      "actual_seconds": 0.26440560002811253,
+      "capacity_changed": 4,
+      "actual_difference": 1.0,
+      "fixed_difference": 0.0
+    },
+    {
+      "issue_utc": "2026-10-14T19:30:00+00:00",
+      "budget": 20,
+      "actual_total_bikes": 29,
+      "actual_total_capacity": 77,
+      "actual_seconds": 0.273676700075157,
+      "capacity_changed": 4,
+      "actual_difference": 1.0,
+      "fixed_difference": 0.0
+    },
+    {
+      "issue_utc": "2026-10-17T20:45:00+00:00",
+      "budget": 12,
+      "actual_total_bikes": 19,
+      "actual_total_capacity": 80,
+      "actual_seconds": 0.22664210002403706,
+      "capacity_changed": 4,
+      "actual_difference": 0.0,
+      "fixed_difference": -1.0
+    },
+    {
+      "issue_utc": "2026-10-17T20:45:00+00:00",
+      "budget": 20,
+      "actual_total_bikes": 19,
+      "actual_total_capacity": 80,
+      "actual_seconds": 0.2799204000039026,
+      "capacity_changed": 4,
+      "actual_difference": 0.0,
+      "fixed_difference": -1.0
+    },
+    {
+      "issue_utc": "2026-10-20T01:30:00+00:00",
+      "budget": 12,
+      "actual_total_bikes": 9,
+      "actual_total_capacity": 78,
+      "actual_seconds": 0.10957850003615022,
+      "capacity_changed": 3,
+      "actual_difference": 0.0,
+      "fixed_difference": 0.0
+    },
+    {
+      "issue_utc": "2026-10-20T01:30:00+00:00",
+      "budget": 20,
+      "actual_total_bikes": 9,
+      "actual_total_capacity": 78,
+      "actual_seconds": 0.11457549990154803,
+      "capacity_changed": 3,
+      "actual_difference": 0.0,
+      "fixed_difference": 0.0
+    }
+  ]
+}

@@ -77,7 +77,19 @@ def generate(snapshot, model, budget, *, clock=None, service_time_limit=SERVICE_
     if tuple(sorted(model.ids)) != tuple(s.station_id for s in scenario.stations):
         raise ValueError("Forecast model station IDs differ from live cohort")
     forecast = model.forecast(issue, horizon_minutes=60)
-    paths = forecast.paths  # every strategy scored on exactly the same complete paths
+    strategies, inventory, service = compare_paths(scenario, forecast.paths, forecast.paths,
+                                                    service_time_limit=service_time_limit)
+    completed = utc(clock())
+    require_live(snapshot, completed)  # discard result if its observations expired during the solve
+    frozen_snapshot = gbfs.Snapshot(snapshot.stations.copy(deep=True), snapshot.source,
+                                    snapshot.information_time, snapshot.status_time)
+    return LivePlanning(issue, completed, frozen_snapshot, scenario, forecast, strategies,
+                        inventory, service, perf_counter() - started)
+
+
+def compare_paths(scenario, optimization_paths, evaluation_paths, *, service_time_limit=SERVICE_SECONDS):
+    """Generate policies from forecast paths only; independently score on common evaluation paths."""
+    paths = tuple(evaluation_paths)
     strategies = {}
 
     def add(label, transfers, status, elapsed):
@@ -99,15 +111,10 @@ def generate(snapshot, model, budget, *, clock=None, service_time_limit=SERVICE_
         certification(inventory), perf_counter() - tick)
     warm = [s.plan.transfers for label, s in strategies.items() if label != "No Action" and s.plan]
     tick = perf_counter()
-    service = optimize_service(scenario, paths, initial_plans=warm, time_limit=service_time_limit)
+    service = optimize_service(scenario, optimization_paths, initial_plans=warm, time_limit=service_time_limit)
     add("Demand-aware", None if service.plan is None else service.plan.transfers,
         service.status + ": " + service.message, perf_counter() - tick)
-    completed = utc(clock())
-    require_live(snapshot, completed)  # discard result if its observations expired during the solve
-    frozen_snapshot = gbfs.Snapshot(snapshot.stations.copy(deep=True), snapshot.source,
-                                    snapshot.information_time, snapshot.status_time)
-    return LivePlanning(issue, completed, frozen_snapshot, scenario, forecast, strategies,
-                        inventory, service, perf_counter() - started)
+    return strategies, inventory, service
 
 
 def comparison_table(result):

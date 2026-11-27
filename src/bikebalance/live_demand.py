@@ -25,16 +25,19 @@ def digest(path):
         return sha256(stream.read()).hexdigest()
 
 
-def source_file(cache_dir, existing=None):
+def source_file(cache_dir, existing=None, *, filename=None, url=None, sha256_digest=None):
     """Reuse only a hash-verified input; otherwise download atomically to local cache."""
+    filename = FILENAME if filename is None else filename
+    url = URL if url is None else url
+    expected = SHA256 if sha256_digest is None else sha256_digest
     if existing is not None and Path(existing).is_file():
-        if digest(existing) != SHA256:
+        if digest(existing) != expected:
             raise ValueError("Historical source hash differs; refusing unverified training data")
         return Path(existing)
     cache = Path(cache_dir)
-    target = cache / FILENAME
+    target = cache / filename
     if target.is_file():
-        if digest(target) != SHA256:
+        if digest(target) != expected:
             raise ValueError("Cached historical source hash differs; remove the corrupt local cache file")
         return target
     cache.mkdir(parents=True, exist_ok=True)
@@ -42,9 +45,9 @@ def source_file(cache_dir, existing=None):
     try:
         with NamedTemporaryFile(dir=cache, suffix=".download", delete=False) as output:
             temporary = Path(output.name)
-            with urlopen(URL, timeout=30) as response:
+            with urlopen(url, timeout=30) as response:
                 shutil.copyfileobj(response, output)
-        if digest(temporary) != SHA256:
+        if digest(temporary) != expected:
             raise ValueError("Downloaded historical source hash differs")
         temporary.replace(target)
     finally:
