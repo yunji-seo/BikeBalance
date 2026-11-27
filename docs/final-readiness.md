@@ -42,7 +42,19 @@ Recovered from the course's original Term Project text and the `Design BikeBalan
 - Second dated live loader check: all 18 stations validated from a live feed timestamped **2026-11-26 22:56:43 UTC**. The original October archive and all study inputs remained unchanged. This is a transient source check, not a new archived study scenario.
 - Original midpoint demo re-executed from hashed inputs; all original evaluation numbers reproduced. October final study and all eight reversal sensitivity runs executed successfully; all searches returned `local_optimum`.
 
-Final full-suite, clean-export and Git delivery evidence is appended after completion below.
+- Final full suite in the fresh environment: **278 passed in 25.01 seconds**; `pip check`: **No broken requirements found**. The scripted numerical examples also reproduce the certified 6/10 example and Cambridge budget results.
+- Clean Git source export of `9e6c3cf`, with no raw historical downloads: **278 passed in 16.00 seconds**. Package import was verified to resolve inside the export and both packaged budgets loaded. The first export check had six temporary-fixture setup errors because the custom test-cache parent did not exist; creating that harness directory resolved them without application changes.
+- Re-running the October fetch against cached files verified both pinned SHA-256 values and produced no tracked changes. `git diff --check` is clean. No raw/local data are tracked. The original optimization and production simulation files have no diff from the published midpoint baseline.
+
+## Git handoff
+
+The final work is on `final-demand-integration`, based on published `main` at `6bd32f2`:
+
+- `d47e624` — recover milestones and freeze the evaluation protocol.
+- `e1fdd1d` — integrate the demand comparison and validated scenario replay.
+- `9e6c3cf` — October validation, reversal diagnostics and final documentation.
+
+The final verification record is committed separately. This branch is prepared for review against `main`; there is no force push, unrelated change or automatic merge. The working repository is the existing `BikeBalance-publication` checkout. The older `BikeBalance` development history and synced project reference files are preserved.
 
 ## Remaining boundaries
 
