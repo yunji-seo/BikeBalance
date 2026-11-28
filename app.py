@@ -21,6 +21,12 @@ st.set_page_config(page_title="BikeBalance · Station planning", page_icon="🚲
 st.html("""<style>
   [data-testid="stMainBlockContainer"] {padding-top:3.5rem}
   [data-testid="stCaptionContainer"] p {color:#4d6664}
+  h1 {letter-spacing:-.035em; line-height:1.15}
+  h3 {letter-spacing:-.015em}
+  [data-testid="stMetricValue"] {font-variant-numeric:tabular-nums; font-size:1.9rem}
+  [data-testid="stDataFrame"] {border:1px solid #dce5df; border-radius:8px}
+  [data-baseweb="tab-list"] {gap:1.25rem}
+  button:focus-visible {outline:3px solid #12696a; outline-offset:3px}
   </style>""")
 
 
@@ -115,7 +121,10 @@ def main():
     with st.sidebar:
         st.markdown("## :material/directions_bike: BikeBalance")
         st.divider()
-        network = st.selectbox("Scenario", [CAMBRIDGE, SYNTHETIC, SERVICE, LIVE, REPLAY, AVAILABILITY])
+        network = st.selectbox("Scenario", [CAMBRIDGE, SYNTHETIC, SERVICE, LIVE, REPLAY, AVAILABILITY],
+                               key="workspace_mode", help="Choose a planning, analysis or learning workspace.")
+        from product_guide import navigation
+        navigation(network)
         if network in (SERVICE, LIVE, REPLAY, AVAILABILITY):
             refresh = False
         else:

@@ -141,3 +141,7 @@ August training and the September/October evaluations cannot identify latent req
 The inventory methods restrict transfers to initial target surplus/deficit pairs. Demand-aware search permits other physically feasible direct net-donor/net-receiver moves. They share starting stock, capacities, distance convention, movement ceiling and evaluation paths, but differ in both objective and target restrictions. Reported performance therefore compares these policies; it does not isolate an objective-only treatment effect.
 
 The proposal, station selection and prototype are by Yunji Seo ([proposal repository](https://github.com/yunji-seo/ps06)). Bluebikes/Lyft, CityBikes contributors, Cambridge GIS, Iowa Environmental Mesonet and MIT Registrar supplied the referenced data. Python, pandas, NumPy, SciPy/HiGHS, Streamlit, Plotly, PyArrow and pytest support the implementation; Matplotlib generates the analysis figures. OpenAI Codex assisted with implementation, testing, verification and documentation. Data retain their providers' terms; see [DATA_LICENSES.md](DATA_LICENSES.md).
+
+### Workspace navigation
+
+Use **Find a workspace** in the sidebar to browse Planning, Analysis and About destinations. **How to read the results** explains observed, forecast and simulated values and movement units. Availability subgroup tables prioritize key errors; full metrics and uncertainty remain expandable.

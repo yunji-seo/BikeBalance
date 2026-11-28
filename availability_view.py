@@ -144,7 +144,9 @@ def render():
         st.write("The unchanged August model predicts each station from a past observed inventory. "
                  "Follow-up is the nearest collection to 30 minutes, within 25–35 minutes. "
                  "All intervening records must pass quality, capacity and gap checks. Future values are used only for scoring.")
-        st.dataframe(score_table(validation["overall"]),hide_index=True,use_container_width=True)
+        st.dataframe(score_table(validation["overall"]),hide_index=True,use_container_width=True,
+                     column_config={name:st.column_config.NumberColumn(format="%.4f")
+                                    for name in ("Forecast","Persistence")})
         st.caption("Lower errors are better. Persistence holds the initial observed stock fixed. Brier scores compare "
                    "final empty/full probabilities to observed states, not whether a station was ever empty/full.")
         pairs = pd.DataFrame(validation["records"])
@@ -176,7 +178,16 @@ def render():
         group = st.selectbox("Compare prediction performance by", ["name","hour","day_type","demand_band"],
                              format_func={"name":"Station","hour":"Hour","day_type":"Day type","demand_band":"Forecast demand"}.get,
                              key="availability_group")
-        st.dataframe(pd.json_normalize(validation["groups"].get(group,[])),hide_index=True,use_container_width=True)
+        grouped = pd.json_normalize(validation["groups"].get(group,[]))
+        labels = {"group":"Group", "pairs":"Comparisons", "dates":"Dates",
+                  "inventory_mae":"Forecast error (bikes)", "persistence_mae":"Persistence error (bikes)",
+                  "empty.brier":"Empty-state score", "full.brier":"Full-state score"}
+        if not grouped.empty:
+            st.dataframe(grouped[list(labels)].rename(columns=labels),hide_index=True,use_container_width=True,
+                         column_config={label:st.column_config.NumberColumn(format="%.3f")
+                                        for field,label in labels.items() if field not in ("group","pairs","dates")})
+            with st.expander("All subgroup metrics and uncertainty intervals"):
+                st.dataframe(grouped,hide_index=True,use_container_width=True)
         with st.expander("Calibration, paired uncertainty and clock sensitivity"):
             st.json({"overall":validation["overall"],"provider_clock_sensitivity":validation["provider_clock_sensitivity"]})
             st.caption("Probability minus observed fraction below zero indicates underprediction. Intervals resample dates; "
