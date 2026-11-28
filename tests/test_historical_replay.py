@@ -263,6 +263,7 @@ def test_dashboard_replay_changes_invalidate_and_legacy_modes_survive(monkeypatc
     assert calls==[1]
     app.number_input(key="replay_budget").set_value(1).run()
     assert "replay_result" not in app.session_state
+    assert any("Inputs changed" in item.value for item in app.info)
     app.button(key="replay_generate").click().run()
     assert not app.exception and app.session_state["replay_result"].scenario.budget==1
     app.selectbox(key="replay_date").select("2026-10-09").run()
@@ -286,3 +287,5 @@ def test_dashboard_bad_historical_source_stays_retryable(monkeypatch):
     assert not app.exception and any("hash differs" in e.value for e in app.error)
     assert not app.button(key="replay_load").disabled
     assert not any(b.label=="Generate replay plans" for b in app.button)
+    app.run()
+    assert any("hash differs" in e.value for e in app.error)

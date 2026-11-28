@@ -21,6 +21,9 @@ def get_data():
 
 
 def invalidate():
+    st.session_state.pop("replay_plan_error", None)
+    if st.session_state.get("replay_result") is not None:
+        st.session_state.replay_inputs_changed = True
     st.session_state.pop("replay_result", None)
 
 
@@ -65,13 +68,18 @@ def render():
     quality_panel(quality)
     st.caption("1 · Load verified data → 2 · Select an eligible date/time → 3 · Set budget → 4 · Generate and compare")
     if st.button("Load historical replay data", key="replay_load", type="primary"):
+        state.pop("replay_load_error", None)
+        state.pop("replay_plan_error", None)
         invalidate()
         state.pop("replay_data", None)
         try:
             with st.spinner("Verifying archives, reconstructing eligibility and preparing the frozen forecast…"):
                 state.replay_data = get_data()
         except (ValueError, OSError, RuntimeError, HTTPException) as exc:
-            st.error(f"Historical data was not accepted: {exc}")
+            state.replay_load_error = f"Historical data was not accepted: {exc}"
+    if state.get("replay_load_error"):
+        st.error(state.replay_load_error)
+        st.caption("Retry loading the verified archive. Saved analysis remains available; missing inventories are never filled.")
     data = state.get("replay_data")
     if data is None:
         st.write("First use prepares approximately 66 MB of pinned public source files if they are not already "
@@ -109,18 +117,27 @@ def render():
         plot(scenario, display_candidate(scenario, ()), names, "replay_observation_map")
     if st.button("Generate replay plans", key="replay_generate", type="primary"):
         invalidate()
+        state.replay_inputs_changed = False
+        state.pop("replay_plan_error", None)
         try:
             with st.spinner("Optimizing only on August forecasts, then evaluating on this hour's observed trip path…"):
                 state.replay_result = historical_replay.generate(data, issue, budget)
         except (ValueError, RuntimeError, OverflowError) as exc:
-            st.error(f"No replay result accepted: {exc}")
+            state.replay_plan_error = f"No replay result accepted: {exc}"
+    if state.get("replay_plan_error"):
+        st.error(state.replay_plan_error)
+        st.caption("Select an eligible time and retry. No earlier result is substituted.")
+    elif state.get("replay_inputs_changed"):
+        st.info("Inputs changed. Generate replay plans for the selected date, time and budget.")
     result = state.get("replay_result")
     if result is not None and result.issue == issue and result.scenario.budget == budget:
         st.subheader("Historical strategy comparison")
         st.caption(f"{stamp(issue)} → {stamp(issue+pd.Timedelta(hours=1))} · "
                    f"{len(result.forecast.paths)} pre-issue forecast paths; one exact observed evaluation path · "
                    f"{result.elapsed_seconds:.3f} seconds computation.")
-        st.dataframe(live_planning.comparison_table(result), hide_index=True, use_container_width=True)
+        st.dataframe(live_planning.comparison_table(result), hide_index=True, use_container_width=True,
+                     column_config={key:st.column_config.NumberColumn(format="%.3f") for key in
+                        ["Simulated unmet pickups","Simulated unmet returns","Simulated total","Bike-km","Planning (s)","Scoring (s)"]})
         available = [name for name, strategy in result.strategies.items() if strategy.plan is not None]
         label = st.radio("Inspect replay strategy", available, horizontal=True, key="replay_strategy",
                          index=available.index("Demand-aware") if "Demand-aware" in available else 0)

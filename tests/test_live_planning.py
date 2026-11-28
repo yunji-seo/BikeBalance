@@ -257,6 +257,7 @@ def test_dashboard_repeated_interactions_invalidate_and_preserve_modes(monkeypat
     assert calls == [False, True]  # radio reruns do not fetch or regenerate
     app.number_input(key="live_budget").set_value(1).run()
     assert "live_result" not in app.session_state
+    assert any("Inputs changed" in item.value for item in app.info)
     app.button(key="live_generate").click().run()
     assert not app.exception and app.session_state["live_result"].scenario.budget == 1
     app.button(key="live_refresh").click().run()

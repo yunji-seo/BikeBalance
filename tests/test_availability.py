@@ -227,6 +227,8 @@ def test_dashboard_load_failure_keeps_saved_analysis(monkeypatch):
     app.button(key="availability_load").click().run()
     assert not app.exception and "checksum mismatch" in app.error[0].value
     assert app.dataframe and "availability_archive" not in app.session_state
+    app.run()
+    assert not app.exception and "checksum mismatch" in app.error[0].value
 
 
 def test_dashboard_eligible_date_shortcut_is_explicit_and_needs_no_raw_source():

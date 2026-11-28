@@ -145,3 +145,11 @@ The proposal, station selection and prototype are by Yunji Seo ([proposal reposi
 ### Workspace navigation
 
 Use **Find a workspace** in the sidebar to browse Planning, Analysis and About destinations. **How to read the results** explains observed, forecast and simulated values and movement units. Availability subgroup tables prioritize key errors; full metrics and uncertainty remain expandable.
+
+For current planning, choose **Planning → Live Planning**, refresh inventories, set the maximum bikes moved, then generate plans. Expand observed inventory details when needed. Refreshing data or changing a budget/date invalidates the earlier plan; generate again to compare the new inputs. Retrieval errors remain visible with retry guidance. On narrow screens, collapse the sidebar with its arrow; scroll wide tables horizontally or use their fullscreen control.
+
+The completed UI milestone passes **378 tests** and preserves all numerical methods and experimental artifacts. See the [browser checks, runtime evidence and remaining limitations](docs/ui-polish.md).
+
+![Live planning metrics and hypothetical transfers](docs/screenshots/live-planning.jpg)
+
+Captured November 27, 2026; this is an example plan, not a current feed. Also see [Historical Replay](docs/screenshots/historical-replay.jpg) and [Observed Availability validation](docs/screenshots/model-validation.jpg) screenshots for presentation.

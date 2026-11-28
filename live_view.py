@@ -20,6 +20,9 @@ def get_model():
 
 
 def invalidate():
+    st.session_state.pop("live_plan_error", None)
+    if st.session_state.get("live_result") is not None:
+        st.session_state.live_inputs_changed = True
     st.session_state.pop("live_result", None)
 
 
@@ -31,6 +34,8 @@ def plot(scenario, plan, names, key):
     try:
         st.plotly_chart(station_figure(scenario, plan, names, synthetic=False), use_container_width=True,
                         theme=None, key=key, config={"displaylogo": False, "scrollZoom": False})
+        st.caption("Map key: upward triangle = above target; downward triangle = below target; circle = at target. "
+                   "Drag to pan, use the toolbar to zoom, and hover for station counts or transfer quantities.")
     except (OSError, ValueError, TypeError, RuntimeError) as exc:
         st.warning(f"Map unavailable; inventory and transfer tables remain available. {exc}")
 
@@ -86,13 +91,18 @@ def render():
     st.caption("1 · Retrieve current inventories → 2 · Set a bike-transfer budget → "
                "3 · Generate a 60-minute plan → 4 · Compare strategies")
     if st.button("Refresh live inventories", key="live_refresh", type="primary"):
+        state.pop("live_load_error", None)
+        state.pop("live_plan_error", None)
         invalidate()
         state.pop("live_snapshot", None)
         try:
             with st.spinner("Retrieving and validating all 18 Cambridge stations…"):
                 state.live_snapshot = gbfs.load_snapshot(live=True)
         except (ValueError, OSError) as exc:
-            st.error(f"Unable to retrieve live or verified fallback data: {exc}")
+            state.live_load_error = f"Unable to retrieve live or verified fallback data: {exc}"
+    if state.get("live_load_error"):
+        st.error(state.live_load_error)
+        st.caption("Retry Refresh live inventories. Offline analysis and the four-station example remain available.")
     snapshot = state.get("live_snapshot")
     if snapshot is None:
         st.write("Retrieve current inventories to begin. No live data has been fetched in this session.")
@@ -116,7 +126,7 @@ def render():
     st.caption(f"Status feed: {stamp(snapshot.status_time)} · Directory: {stamp(snapshot.information_time)}. "
                "These are observation times, not forecast times. Freshness is rechecked on each interaction; "
                "this page does not automatically poll the feed.")
-    with st.expander("Observed station inventories", expanded=True):
+    with st.expander("Observed station inventories", expanded=False):
         st.dataframe(observed_table(snapshot), hide_index=True, use_container_width=True,
                      column_config={"Station": st.column_config.TextColumn(width="medium")})
         st.caption("Available stock and docks are measured by the feed. Usable capacity is the planning bound.")
@@ -132,12 +142,20 @@ def render():
                "First use prepares the frozen demand model (a verified 22 MB public download if not cached).")
     if st.button("Generate live plans", key="live_generate", disabled=live_error is not None, type="primary"):
         invalidate()
+        state.live_inputs_changed = False
+        state.pop("live_plan_error", None)
         try:
             with st.spinner("Preparing the forecast and computing four plans; service search has a 12-second soft limit…"):
                 model = get_model()
                 state.live_result = live_planning.generate(snapshot, model, budget)
         except (ValueError, OSError, RuntimeError, OverflowError, HTTPException) as exc:
-            st.error(f"No new live plan was accepted: {exc}")
+            state.live_plan_error = f"No new live plan was accepted: {exc}"
+
+    if state.get("live_plan_error"):
+        st.error(state.live_plan_error)
+        st.caption("Refresh inventories if needed, then generate again. No earlier plan is substituted.")
+    elif state.get("live_inputs_changed"):
+        st.info("Inputs changed. Generate live plans to compare results for the current inventory and budget.")
 
     result = state.get("live_result")
     if result is not None and result.scenario.budget == budget:

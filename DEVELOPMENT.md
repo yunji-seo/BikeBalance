@@ -102,3 +102,15 @@ Scope is exclusively current-data rebalancing. Preserved `final-demand-integrati
 Created `final-dashboard-polish` from `observed-availability-validation`. Added grouped workspace navigation, contextual purpose descriptions, shared terminology and visual hierarchy adjustments. Availability subgroup tables now prioritize comparison counts and forecast/persistence errors, retaining all detailed metrics in an expander. Analytical modules and results are unchanged. The offline benchmark remains the entry screen to support review without network access.
 
 Verification: 377 tests passed in 29.22 seconds; pip check passed. Added navigation roundtrip coverage for every mode. Browser review checked the existing availability interface, new grouped navigation and preserved four-station results. This is an initial UI integration checkpoint, not completion of the requested comprehensive UX milestone. Remaining work: thorough before/after inspection of every workflow and edge case, representative saved screenshots, and further loading/error/table/map polish based on that inspection.
+
+## Final UI polish completion — November 28, 2026
+
+- Continued checkpoint `93dfcad` on `final-dashboard-polish`; preserved all prior changes and published milestone history.
+- Completed actual browser inspection across all six workspaces, real live retrieval/generation, eligible and ineligible historical views, date/budget invalidation, repeated calculations and zero budgets. Checked desktop and narrow layouts; restored the browser viewport afterward.
+- Added persistent retrieval/optimization errors with retry guidance, explicit changed-input feedback, collapsed live inventory details to prioritize planning controls, shared map instructions and consistent replay numeric formatting. Availability retrieval failures now also persist across reruns.
+- Added/extended UI regression assertions for error persistence and result invalidation. Final suite: **378 passed in 29.64 seconds**; dependency check clean.
+- Captured and visually inspected three representative screenshots; updated README usage and `docs/ui-polish.md` with before/after findings, browser versus fixture coverage, runtimes and remaining limitations.
+- Final browser timings: live budget 12 **4.93 s**; replay budget 12 **0.331 s**, budget zero **0.114 s**; verified replay preparation **9.07 s** with cached source files.
+- No changes to `bikebalance/` or `analysis/` relative to the observed-availability baseline. The unfavorable October 14 replay and budget-20 saved comparison remain visible. No algorithms, scientific assumptions or saved experimental results were changed.
+
+The dashboard polishing milestone is complete. Remaining constraints are documented data/model limits and dense-table scrolling on small screens; course submission/recording and public hosting are separate from this repository delivery.

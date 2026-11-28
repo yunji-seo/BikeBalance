@@ -79,12 +79,16 @@ def render():
     with observations:
         st.subheader("Inspect actual change records")
         if st.button("Load verified availability observations", key="availability_load", type="primary"):
+            st.session_state.pop("availability_load_error", None)
             st.session_state.pop("availability_archive", None)
             try:
                 with st.spinner("Verifying the pinned CityBikes archive…"):
                     st.session_state.availability_archive = get_archive()
             except (OSError, ValueError, RuntimeError, HTTPException) as exc:
-                st.error(f"Observations were not accepted: {exc}")
+                st.session_state.availability_load_error = f"Observations were not accepted: {exc}"
+        if st.session_state.get("availability_load_error"):
+            st.error(st.session_state.availability_load_error)
+            st.caption("Retry loading the verified observations. Saved model validation and coverage remain available.")
         loaded = st.session_state.get("availability_archive")
         if loaded is None:
             st.write("Load the checksum-verified 12.6 MB archive to inspect trajectories. It downloads automatically "
