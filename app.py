@@ -16,6 +16,7 @@ SYNTHETIC = "Four-station example"
 SERVICE = "Demand-aware comparison"
 LIVE = "Live Planning"
 REPLAY = "Historical Replay"
+AVAILABILITY = "Observed Availability"
 st.set_page_config(page_title="BikeBalance · Station planning", page_icon="🚲", layout="wide")
 st.html("""<style>
   [data-testid="stMainBlockContainer"] {padding-top:3.5rem}
@@ -114,12 +115,16 @@ def main():
     with st.sidebar:
         st.markdown("## :material/directions_bike: BikeBalance")
         st.divider()
-        network = st.selectbox("Scenario", [CAMBRIDGE, SYNTHETIC, SERVICE, LIVE, REPLAY])
-        if network in (SERVICE, LIVE, REPLAY):
+        network = st.selectbox("Scenario", [CAMBRIDGE, SYNTHETIC, SERVICE, LIVE, REPLAY, AVAILABILITY])
+        if network in (SERVICE, LIVE, REPLAY, AVAILABILITY):
             refresh = False
         else:
             synthetic = network == SYNTHETIC
             refresh = not synthetic and st.button("Try live Bluebikes data")
+    if network == AVAILABILITY:
+        from availability_view import render
+        render()
+        return
     if network == REPLAY:
         from historical_view import render
         render()

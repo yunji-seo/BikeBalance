@@ -1,0 +1,5145 @@
+{
+  "protocol": "docs/availability-protocol.md",
+  "protocol_sha256": "07b9b1ebe27421a9ec976c36e169bb035afcc34b89daf3a756b13148a219bf88",
+  "source": {
+    "url": "https://data.citybik.es/dumps/by-network/2026/202610-blue-bikes-stats.parquet",
+    "retrieved_utc": "2026-11-26T22:41:25.754078+00:00",
+    "last_modified": "Fri, 20 Nov 2026 20:10:07 GMT",
+    "bytes": 12555096,
+    "sha256": "cb659eeeeee9203f4ce93af0779de4447022d86a6d3faa4721b7bf93b8ce7459"
+  },
+  "training_sha256": "bbefb7b2d77bcd9ccaad50d1228a7226ab434c19006357a415a86f5b2dc18c23",
+  "whole_file_records": 109581,
+  "quality": {
+    "protocol": "docs/availability-protocol.md",
+    "start": "2026-10-01T04:00:00+00:00",
+    "stop": "2026-10-29T04:00:00+00:00",
+    "stations": [
+      {
+        "station_id": "0208190e-851c-417d-8bc7-1b218db97fbf",
+        "name": "Main Street/Albany Street/Technology Square",
+        "records": 4001,
+        "valid_records": 3660,
+        "rejected_records": 341,
+        "observed_days": 28,
+        "hours_with_valid_observations": 491,
+        "empty_fraction": 0.09644808743169399,
+        "empty_date_cluster_interval": [
+          0.0819870736001911,
+          0.11021439401244698
+        ],
+        "full_fraction": 0.0633879781420765,
+        "full_date_cluster_interval": [
+          0.04940605916074085,
+          0.07590099956921413
+        ],
+        "pickup_available_fraction": 0.903551912568306,
+        "return_available_fraction": 0.9366120218579235,
+        "hours_without_valid_observations": 181.0,
+        "valid_hour_fraction": 0.7306547619047619,
+        "gap_median_seconds": 125.5,
+        "gap_p95_seconds": 2040.0,
+        "gap_max_seconds": 40919.0,
+        "capacity_changes": 2422,
+        "durations": [
+          {
+            "gap_minutes": 2,
+            "intervals": 413,
+            "admitted_minutes": 522.6166666666666,
+            "unknown_minutes": 39797.38333333333,
+            "coverage_fraction": 0.01296172288359788,
+            "empty_minutes": 13.899999999999999,
+            "empty_right_minutes": 28.016666666666666,
+            "pickup_availability": 0.9734030678955257,
+            "full_minutes": 9.95,
+            "full_right_minutes": 30.783333333333335,
+            "return_availability": 0.9809611888892432
+          },
+          {
+            "gap_minutes": 5,
+            "intervals": 831,
+            "admitted_minutes": 1962.4833333333331,
+            "unknown_minutes": 38357.51666666667,
+            "coverage_fraction": 0.048672701719576716,
+            "empty_minutes": 54.0,
+            "empty_right_minutes": 126.35000000000001,
+            "pickup_availability": 0.9724838427502569,
+            "full_minutes": 58.06666666666666,
+            "full_right_minutes": 128.2,
+            "return_availability": 0.9704116383153997
+          },
+          {
+            "gap_minutes": 10,
+            "intervals": 1161,
+            "admitted_minutes": 4397.35,
+            "unknown_minutes": 35922.65,
+            "coverage_fraction": 0.10906125992063492,
+            "empty_minutes": 158.13333333333333,
+            "empty_right_minutes": 379.45,
+            "pickup_availability": 0.9640389476995614,
+            "full_minutes": 223.95000000000002,
+            "full_right_minutes": 301.20000000000005,
+            "return_availability": 0.9490715999408734
+          }
+        ]
+      },
+      {
+        "station_id": "13918b3b-9ac5-4968-a74d-e40dd3bc952e",
+        "name": "Galileo Galilei Way at Main Street",
+        "records": 2633,
+        "valid_records": 2334,
+        "rejected_records": 299,
+        "observed_days": 28,
+        "hours_with_valid_observations": 402,
+        "empty_fraction": 0.0959725792630677,
+        "empty_date_cluster_interval": [
+          0.07989422288000264,
+          0.1109664010862325
+        ],
+        "full_fraction": 0.06983718937446444,
+        "full_date_cluster_interval": [
+          0.04930663553598251,
+          0.08835845987399454
+        ],
+        "pickup_available_fraction": 0.9040274207369323,
+        "return_available_fraction": 0.9301628106255355,
+        "hours_without_valid_observations": 270.0,
+        "valid_hour_fraction": 0.5982142857142857,
+        "gap_median_seconds": 179.0,
+        "gap_p95_seconds": 2761.0,
+        "gap_max_seconds": 45061.0,
+        "capacity_changes": 1656,
+        "durations": [
+          {
+            "gap_minutes": 2,
+            "intervals": 218,
+            "admitted_minutes": 293.8666666666666,
+            "unknown_minutes": 40026.13333333333,
+            "coverage_fraction": 0.0072883597883597875,
+            "empty_minutes": 7.0,
+            "empty_right_minutes": 23.833333333333336,
+            "pickup_availability": 0.9761796733212341,
+            "full_minutes": 8.983333333333334,
+            "full_right_minutes": 12.9,
+            "return_availability": 0.9694305807622504
+          },
+          {
+            "gap_minutes": 5,
+            "intervals": 422,
+            "admitted_minutes": 980.7,
+            "unknown_minutes": 39339.3,
+            "coverage_fraction": 0.024322916666666666,
+            "empty_minutes": 24.95,
+            "empty_right_minutes": 112.83333333333333,
+            "pickup_availability": 0.974558988477618,
+            "full_minutes": 23.95,
+            "full_right_minutes": 65.8,
+            "return_availability": 0.9755786682981544
+          },
+          {
+            "gap_minutes": 10,
+            "intervals": 605,
+            "admitted_minutes": 2325.916666666667,
+            "unknown_minutes": 37994.083333333336,
+            "coverage_fraction": 0.05768642526455027,
+            "empty_minutes": 59.983333333333334,
+            "empty_right_minutes": 233.78333333333333,
+            "pickup_availability": 0.9742108845974705,
+            "full_minutes": 115.9,
+            "full_right_minutes": 185.78333333333333,
+            "return_availability": 0.9501701837985024
+          }
+        ]
+      },
+      {
+        "station_id": "2241260819676115550",
+        "name": "Center Plaza",
+        "records": 1065,
+        "valid_records": 1063,
+        "rejected_records": 2,
+        "observed_days": 25,
+        "hours_with_valid_observations": 236,
+        "empty_fraction": 0.04421448730009407,
+        "empty_date_cluster_interval": [
+          0.03180981193428885,
+          0.062351954421774686
+        ],
+        "full_fraction": 0.023518344308560677,
+        "full_date_cluster_interval": [
+          0.013404851611945285,
+          0.03235890898102803
+        ],
+        "pickup_available_fraction": 0.955785512699906,
+        "return_available_fraction": 0.9764816556914393,
+        "hours_without_valid_observations": 436.0,
+        "valid_hour_fraction": 0.35119047619047616,
+        "gap_median_seconds": 183.0,
+        "gap_p95_seconds": 9346.999999999956,
+        "gap_max_seconds": 156119.0,
+        "capacity_changes": 625,
+        "durations": [
+          {
+            "gap_minutes": 2,
+            "intervals": 86,
+            "admitted_minutes": 109.46666666666667,
+            "unknown_minutes": 40210.53333333333,
+            "coverage_fraction": 0.00271494708994709,
+            "empty_minutes": 0.0,
+            "empty_right_minutes": 5.966666666666667,
+            "pickup_availability": 1.0,
+            "full_minutes": 0.0,
+            "full_right_minutes": 0.9833333333333333,
+            "return_availability": 1.0
+          },
+          {
+            "gap_minutes": 5,
+            "intervals": 179,
+            "admitted_minutes": 429.15,
+            "unknown_minutes": 39890.85,
+            "coverage_fraction": 0.01064360119047619,
+            "empty_minutes": 0.0,
+            "empty_right_minutes": 19.96666666666667,
+            "pickup_availability": 1.0,
+            "full_minutes": 0.0,
+            "full_right_minutes": 5.033333333333333,
+            "return_availability": 1.0
+          },
+          {
+            "gap_minutes": 10,
+            "intervals": 250,
+            "admitted_minutes": 968.2333333333333,
+            "unknown_minutes": 39351.76666666667,
+            "coverage_fraction": 0.024013723544973546,
+            "empty_minutes": 0.0,
+            "empty_right_minutes": 43.93333333333334,
+            "pickup_availability": 1.0,
+            "full_minutes": 6.0,
+            "full_right_minutes": 11.05,
+            "return_availability": 0.9938031466244363
+          }
+        ]
+      },
+      {
+        "station_id": "533620e8-00ff-494a-b288-bd67602bc98e",
+        "name": "MIT Hayward St at Amherst St",
+        "records": 5175,
+        "valid_records": 4764,
+        "rejected_records": 411,
+        "observed_days": 28,
+        "hours_with_valid_observations": 492,
+        "empty_fraction": 0.08123425692695214,
+        "empty_date_cluster_interval": [
+          0.06975135284409968,
+          0.09283726857576421
+        ],
+        "full_fraction": 0.061502938706968935,
+        "full_date_cluster_interval": [
+          0.04185365844265664,
+          0.08098883019652257
+        ],
+        "pickup_available_fraction": 0.9187657430730478,
+        "return_available_fraction": 0.938497061293031,
+        "hours_without_valid_observations": 180.0,
+        "valid_hour_fraction": 0.7321428571428571,
+        "gap_median_seconds": 119.0,
+        "gap_p95_seconds": 1379.0,
+        "gap_max_seconds": 36957.0,
+        "capacity_changes": 3211,
+        "durations": [
+          {
+            "gap_minutes": 2,
+            "intervals": 672,
+            "admitted_minutes": 874.4166666666666,
+            "unknown_minutes": 39445.583333333336,
+            "coverage_fraction": 0.021686921296296294,
+            "empty_minutes": 20.9,
+            "empty_right_minutes": 57.66666666666666,
+            "pickup_availability": 0.9760983512818069,
+            "full_minutes": 28.816666666666666,
+            "full_right_minutes": 43.833333333333336,
+            "return_availability": 0.9670446964643096
+          },
+          {
+            "gap_minutes": 5,
+            "intervals": 1154,
+            "admitted_minutes": 2497.383333333333,
+            "unknown_minutes": 37822.61666666667,
+            "coverage_fraction": 0.061939070767195764,
+            "empty_minutes": 94.86666666666666,
+            "empty_right_minutes": 187.75,
+            "pickup_availability": 0.9620135742076708,
+            "full_minutes": 129.61666666666667,
+            "full_right_minutes": 159.88333333333333,
+            "return_availability": 0.9480990102974447
+          },
+          {
+            "gap_minutes": 10,
+            "intervals": 1509,
+            "admitted_minutes": 5078.066666666667,
+            "unknown_minutes": 35241.933333333334,
+            "coverage_fraction": 0.12594411375661377,
+            "empty_minutes": 228.91666666666669,
+            "empty_right_minutes": 392.66666666666663,
+            "pickup_availability": 0.9549205078048076,
+            "full_minutes": 345.6166666666667,
+            "full_right_minutes": 296.1,
+            "return_availability": 0.9319393207388639
+          }
+        ]
+      },
+      {
+        "station_id": "70f20fcb-8e63-4015-9007-b97c525ab0a9",
+        "name": "Harvard St at Greene-Rose Heritage Park",
+        "records": 4246,
+        "valid_records": 3926,
+        "rejected_records": 320,
+        "observed_days": 28,
+        "hours_with_valid_observations": 558,
+        "empty_fraction": 0.05119714722363729,
+        "empty_date_cluster_interval": [
+          0.03563747773120966,
+          0.06814685175825695
+        ],
+        "full_fraction": 0.004330106979113602,
+        "full_date_cluster_interval": [
+          0.0005087699247307175,
+          0.010177764271877696
+        ],
+        "pickup_available_fraction": 0.9488028527763627,
+        "return_available_fraction": 0.9956698930208864,
+        "hours_without_valid_observations": 114.0,
+        "valid_hour_fraction": 0.8303571428571429,
+        "gap_median_seconds": 180.0,
+        "gap_p95_seconds": 1979.0,
+        "gap_max_seconds": 23640.0,
+        "capacity_changes": 2792,
+        "durations": [
+          {
+            "gap_minutes": 2,
+            "intervals": 333,
+            "admitted_minutes": 417.45,
+            "unknown_minutes": 39902.55,
+            "coverage_fraction": 0.010353422619047618,
+            "empty_minutes": 6.016666666666667,
+            "empty_right_minutes": 20.016666666666666,
+            "pickup_availability": 0.9855870962590331,
+            "full_minutes": 0.0,
+            "full_right_minutes": 0.9833333333333333,
+            "return_availability": 1.0
+          },
+          {
+            "gap_minutes": 5,
+            "intervals": 651,
+            "admitted_minutes": 1541.9333333333334,
+            "unknown_minutes": 38778.066666666666,
+            "coverage_fraction": 0.03824239417989418,
+            "empty_minutes": 38.0,
+            "empty_right_minutes": 69.83333333333333,
+            "pickup_availability": 0.9753556141640365,
+            "full_minutes": 7.933333333333334,
+            "full_right_minutes": 5.983333333333333,
+            "return_availability": 0.9948549440096848
+          },
+          {
+            "gap_minutes": 10,
+            "intervals": 962,
+            "admitted_minutes": 3841.4333333333334,
+            "unknown_minutes": 36478.566666666666,
+            "coverage_fraction": 0.09527364417989419,
+            "empty_minutes": 155.29999999999998,
+            "empty_right_minutes": 210.0,
+            "pickup_availability": 0.9595723818366408,
+            "full_minutes": 7.933333333333334,
+            "full_right_minutes": 30.016666666666666,
+            "return_availability": 0.9979347986428677
+          }
+        ]
+      },
+      {
+        "station_id": "986068c4-d11a-465a-b8d0-bd0960c57f51",
+        "name": "Mass Ave/Lafayette Square",
+        "records": 7604,
+        "valid_records": 7582,
+        "rejected_records": 22,
+        "observed_days": 28,
+        "hours_with_valid_observations": 588,
+        "empty_fraction": 0.052492745977314695,
+        "empty_date_cluster_interval": [
+          0.04081016807936511,
+          0.06497140987091238
+        ],
+        "full_fraction": 0.018728567660247955,
+        "full_date_cluster_interval": [
+          0.011420589005335414,
+          0.026810500720973886
+        ],
+        "pickup_available_fraction": 0.9475072540226853,
+        "return_available_fraction": 0.981271432339752,
+        "hours_without_valid_observations": 84.0,
+        "valid_hour_fraction": 0.875,
+        "gap_median_seconds": 120.0,
+        "gap_p95_seconds": 959.8999999999996,
+        "gap_max_seconds": 21780.0,
+        "capacity_changes": 4877,
+        "durations": [
+          {
+            "gap_minutes": 2,
+            "intervals": 954,
+            "admitted_minutes": 1225.15,
+            "unknown_minutes": 39094.85,
+            "coverage_fraction": 0.030385664682539684,
+            "empty_minutes": 25.066666666666666,
+            "empty_right_minutes": 54.050000000000004,
+            "pickup_availability": 0.9795399202818702,
+            "full_minutes": 10.9,
+            "full_right_minutes": 20.9,
+            "return_availability": 0.9911031302289516
+          },
+          {
+            "gap_minutes": 5,
+            "intervals": 1789,
+            "admitted_minutes": 4064.7666666666664,
+            "unknown_minutes": 36255.23333333334,
+            "coverage_fraction": 0.10081266534391534,
+            "empty_minutes": 109.28333333333333,
+            "empty_right_minutes": 199.21666666666667,
+            "pickup_availability": 0.9731144879164856,
+            "full_minutes": 58.900000000000006,
+            "full_right_minutes": 74.9,
+            "return_availability": 0.9855096233486137
+          },
+          {
+            "gap_minutes": 10,
+            "intervals": 2291,
+            "admitted_minutes": 7672.233333333334,
+            "unknown_minutes": 32647.766666666666,
+            "coverage_fraction": 0.19028356481481482,
+            "empty_minutes": 341.0333333333333,
+            "empty_right_minutes": 399.26666666666665,
+            "pickup_availability": 0.955549666111997,
+            "full_minutes": 136.0,
+            "full_right_minutes": 138.83333333333334,
+            "return_availability": 0.9822737403711218
+          }
+        ]
+      },
+      {
+        "station_id": "ce55d1b1-4267-40a9-ad44-5eab888ce18a",
+        "name": "Broadway at Kittie Knox Bike Path",
+        "records": 1893,
+        "valid_records": 1834,
+        "rejected_records": 59,
+        "observed_days": 28,
+        "hours_with_valid_observations": 358,
+        "empty_fraction": 0.05016357688113413,
+        "empty_date_cluster_interval": [
+          0.03818452467638382,
+          0.06402333598670193
+        ],
+        "full_fraction": 0.0485278080697928,
+        "full_date_cluster_interval": [
+          0.031578164160401004,
+          0.06634652536942098
+        ],
+        "pickup_available_fraction": 0.9498364231188658,
+        "return_available_fraction": 0.9514721919302072,
+        "hours_without_valid_observations": 314.0,
+        "valid_hour_fraction": 0.5327380952380952,
+        "gap_median_seconds": 182.0,
+        "gap_p95_seconds": 4920.45,
+        "gap_max_seconds": 54541.0,
+        "capacity_changes": 1119,
+        "durations": [
+          {
+            "gap_minutes": 2,
+            "intervals": 159,
+            "admitted_minutes": 212.8,
+            "unknown_minutes": 40107.2,
+            "coverage_fraction": 0.005277777777777778,
+            "empty_minutes": 3.0,
+            "empty_right_minutes": 6.95,
+            "pickup_availability": 0.9859022556390977,
+            "full_minutes": 0.0,
+            "full_right_minutes": 2.0,
+            "return_availability": 1.0
+          },
+          {
+            "gap_minutes": 5,
+            "intervals": 313,
+            "admitted_minutes": 748.4166666666667,
+            "unknown_minutes": 39571.583333333336,
+            "coverage_fraction": 0.0185619212962963,
+            "empty_minutes": 5.983333333333333,
+            "empty_right_minutes": 42.96666666666667,
+            "pickup_availability": 0.9920053446164124,
+            "full_minutes": 4.983333333333333,
+            "full_right_minutes": 5.016666666666667,
+            "return_availability": 0.9933414987195189
+          },
+          {
+            "gap_minutes": 10,
+            "intervals": 439,
+            "admitted_minutes": 1684.6666666666667,
+            "unknown_minutes": 38635.333333333336,
+            "coverage_fraction": 0.04178240740740741,
+            "empty_minutes": 14.983333333333334,
+            "empty_right_minutes": 96.96666666666667,
+            "pickup_availability": 0.9911060546102097,
+            "full_minutes": 34.05,
+            "full_right_minutes": 49.199999999999996,
+            "return_availability": 0.979788286505738
+          }
+        ]
+      },
+      {
+        "station_id": "dd05a440-f881-410c-a071-864da11c634a",
+        "name": "Ames St at Broadway",
+        "records": 3202,
+        "valid_records": 3020,
+        "rejected_records": 182,
+        "observed_days": 28,
+        "hours_with_valid_observations": 477,
+        "empty_fraction": 0.07052980132450332,
+        "empty_date_cluster_interval": [
+          0.056019671972648274,
+          0.08498585053518075
+        ],
+        "full_fraction": 0.05264900662251656,
+        "full_date_cluster_interval": [
+          0.035934299651905054,
+          0.06998665223067241
+        ],
+        "pickup_available_fraction": 0.9294701986754967,
+        "return_available_fraction": 0.9473509933774834,
+        "hours_without_valid_observations": 195.0,
+        "valid_hour_fraction": 0.7098214285714286,
+        "gap_median_seconds": 180.0,
+        "gap_p95_seconds": 2461.0,
+        "gap_max_seconds": 81842.0,
+        "capacity_changes": 2003,
+        "durations": [
+          {
+            "gap_minutes": 2,
+            "intervals": 250,
+            "admitted_minutes": 319.3833333333333,
+            "unknown_minutes": 40000.61666666667,
+            "coverage_fraction": 0.007921213624338624,
+            "empty_minutes": 7.0,
+            "empty_right_minutes": 18.96666666666667,
+            "pickup_availability": 0.9780827636591348,
+            "full_minutes": 3.0,
+            "full_right_minutes": 12.966666666666667,
+            "return_availability": 0.9906068987110578
+          },
+          {
+            "gap_minutes": 5,
+            "intervals": 536,
+            "admitted_minutes": 1323.2000000000003,
+            "unknown_minutes": 38996.8,
+            "coverage_fraction": 0.03281746031746032,
+            "empty_minutes": 40.91666666666667,
+            "empty_right_minutes": 71.05,
+            "pickup_availability": 0.9690774889157597,
+            "full_minutes": 40.0,
+            "full_right_minutes": 75.91666666666667,
+            "return_availability": 0.969770253929867
+          },
+          {
+            "gap_minutes": 10,
+            "intervals": 775,
+            "admitted_minutes": 3083.6000000000004,
+            "unknown_minutes": 37236.4,
+            "coverage_fraction": 0.07647817460317462,
+            "empty_minutes": 68.93333333333334,
+            "empty_right_minutes": 186.18333333333334,
+            "pickup_availability": 0.9776451766333722,
+            "full_minutes": 124.88333333333334,
+            "full_right_minutes": 168.85,
+            "return_availability": 0.9595007999308168
+          }
+        ]
+      },
+      {
+        "station_id": "f1cafe36-f800-41f6-b74d-73953cb6394c",
+        "name": "MIT Carleton St at Amherst St",
+        "records": 5584,
+        "valid_records": 5284,
+        "rejected_records": 300,
+        "observed_days": 28,
+        "hours_with_valid_observations": 525,
+        "empty_fraction": 0.08856926570779712,
+        "empty_date_cluster_interval": [
+          0.07403952870221579,
+          0.10316479482971024
+        ],
+        "full_fraction": 0.050340651021953065,
+        "full_date_cluster_interval": [
+          0.03454279490261609,
+          0.06584014635936399
+        ],
+        "pickup_available_fraction": 0.9114307342922029,
+        "return_available_fraction": 0.9496593489780469,
+        "hours_without_valid_observations": 147.0,
+        "valid_hour_fraction": 0.78125,
+        "gap_median_seconds": 120.0,
+        "gap_p95_seconds": 1379.0,
+        "gap_max_seconds": 35520.0,
+        "capacity_changes": 3446,
+        "durations": [
+          {
+            "gap_minutes": 2,
+            "intervals": 701,
+            "admitted_minutes": 906.8333333333333,
+            "unknown_minutes": 39413.166666666664,
+            "coverage_fraction": 0.022490906084656082,
+            "empty_minutes": 16.016666666666666,
+            "empty_right_minutes": 62.91666666666666,
+            "pickup_availability": 0.9823378055504502,
+            "full_minutes": 17.98333333333333,
+            "full_right_minutes": 32.949999999999996,
+            "return_availability": 0.9801690865649697
+          },
+          {
+            "gap_minutes": 5,
+            "intervals": 1262,
+            "admitted_minutes": 2844.516666666667,
+            "unknown_minutes": 37475.48333333333,
+            "coverage_fraction": 0.07054852843915345,
+            "empty_minutes": 88.95,
+            "empty_right_minutes": 207.86666666666665,
+            "pickup_availability": 0.9687293096073732,
+            "full_minutes": 49.916666666666664,
+            "full_right_minutes": 125.01666666666667,
+            "return_availability": 0.9824516174394009
+          },
+          {
+            "gap_minutes": 10,
+            "intervals": 1680,
+            "admitted_minutes": 5861.083333333334,
+            "unknown_minutes": 34458.916666666664,
+            "coverage_fraction": 0.14536416997354498,
+            "empty_minutes": 271.91666666666663,
+            "empty_right_minutes": 382.75,
+            "pickup_availability": 0.9536064151962805,
+            "full_minutes": 228.88333333333333,
+            "full_right_minutes": 274.9166666666667,
+            "return_availability": 0.9609486300882942
+          }
+        ]
+      },
+      {
+        "station_id": "f6df6c1a-064f-428a-951c-2069a081b9df",
+        "name": "Mass Ave at Albany St",
+        "records": 6916,
+        "valid_records": 6558,
+        "rejected_records": 358,
+        "observed_days": 28,
+        "hours_with_valid_observations": 559,
+        "empty_fraction": 0.08417200365965233,
+        "empty_date_cluster_interval": [
+          0.07387764557484539,
+          0.09442491579938453
+        ],
+        "full_fraction": 0.04955779200975907,
+        "full_date_cluster_interval": [
+          0.03707606685562233,
+          0.061367269176357535
+        ],
+        "pickup_available_fraction": 0.9158279963403477,
+        "return_available_fraction": 0.9504422079902409,
+        "hours_without_valid_observations": 113.0,
+        "valid_hour_fraction": 0.8318452380952381,
+        "gap_median_seconds": 120.0,
+        "gap_p95_seconds": 1021.0,
+        "gap_max_seconds": 27480.0,
+        "capacity_changes": 4289,
+        "durations": [
+          {
+            "gap_minutes": 2,
+            "intervals": 890,
+            "admitted_minutes": 1163.4,
+            "unknown_minutes": 39156.6,
+            "coverage_fraction": 0.02885416666666667,
+            "empty_minutes": 41.05,
+            "empty_right_minutes": 82.76666666666667,
+            "pickup_availability": 0.9647154890837202,
+            "full_minutes": 30.916666666666664,
+            "full_right_minutes": 69.86666666666666,
+            "return_availability": 0.9734255916566386
+          },
+          {
+            "gap_minutes": 5,
+            "intervals": 1695,
+            "admitted_minutes": 3921.5166666666664,
+            "unknown_minutes": 36398.48333333334,
+            "coverage_fraction": 0.09725983796296296,
+            "empty_minutes": 145.15,
+            "empty_right_minutes": 272.1,
+            "pickup_availability": 0.9629862595679393,
+            "full_minutes": 155.00000000000003,
+            "full_right_minutes": 210.81666666666666,
+            "return_availability": 0.9604744762868108
+          },
+          {
+            "gap_minutes": 10,
+            "intervals": 2203,
+            "admitted_minutes": 7579.066666666667,
+            "unknown_minutes": 32740.933333333334,
+            "coverage_fraction": 0.18797288359788358,
+            "empty_minutes": 317.25,
+            "empty_right_minutes": 498.16666666666663,
+            "pickup_availability": 0.9581412838871981,
+            "full_minutes": 417.8666666666667,
+            "full_right_minutes": 391.15,
+            "return_availability": 0.9448656826698099
+          }
+        ]
+      },
+      {
+        "station_id": "f83493c0-0de8-11e7-991c-3863bb43a7d0",
+        "name": "MIT at Mass Ave / Amherst St",
+        "records": 13401,
+        "valid_records": 13353,
+        "rejected_records": 48,
+        "observed_days": 28,
+        "hours_with_valid_observations": 618,
+        "empty_fraction": 0.0630569909383659,
+        "empty_date_cluster_interval": [
+          0.053290289924155694,
+          0.07281855342323068
+        ],
+        "full_fraction": 0.024938216131206472,
+        "full_date_cluster_interval": [
+          0.017259039885730257,
+          0.03255658699661343
+        ],
+        "pickup_available_fraction": 0.9369430090616341,
+        "return_available_fraction": 0.9750617838687935,
+        "hours_without_valid_observations": 54.0,
+        "valid_hour_fraction": 0.9196428571428571,
+        "gap_median_seconds": 62.0,
+        "gap_p95_seconds": 481.0,
+        "gap_max_seconds": 16860.0,
+        "capacity_changes": 8931,
+        "durations": [
+          {
+            "gap_minutes": 2,
+            "intervals": 2550,
+            "admitted_minutes": 3194.583333333333,
+            "unknown_minutes": 37125.416666666664,
+            "coverage_fraction": 0.07923073743386243,
+            "empty_minutes": 88.51666666666667,
+            "empty_right_minutes": 159.71666666666664,
+            "pickup_availability": 0.972291639493935,
+            "full_minutes": 45.78333333333333,
+            "full_right_minutes": 71.11666666666666,
+            "return_availability": 0.985668449197861
+          },
+          {
+            "gap_minutes": 5,
+            "intervals": 3779,
+            "admitted_minutes": 7116.266666666666,
+            "unknown_minutes": 33203.73333333334,
+            "coverage_fraction": 0.17649470899470898,
+            "empty_minutes": 310.5,
+            "empty_right_minutes": 429.7,
+            "pickup_availability": 0.956367571011017,
+            "full_minutes": 111.68333333333334,
+            "full_right_minutes": 178.43333333333334,
+            "return_availability": 0.9843059094656375
+          },
+          {
+            "gap_minutes": 10,
+            "intervals": 4221,
+            "admitted_minutes": 10245.650000000001,
+            "unknown_minutes": 30074.35,
+            "coverage_fraction": 0.25410838293650795,
+            "empty_minutes": 618.5,
+            "empty_right_minutes": 586.7166666666667,
+            "pickup_availability": 0.939632917384451,
+            "full_minutes": 266.65,
+            "full_right_minutes": 239.54999999999998,
+            "return_availability": 0.9739743208093191
+          }
+        ]
+      },
+      {
+        "station_id": "f8349824-0de8-11e7-991c-3863bb43a7d0",
+        "name": "Lafayette Square at Mass Ave / Main St / Columbia St",
+        "records": 3100,
+        "valid_records": 2875,
+        "rejected_records": 225,
+        "observed_days": 28,
+        "hours_with_valid_observations": 471,
+        "empty_fraction": 0.10260869565217391,
+        "empty_date_cluster_interval": [
+          0.07876168720873773,
+          0.13118830625849065
+        ],
+        "full_fraction": 0.009739130434782608,
+        "full_date_cluster_interval": [
+          0.0031991478761315027,
+          0.018860106312772792
+        ],
+        "pickup_available_fraction": 0.8973913043478261,
+        "return_available_fraction": 0.9902608695652174,
+        "hours_without_valid_observations": 201.0,
+        "valid_hour_fraction": 0.7008928571428571,
+        "gap_median_seconds": 180.0,
+        "gap_p95_seconds": 2586.7999999999947,
+        "gap_max_seconds": 41820.0,
+        "capacity_changes": 1964,
+        "durations": [
+          {
+            "gap_minutes": 2,
+            "intervals": 272,
+            "admitted_minutes": 364.25,
+            "unknown_minutes": 39955.75,
+            "coverage_fraction": 0.009033978174603175,
+            "empty_minutes": 5.0,
+            "empty_right_minutes": 24.016666666666666,
+            "pickup_availability": 0.9862731640356898,
+            "full_minutes": 0.0,
+            "full_right_minutes": 3.0166666666666666,
+            "return_availability": 1.0
+          },
+          {
+            "gap_minutes": 5,
+            "intervals": 515,
+            "admitted_minutes": 1194.6166666666668,
+            "unknown_minutes": 39125.38333333333,
+            "coverage_fraction": 0.029628389550264554,
+            "empty_minutes": 29.049999999999997,
+            "empty_right_minutes": 66.91666666666667,
+            "pickup_availability": 0.9756825760006697,
+            "full_minutes": 0.0,
+            "full_right_minutes": 6.05,
+            "return_availability": 1.0
+          },
+          {
+            "gap_minutes": 10,
+            "intervals": 716,
+            "admitted_minutes": 2697.4666666666667,
+            "unknown_minutes": 37622.53333333333,
+            "coverage_fraction": 0.06690145502645503,
+            "empty_minutes": 154.03333333333333,
+            "empty_right_minutes": 203.85000000000002,
+            "pickup_availability": 0.9428970391972715,
+            "full_minutes": 6.966666666666667,
+            "full_right_minutes": 34.06666666666666,
+            "return_availability": 0.997417329840344
+          }
+        ]
+      },
+      {
+        "station_id": "f8349de4-0de8-11e7-991c-3863bb43a7d0",
+        "name": "MIT Stata Center at Vassar St / Main St",
+        "records": 6554,
+        "valid_records": 6267,
+        "rejected_records": 287,
+        "observed_days": 28,
+        "hours_with_valid_observations": 516,
+        "empty_fraction": 0.08281474389660125,
+        "empty_date_cluster_interval": [
+          0.07063674952272904,
+          0.0936288883136573
+        ],
+        "full_fraction": 0.055688527205999684,
+        "full_date_cluster_interval": [
+          0.04355746156638234,
+          0.06634110200017716
+        ],
+        "pickup_available_fraction": 0.9171852561033987,
+        "return_available_fraction": 0.9443114727940003,
+        "hours_without_valid_observations": 156.0,
+        "valid_hour_fraction": 0.7678571428571429,
+        "gap_median_seconds": 119.0,
+        "gap_p95_seconds": 1081.0,
+        "gap_max_seconds": 31200.0,
+        "capacity_changes": 4082,
+        "durations": [
+          {
+            "gap_minutes": 2,
+            "intervals": 1003,
+            "admitted_minutes": 1279.5,
+            "unknown_minutes": 39040.5,
+            "coverage_fraction": 0.03173363095238095,
+            "empty_minutes": 30.933333333333334,
+            "empty_right_minutes": 61.83333333333333,
+            "pickup_availability": 0.975823889540185,
+            "full_minutes": 33.96666666666667,
+            "full_right_minutes": 64.88333333333333,
+            "return_availability": 0.9734531718119057
+          },
+          {
+            "gap_minutes": 5,
+            "intervals": 1733,
+            "admitted_minutes": 3711.533333333333,
+            "unknown_minutes": 36608.46666666667,
+            "coverage_fraction": 0.09205191798941798,
+            "empty_minutes": 126.04999999999998,
+            "empty_right_minutes": 266.0333333333333,
+            "pickup_availability": 0.9660382950442764,
+            "full_minutes": 141.9,
+            "full_right_minutes": 185.01666666666665,
+            "return_availability": 0.9617678228225531
+          },
+          {
+            "gap_minutes": 10,
+            "intervals": 2121,
+            "admitted_minutes": 6481.933333333333,
+            "unknown_minutes": 33838.066666666666,
+            "coverage_fraction": 0.16076223544973545,
+            "empty_minutes": 329.8833333333333,
+            "empty_right_minutes": 466.8833333333334,
+            "pickup_availability": 0.9491072622365755,
+            "full_minutes": 276.85,
+            "full_right_minutes": 248.06666666666666,
+            "return_availability": 0.9572889775684209
+          }
+        ]
+      },
+      {
+        "station_id": "f834a7d1-0de8-11e7-991c-3863bb43a7d0",
+        "name": "One Kendall Square at Hampshire St / Portland St",
+        "records": 5333,
+        "valid_records": 4955,
+        "rejected_records": 378,
+        "observed_days": 28,
+        "hours_with_valid_observations": 548,
+        "empty_fraction": 0.07023208879919274,
+        "empty_date_cluster_interval": [
+          0.05651434872912581,
+          0.08343468229563189
+        ],
+        "full_fraction": 0.015136226034308779,
+        "full_date_cluster_interval": [
+          0.007682472002956895,
+          0.02351299505694733
+        ],
+        "pickup_available_fraction": 0.9297679112008073,
+        "return_available_fraction": 0.9848637739656912,
+        "hours_without_valid_observations": 124.0,
+        "valid_hour_fraction": 0.8154761904761905,
+        "gap_median_seconds": 122.0,
+        "gap_p95_seconds": 1441.0,
+        "gap_max_seconds": 30060.0,
+        "capacity_changes": 3326,
+        "durations": [
+          {
+            "gap_minutes": 2,
+            "intervals": 549,
+            "admitted_minutes": 727.6833333333334,
+            "unknown_minutes": 39592.316666666666,
+            "coverage_fraction": 0.01804770171957672,
+            "empty_minutes": 12.0,
+            "empty_right_minutes": 53.9,
+            "pickup_availability": 0.9835093103685211,
+            "full_minutes": 4.0,
+            "full_right_minutes": 12.983333333333334,
+            "return_availability": 0.9945031034561737
+          },
+          {
+            "gap_minutes": 5,
+            "intervals": 1091,
+            "admitted_minutes": 2603.0833333333335,
+            "unknown_minutes": 37716.916666666664,
+            "coverage_fraction": 0.06456059854497355,
+            "empty_minutes": 96.18333333333332,
+            "empty_right_minutes": 171.91666666666666,
+            "pickup_availability": 0.9630502288952204,
+            "full_minutes": 28.950000000000003,
+            "full_right_minutes": 36.0,
+            "return_availability": 0.9888785734865704
+          },
+          {
+            "gap_minutes": 10,
+            "intervals": 1516,
+            "admitted_minutes": 5689.233333333334,
+            "unknown_minutes": 34630.76666666666,
+            "coverage_fraction": 0.1411020171957672,
+            "empty_minutes": 309.3,
+            "empty_right_minutes": 392.06666666666666,
+            "pickup_availability": 0.9456341510572602,
+            "full_minutes": 76.93333333333334,
+            "full_right_minutes": 50.983333333333334,
+            "return_availability": 0.986477381252307
+          }
+        ]
+      },
+      {
+        "station_id": "f834b99d-0de8-11e7-991c-3863bb43a7d0",
+        "name": "Ames St at Main St",
+        "records": 9535,
+        "valid_records": 8646,
+        "rejected_records": 889,
+        "observed_days": 28,
+        "hours_with_valid_observations": 549,
+        "empty_fraction": 0.04568586629655332,
+        "empty_date_cluster_interval": [
+          0.03855434455005328,
+          0.0525263986735473
+        ],
+        "full_fraction": 0.025213971778857276,
+        "full_date_cluster_interval": [
+          0.0103995581956551,
+          0.040594529768836936
+        ],
+        "pickup_available_fraction": 0.9543141337034466,
+        "return_available_fraction": 0.9747860282211427,
+        "hours_without_valid_observations": 123.0,
+        "valid_hour_fraction": 0.8169642857142857,
+        "gap_median_seconds": 61.0,
+        "gap_p95_seconds": 721.0,
+        "gap_max_seconds": 31859.0,
+        "capacity_changes": 6420,
+        "durations": [
+          {
+            "gap_minutes": 2,
+            "intervals": 1635,
+            "admitted_minutes": 1989.9833333333331,
+            "unknown_minutes": 38330.01666666667,
+            "coverage_fraction": 0.049354745370370365,
+            "empty_minutes": 18.96666666666667,
+            "empty_right_minutes": 62.05,
+            "pickup_availability": 0.9904689319006021,
+            "full_minutes": 24.06666666666667,
+            "full_right_minutes": 38.08333333333333,
+            "return_availability": 0.9879060963659662
+          },
+          {
+            "gap_minutes": 5,
+            "intervals": 2354,
+            "admitted_minutes": 4287.25,
+            "unknown_minutes": 36032.75,
+            "coverage_fraction": 0.10633060515873016,
+            "empty_minutes": 80.15,
+            "empty_right_minutes": 191.3,
+            "pickup_availability": 0.9813050323634032,
+            "full_minutes": 81.29999999999998,
+            "full_right_minutes": 74.13333333333333,
+            "return_availability": 0.9810367951484051
+          },
+          {
+            "gap_minutes": 10,
+            "intervals": 2686,
+            "admitted_minutes": 6667.533333333333,
+            "unknown_minutes": 33652.46666666667,
+            "coverage_fraction": 0.16536541005291003,
+            "empty_minutes": 249.06666666666666,
+            "empty_right_minutes": 358.29999999999995,
+            "pickup_availability": 0.9626448561686981,
+            "full_minutes": 158.31666666666666,
+            "full_right_minutes": 126.1,
+            "return_availability": 0.9762555867737194
+          }
+        ]
+      },
+      {
+        "station_id": "f83513a7-0de8-11e7-991c-3863bb43a7d0",
+        "name": "University Park",
+        "records": 3747,
+        "valid_records": 3480,
+        "rejected_records": 267,
+        "observed_days": 28,
+        "hours_with_valid_observations": 514,
+        "empty_fraction": 0.07097701149425287,
+        "empty_date_cluster_interval": [
+          0.04791873332231696,
+          0.09590389573870954
+        ],
+        "full_fraction": 0.004022988505747126,
+        "full_date_cluster_interval": [
+          0.0,
+          0.012099105618891264
+        ],
+        "pickup_available_fraction": 0.9290229885057472,
+        "return_available_fraction": 0.9959770114942529,
+        "hours_without_valid_observations": 158.0,
+        "valid_hour_fraction": 0.7648809523809523,
+        "gap_median_seconds": 179.0,
+        "gap_p95_seconds": 2204.0,
+        "gap_max_seconds": 34321.0,
+        "capacity_changes": 2406,
+        "durations": [
+          {
+            "gap_minutes": 2,
+            "intervals": 323,
+            "admitted_minutes": 404.46666666666664,
+            "unknown_minutes": 39915.53333333333,
+            "coverage_fraction": 0.010031415343915343,
+            "empty_minutes": 9.016666666666666,
+            "empty_right_minutes": 15.016666666666666,
+            "pickup_availability": 0.9777072688313829,
+            "full_minutes": 1.0333333333333334,
+            "full_right_minutes": 0.95,
+            "return_availability": 0.9974451953189385
+          },
+          {
+            "gap_minutes": 5,
+            "intervals": 598,
+            "admitted_minutes": 1346.8333333333333,
+            "unknown_minutes": 38973.166666666664,
+            "coverage_fraction": 0.033403604497354494,
+            "empty_minutes": 25.0,
+            "empty_right_minutes": 107.14999999999999,
+            "pickup_availability": 0.9814379408489048,
+            "full_minutes": 4.033333333333333,
+            "full_right_minutes": 0.95,
+            "return_availability": 0.9970053211236233
+          },
+          {
+            "gap_minutes": 10,
+            "intervals": 848,
+            "admitted_minutes": 3191.4333333333334,
+            "unknown_minutes": 37128.566666666666,
+            "coverage_fraction": 0.07915261243386243,
+            "empty_minutes": 123.15,
+            "empty_right_minutes": 241.31666666666666,
+            "pickup_availability": 0.9614123225718851,
+            "full_minutes": 4.033333333333333,
+            "full_right_minutes": 7.933333333333334,
+            "return_availability": 0.9987362000355118
+          }
+        ]
+      },
+      {
+        "station_id": "f835141c-0de8-11e7-991c-3863bb43a7d0",
+        "name": "MIT Pacific St at Purrington St",
+        "records": 8034,
+        "valid_records": 7913,
+        "rejected_records": 121,
+        "observed_days": 28,
+        "hours_with_valid_observations": 591,
+        "empty_fraction": 0.08226968280045495,
+        "empty_date_cluster_interval": [
+          0.07301506797672062,
+          0.0918799237323967
+        ],
+        "full_fraction": 0.016807784658157462,
+        "full_date_cluster_interval": [
+          0.009594612716343917,
+          0.025461624585683424
+        ],
+        "pickup_available_fraction": 0.917730317199545,
+        "return_available_fraction": 0.9831922153418425,
+        "hours_without_valid_observations": 81.0,
+        "valid_hour_fraction": 0.8794642857142857,
+        "gap_median_seconds": 119.0,
+        "gap_p95_seconds": 902.3999999999996,
+        "gap_max_seconds": 27721.0,
+        "capacity_changes": 5030,
+        "durations": [
+          {
+            "gap_minutes": 2,
+            "intervals": 1124,
+            "admitted_minutes": 1436.75,
+            "unknown_minutes": 38883.25,
+            "coverage_fraction": 0.035633680555555554,
+            "empty_minutes": 81.11666666666666,
+            "empty_right_minutes": 111.76666666666667,
+            "pickup_availability": 0.9435415579142741,
+            "full_minutes": 8.033333333333333,
+            "full_right_minutes": 13.816666666666666,
+            "return_availability": 0.9944086769908937
+          },
+          {
+            "gap_minutes": 5,
+            "intervals": 2034,
+            "admitted_minutes": 4540.133333333333,
+            "unknown_minutes": 35779.86666666667,
+            "coverage_fraction": 0.11260251322751322,
+            "empty_minutes": 252.10000000000002,
+            "empty_right_minutes": 365.8833333333333,
+            "pickup_availability": 0.9444729963877713,
+            "full_minutes": 42.05,
+            "full_right_minutes": 53.81666666666666,
+            "return_availability": 0.9907381574696779
+          },
+          {
+            "gap_minutes": 10,
+            "intervals": 2577,
+            "admitted_minutes": 8478.683333333334,
+            "unknown_minutes": 31841.316666666666,
+            "coverage_fraction": 0.21028480489417992,
+            "empty_minutes": 624.3,
+            "empty_right_minutes": 673.0,
+            "pickup_availability": 0.9263682843837782,
+            "full_minutes": 129.0,
+            "full_right_minutes": 104.8,
+            "return_availability": 0.9847853735151488
+          }
+        ]
+      },
+      {
+        "station_id": "f8351e42-0de8-11e7-991c-3863bb43a7d0",
+        "name": "Kendall T",
+        "records": 6758,
+        "valid_records": 6265,
+        "rejected_records": 493,
+        "observed_days": 28,
+        "hours_with_valid_observations": 518,
+        "empty_fraction": 0.08922585794094173,
+        "empty_date_cluster_interval": [
+          0.0753221755846637,
+          0.10380101958587055
+        ],
+        "full_fraction": 0.05283320031923384,
+        "full_date_cluster_interval": [
+          0.03646509401894817,
+          0.0700501531280715
+        ],
+        "pickup_available_fraction": 0.9107741420590583,
+        "return_available_fraction": 0.9471667996807661,
+        "hours_without_valid_observations": 154.0,
+        "valid_hour_fraction": 0.7708333333333334,
+        "gap_median_seconds": 119.0,
+        "gap_p95_seconds": 1020.0,
+        "gap_max_seconds": 30120.0,
+        "capacity_changes": 4338,
+        "durations": [
+          {
+            "gap_minutes": 2,
+            "intervals": 870,
+            "admitted_minutes": 1117.7999999999997,
+            "unknown_minutes": 39202.2,
+            "coverage_fraction": 0.027723214285714278,
+            "empty_minutes": 37.08333333333333,
+            "empty_right_minutes": 85.68333333333334,
+            "pickup_availability": 0.9668247152144093,
+            "full_minutes": 22.916666666666668,
+            "full_right_minutes": 56.75,
+            "return_availability": 0.9794984195145225
+          },
+          {
+            "gap_minutes": 5,
+            "intervals": 1589,
+            "admitted_minutes": 3580.633333333333,
+            "unknown_minutes": 36739.36666666667,
+            "coverage_fraction": 0.0888053902116402,
+            "empty_minutes": 147.21666666666667,
+            "empty_right_minutes": 258.9,
+            "pickup_availability": 0.9588852996211099,
+            "full_minutes": 157.03333333333333,
+            "full_right_minutes": 175.66666666666666,
+            "return_availability": 0.9561436989731797
+          },
+          {
+            "gap_minutes": 10,
+            "intervals": 2044,
+            "admitted_minutes": 6844.883333333333,
+            "unknown_minutes": 33475.11666666667,
+            "coverage_fraction": 0.16976397156084655,
+            "empty_minutes": 380.5333333333333,
+            "empty_right_minutes": 529.8166666666666,
+            "pickup_availability": 0.9444061622671923,
+            "full_minutes": 377.23333333333335,
+            "full_right_minutes": 327.7,
+            "return_availability": 0.9448882742096895
+          }
+        ]
+      }
+    ],
+    "records": 98781,
+    "valid_records": 93779,
+    "rejected_records": 5002,
+    "station_hours": 12096.0,
+    "station_hours_with_valid_observations": 9011,
+    "rejected_reasons": {
+      "physical;": 4958,
+      "service;": 38,
+      "service;provider_time;": 4,
+      "service;physical;": 2
+    },
+    "source_lag_seconds": {
+      "0.0": 11.0,
+      "0.5": 93.0,
+      "0.95": 157.0,
+      "1.0": 1051.0
+    },
+    "capacity_semantics": {
+      "above_nominal": 4958,
+      "below_nominal": 64800,
+      "above_nominal_equal_to_ebike_count": 892,
+      "above_nominal_without_ebikes": 2031,
+      "repeated_provider_times_with_different_counts": 6630
+    },
+    "durations": [
+      {
+        "gap_minutes": 2,
+        "intervals": 13002,
+        "admitted_minutes": 16560.4,
+        "unknown_minutes": 709199.6,
+        "coverage_fraction": 0.0228180114638448,
+        "empty_minutes": 422.58333333333337,
+        "empty_right_minutes": 935.1333333333333,
+        "pickup_availability": 0.9744822991393123,
+        "full_minutes": 250.35,
+        "full_right_minutes": 489.7666666666666,
+        "return_availability": 0.9848826115311224
+      },
+      {
+        "gap_minutes": 5,
+        "intervals": 22525,
+        "admitted_minutes": 48694.41666666666,
+        "unknown_minutes": 677065.5833333334,
+        "coverage_fraction": 0.0670943792254556,
+        "empty_minutes": 1668.35,
+        "empty_right_minutes": 3167.733333333333,
+        "pickup_availability": 0.9657383717845818,
+        "full_minutes": 1095.3166666666666,
+        "full_right_minutes": 1566.6333333333332,
+        "return_availability": 0.9775063191707468
+      },
+      {
+        "gap_minutes": 10,
+        "intervals": 28604,
+        "admitted_minutes": 92788.46666666666,
+        "unknown_minutes": 632971.5333333333,
+        "coverage_fraction": 0.12785006981187536,
+        "empty_minutes": 4405.216666666667,
+        "empty_right_minutes": 6275.116666666666,
+        "pickup_availability": 0.9525240924339016,
+        "full_minutes": 2937.066666666666,
+        "full_right_minutes": 2986.3,
+        "return_availability": 0.9683466407822237
+      }
+    ],
+    "patterns": [
+      {
+        "hour": 0,
+        "day_type": "Weekday",
+        "records": 569,
+        "empty_fraction": 0.18804920913884007,
+        "full_fraction": 0.012302284710017574
+      },
+      {
+        "hour": 0,
+        "day_type": "Weekend",
+        "records": 522,
+        "empty_fraction": 0.08812260536398467,
+        "full_fraction": 0.0
+      },
+      {
+        "hour": 1,
+        "day_type": "Weekday",
+        "records": 340,
+        "empty_fraction": 0.2411764705882353,
+        "full_fraction": 0.020588235294117647
+      },
+      {
+        "hour": 1,
+        "day_type": "Weekend",
+        "records": 435,
+        "empty_fraction": 0.12643678160919541,
+        "full_fraction": 0.0022988505747126436
+      },
+      {
+        "hour": 2,
+        "day_type": "Weekday",
+        "records": 162,
+        "empty_fraction": 0.19753086419753085,
+        "full_fraction": 0.0
+      },
+      {
+        "hour": 2,
+        "day_type": "Weekend",
+        "records": 214,
+        "empty_fraction": 0.14018691588785046,
+        "full_fraction": 0.028037383177570093
+      },
+      {
+        "hour": 3,
+        "day_type": "Weekday",
+        "records": 96,
+        "empty_fraction": 0.14583333333333334,
+        "full_fraction": 0.0
+      },
+      {
+        "hour": 3,
+        "day_type": "Weekend",
+        "records": 95,
+        "empty_fraction": 0.07368421052631578,
+        "full_fraction": 0.042105263157894736
+      },
+      {
+        "hour": 4,
+        "day_type": "Weekday",
+        "records": 139,
+        "empty_fraction": 0.1366906474820144,
+        "full_fraction": 0.0
+      },
+      {
+        "hour": 4,
+        "day_type": "Weekend",
+        "records": 43,
+        "empty_fraction": 0.06976744186046512,
+        "full_fraction": 0.0
+      },
+      {
+        "hour": 5,
+        "day_type": "Weekday",
+        "records": 311,
+        "empty_fraction": 0.0932475884244373,
+        "full_fraction": 0.0
+      },
+      {
+        "hour": 5,
+        "day_type": "Weekend",
+        "records": 63,
+        "empty_fraction": 0.07936507936507936,
+        "full_fraction": 0.047619047619047616
+      },
+      {
+        "hour": 6,
+        "day_type": "Weekday",
+        "records": 967,
+        "empty_fraction": 0.05687693898655636,
+        "full_fraction": 0.001034126163391934
+      },
+      {
+        "hour": 6,
+        "day_type": "Weekend",
+        "records": 109,
+        "empty_fraction": 0.09174311926605505,
+        "full_fraction": 0.0
+      },
+      {
+        "hour": 7,
+        "day_type": "Weekday",
+        "records": 2640,
+        "empty_fraction": 0.02803030303030303,
+        "full_fraction": 0.0030303030303030303
+      },
+      {
+        "hour": 7,
+        "day_type": "Weekend",
+        "records": 281,
+        "empty_fraction": 0.1103202846975089,
+        "full_fraction": 0.014234875444839857
+      },
+      {
+        "hour": 8,
+        "day_type": "Weekday",
+        "records": 6089,
+        "empty_fraction": 0.01954343898833963,
+        "full_fraction": 0.03103957956971588
+      },
+      {
+        "hour": 8,
+        "day_type": "Weekend",
+        "records": 672,
+        "empty_fraction": 0.07142857142857142,
+        "full_fraction": 0.008928571428571428
+      },
+      {
+        "hour": 9,
+        "day_type": "Weekday",
+        "records": 4876,
+        "empty_fraction": 0.02276456111566858,
+        "full_fraction": 0.09598031173092698
+      },
+      {
+        "hour": 9,
+        "day_type": "Weekend",
+        "records": 1199,
+        "empty_fraction": 0.029190992493744787,
+        "full_fraction": 0.02585487906588824
+      },
+      {
+        "hour": 10,
+        "day_type": "Weekday",
+        "records": 3906,
+        "empty_fraction": 0.03686635944700461,
+        "full_fraction": 0.1287762416794675
+      },
+      {
+        "hour": 10,
+        "day_type": "Weekend",
+        "records": 1339,
+        "empty_fraction": 0.028379387602688575,
+        "full_fraction": 0.016430171769977596
+      },
+      {
+        "hour": 11,
+        "day_type": "Weekday",
+        "records": 3566,
+        "empty_fraction": 0.030846887268648347,
+        "full_fraction": 0.1160964666292765
+      },
+      {
+        "hour": 11,
+        "day_type": "Weekend",
+        "records": 1434,
+        "empty_fraction": 0.04602510460251046,
+        "full_fraction": 0.017433751743375175
+      },
+      {
+        "hour": 12,
+        "day_type": "Weekday",
+        "records": 4300,
+        "empty_fraction": 0.026744186046511628,
+        "full_fraction": 0.08837209302325581
+      },
+      {
+        "hour": 12,
+        "day_type": "Weekend",
+        "records": 1463,
+        "empty_fraction": 0.04237867395762133,
+        "full_fraction": 0.016404647983595352
+      },
+      {
+        "hour": 13,
+        "day_type": "Weekday",
+        "records": 4133,
+        "empty_fraction": 0.02201790466973143,
+        "full_fraction": 0.08492620372610694
+      },
+      {
+        "hour": 13,
+        "day_type": "Weekend",
+        "records": 1672,
+        "empty_fraction": 0.035287081339712915,
+        "full_fraction": 0.00777511961722488
+      },
+      {
+        "hour": 14,
+        "day_type": "Weekday",
+        "records": 4493,
+        "empty_fraction": 0.019808591141776095,
+        "full_fraction": 0.04607166703761407
+      },
+      {
+        "hour": 14,
+        "day_type": "Weekend",
+        "records": 1675,
+        "empty_fraction": 0.05313432835820896,
+        "full_fraction": 0.00417910447761194
+      },
+      {
+        "hour": 15,
+        "day_type": "Weekday",
+        "records": 4809,
+        "empty_fraction": 0.01933873986275733,
+        "full_fraction": 0.024329382407985028
+      },
+      {
+        "hour": 15,
+        "day_type": "Weekend",
+        "records": 1641,
+        "empty_fraction": 0.049969530773918344,
+        "full_fraction": 0.007921998781230956
+      },
+      {
+        "hour": 16,
+        "day_type": "Weekday",
+        "records": 6145,
+        "empty_fraction": 0.03791700569568755,
+        "full_fraction": 0.012367778681855167
+      },
+      {
+        "hour": 16,
+        "day_type": "Weekend",
+        "records": 1703,
+        "empty_fraction": 0.040516735173223725,
+        "full_fraction": 0.008220786846741044
+      },
+      {
+        "hour": 17,
+        "day_type": "Weekday",
+        "records": 6609,
+        "empty_fraction": 0.10879104251777878,
+        "full_fraction": 0.01119685277651687
+      },
+      {
+        "hour": 17,
+        "day_type": "Weekend",
+        "records": 1619,
+        "empty_fraction": 0.04941321803582458,
+        "full_fraction": 0.008647313156269302
+      },
+      {
+        "hour": 18,
+        "day_type": "Weekday",
+        "records": 5226,
+        "empty_fraction": 0.1859931113662457,
+        "full_fraction": 0.01320321469575201
+      },
+      {
+        "hour": 18,
+        "day_type": "Weekend",
+        "records": 1511,
+        "empty_fraction": 0.04963600264725347,
+        "full_fraction": 0.001985440105890139
+      },
+      {
+        "hour": 19,
+        "day_type": "Weekday",
+        "records": 3990,
+        "empty_fraction": 0.19548872180451127,
+        "full_fraction": 0.012030075187969926
+      },
+      {
+        "hour": 19,
+        "day_type": "Weekend",
+        "records": 1190,
+        "empty_fraction": 0.07142857142857142,
+        "full_fraction": 0.0025210084033613447
+      },
+      {
+        "hour": 20,
+        "day_type": "Weekday",
+        "records": 2849,
+        "empty_fraction": 0.17865917865917866,
+        "full_fraction": 0.004212004212004212
+      },
+      {
+        "hour": 20,
+        "day_type": "Weekend",
+        "records": 864,
+        "empty_fraction": 0.09606481481481481,
+        "full_fraction": 0.003472222222222222
+      },
+      {
+        "hour": 21,
+        "day_type": "Weekday",
+        "records": 2558,
+        "empty_fraction": 0.18412822517591867,
+        "full_fraction": 0.01055512118842846
+      },
+      {
+        "hour": 21,
+        "day_type": "Weekend",
+        "records": 811,
+        "empty_fraction": 0.1060419235511714,
+        "full_fraction": 0.008631319358816275
+      },
+      {
+        "hour": 22,
+        "day_type": "Weekday",
+        "records": 1983,
+        "empty_fraction": 0.16187594553706505,
+        "full_fraction": 0.008068582955118508
+      },
+      {
+        "hour": 22,
+        "day_type": "Weekend",
+        "records": 656,
+        "empty_fraction": 0.12804878048780488,
+        "full_fraction": 0.007621951219512195
+      },
+      {
+        "hour": 23,
+        "day_type": "Weekday",
+        "records": 1325,
+        "empty_fraction": 0.1660377358490566,
+        "full_fraction": 0.0037735849056603774
+      },
+      {
+        "hour": 23,
+        "day_type": "Weekend",
+        "records": 487,
+        "empty_fraction": 0.11088295687885011,
+        "full_fraction": 0.01026694045174538
+      }
+    ]
+  },
+  "validation": {
+    "candidates": 12096,
+    "exclusions": {
+      "stale_initial": 5651,
+      "capacity_changed": 2888,
+      "invalid_intermediate": 960,
+      "invalid_initial": 139,
+      "missing_followup": 1967,
+      "unsupported_gap": 288,
+      "invalid_followup": 137,
+      "missing_initial": 8
+    },
+    "overall": {
+      "pairs": 58,
+      "dates": 24,
+      "inventory_mae": 1.7301929392446636,
+      "inventory_rmse": 2.2846793601973046,
+      "inventory_bias": 0.10806650246305417,
+      "persistence_mae": 1.8620689655172413,
+      "persistence_rmse": 2.435371528690976,
+      "mae_difference_interval": [
+        -0.3684501925770308,
+        0.11195132488479241
+      ],
+      "empty": {
+        "observed_fraction": 0.1206896551724138,
+        "predicted_probability": 0.0841543513957307,
+        "brier": 0.09790029517554148,
+        "persistence_brier": 0.10344827586206896,
+        "brier_difference_interval": [
+          -0.03839017014187625,
+          0.024648275264052978
+        ],
+        "probability_minus_observed_interval": [
+          -0.13733389189008938,
+          0.048968308152456605
+        ]
+      },
+      "full": {
+        "observed_fraction": 0.08620689655172414,
+        "predicted_probability": 0.06157635467980295,
+        "brier": 0.08452576432872,
+        "persistence_brier": 0.13793103448275862,
+        "brier_difference_interval": [
+          -0.10852807862911246,
+          -0.007655569946675085
+        ],
+        "probability_minus_observed_interval": [
+          -0.10616855821773855,
+          0.05909391534391528
+        ]
+      }
+    },
+    "provider_clock_sensitivity": {
+      "pairs": 58,
+      "dates": 24,
+      "inventory_mae": 1.7260878489326765,
+      "inventory_rmse": 2.291290113648005,
+      "inventory_bias": 0.09185139573070601,
+      "persistence_mae": 1.8620689655172413,
+      "persistence_rmse": 2.435371528690976,
+      "mae_difference_interval": [
+        -0.36994725038862514,
+        0.10587718883849823
+      ],
+      "empty": {
+        "observed_fraction": 0.1206896551724138,
+        "predicted_probability": 0.08446223316912972,
+        "brier": 0.10001576061459064,
+        "persistence_brier": 0.10344827586206896,
+        "brier_difference_interval": [
+          -0.03475535075968218,
+          0.026649690673370762
+        ],
+        "probability_minus_observed_interval": [
+          -0.1379725355054302,
+          0.0522378863826231
+        ]
+      },
+      "full": {
+        "observed_fraction": 0.08620689655172414,
+        "predicted_probability": 0.06075533661740558,
+        "brier": 0.08644147314098052,
+        "persistence_brier": 0.13793103448275862,
+        "brier_difference_interval": [
+          -0.10193331300774278,
+          -0.011526555066471034
+        ],
+        "probability_minus_observed_interval": [
+          -0.10714729921819474,
+          0.06000375939849622
+        ]
+      }
+    },
+    "groups": {
+      "name": [
+        {
+          "group": "Ames St at Broadway",
+          "pairs": 3,
+          "dates": 3,
+          "inventory_mae": 3.0,
+          "inventory_rmse": 3.4065651790288753,
+          "inventory_bias": 2.301587301587302,
+          "persistence_mae": 3.0,
+          "persistence_rmse": 3.696845502136472,
+          "mae_difference_interval": [
+            -1.0476190476190474,
+            1.0476190476190474
+          ],
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.015873015873015872,
+            "brier": 0.0007558578987150415,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.0022675736961451243
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.047619047619047616
+            ]
+          }
+        },
+        {
+          "group": "Ames St at Main St",
+          "pairs": 2,
+          "dates": 2,
+          "inventory_mae": 0.5625,
+          "inventory_rmse": 0.5659615711335886,
+          "inventory_bias": -0.5625,
+          "persistence_mae": 0.5,
+          "persistence_rmse": 0.7071067811865476,
+          "mae_difference_interval": [
+            -0.5,
+            0.625
+          ],
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0625,
+            "brier": 0.0078125,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.015625
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.125
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "group": "Broadway at Kittie Knox Bike Path",
+          "pairs": 2,
+          "dates": 2,
+          "inventory_mae": 2.9523809523809517,
+          "inventory_rmse": 3.2593838016471617,
+          "inventory_bias": 1.3809523809523805,
+          "persistence_mae": 1.5,
+          "persistence_rmse": 1.5811388300841898,
+          "mae_difference_interval": [
+            0.5714285714285714,
+            2.333333333333332
+          ],
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.30952380952380953,
+            "brier": 0.19160997732426305,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.3832199546485261
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.6190476190476191
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.023809523809523808,
+            "brier": 0.0011337868480725622,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.0022675736961451243
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.047619047619047616
+            ]
+          }
+        },
+        {
+          "group": "Center Plaza",
+          "pairs": 1,
+          "dates": 1,
+          "inventory_mae": 1.904761904761905,
+          "inventory_rmse": 1.904761904761905,
+          "inventory_bias": -1.904761904761905,
+          "persistence_mae": 5.0,
+          "persistence_rmse": 5.0,
+          "mae_difference_interval": null,
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": null,
+            "probability_minus_observed_interval": null
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": null,
+            "probability_minus_observed_interval": null
+          }
+        },
+        {
+          "group": "Galileo Galilei Way at Main Street",
+          "pairs": 3,
+          "dates": 3,
+          "inventory_mae": 0.28571428571428586,
+          "inventory_rmse": 0.332197611689784,
+          "inventory_bias": 0.190476190476191,
+          "persistence_mae": 0.6666666666666666,
+          "persistence_rmse": 0.816496580927726,
+          "mae_difference_interval": [
+            -0.8571428571428577,
+            0.1904761904761898
+          ],
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.2857142857142857,
+            "brier": 0.16024187452758878,
+            "persistence_brier": 0.3333333333333333,
+            "brier_difference_interval": [
+              -0.5555555555555556,
+              0.03628117913832199
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.6666666666666666
+            ]
+          }
+        },
+        {
+          "group": "Harvard St at Greene-Rose Heritage Park",
+          "pairs": 2,
+          "dates": 2,
+          "inventory_mae": 2.636904761904762,
+          "inventory_rmse": 3.3791179631106076,
+          "inventory_bias": 2.636904761904762,
+          "persistence_mae": 2.5,
+          "persistence_rmse": 3.5355339059327378,
+          "mae_difference_interval": [
+            -0.25,
+            0.5238095238095237
+          ],
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.11904761904761904,
+            "brier": 0.028344671201814057,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.056689342403628114
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.23809523809523808
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "group": "Kendall T",
+          "pairs": 3,
+          "dates": 3,
+          "inventory_mae": 1.722222222222222,
+          "inventory_rmse": 2.1868932049015894,
+          "inventory_bias": -0.6111111111111114,
+          "persistence_mae": 1.6666666666666667,
+          "persistence_rmse": 2.3804761428476167,
+          "mae_difference_interval": [
+            -0.5,
+            0.4285714285714286
+          ],
+          "empty": {
+            "observed_fraction": 0.3333333333333333,
+            "predicted_probability": 0.09523809523809523,
+            "brier": 0.17006802721088435,
+            "persistence_brier": 0.3333333333333333,
+            "brier_difference_interval": [
+              -0.48979591836734687,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              -0.7142857142857143,
+              0.0
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.15873015873015872,
+            "brier": 0.07558578987150415,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.22675736961451246
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.4761904761904761
+            ]
+          }
+        },
+        {
+          "group": "Lafayette Square at Mass Ave / Main St / Columbia St",
+          "pairs": 4,
+          "dates": 4,
+          "inventory_mae": 3.1205357142857144,
+          "inventory_rmse": 3.277272248815643,
+          "inventory_bias": -0.3348214285714286,
+          "persistence_mae": 2.75,
+          "persistence_rmse": 2.8722813232690143,
+          "mae_difference_interval": [
+            0.2142857142857142,
+            0.5758928571428571
+          ],
+          "empty": {
+            "observed_fraction": 0.5,
+            "predicted_probability": 0.023809523809523808,
+            "brier": 0.4535147392290249,
+            "persistence_brier": 0.5,
+            "brier_difference_interval": [
+              -0.09297052154195018,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              -0.9523809523809523,
+              0.0
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.25,
+            "predicted_probability": 0.0,
+            "brier": 0.25,
+            "persistence_brier": 0.25,
+            "brier_difference_interval": [
+              0.0,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              -0.75,
+              0.0
+            ]
+          }
+        },
+        {
+          "group": "MIT Carleton St at Amherst St",
+          "pairs": 3,
+          "dates": 3,
+          "inventory_mae": 2.057539682539682,
+          "inventory_rmse": 2.353515025297444,
+          "inventory_bias": -1.307539682539682,
+          "persistence_mae": 2.6666666666666665,
+          "persistence_rmse": 2.943920288775949,
+          "mae_difference_interval": [
+            -1.875,
+            0.3809523809523796
+          ],
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.015873015873015872,
+            "brier": 0.0007558578987150415,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.0022675736961451243
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.047619047619047616
+            ]
+          }
+        },
+        {
+          "group": "MIT Hayward St at Amherst St",
+          "pairs": 3,
+          "dates": 3,
+          "inventory_mae": 1.8769841269841272,
+          "inventory_rmse": 2.3040815029387374,
+          "inventory_bias": -0.7936507936507938,
+          "persistence_mae": 2.0,
+          "persistence_rmse": 2.160246899469287,
+          "mae_difference_interval": [
+            -0.6190476190476186,
+            0.625
+          ],
+          "empty": {
+            "observed_fraction": 0.3333333333333333,
+            "predicted_probability": 0.125,
+            "brier": 0.2760416666666667,
+            "persistence_brier": 0.3333333333333333,
+            "brier_difference_interval": [
+              -0.234375,
+              0.0625
+            ],
+            "probability_minus_observed_interval": [
+              -0.875,
+              0.25
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "group": "MIT Pacific St at Purrington St",
+          "pairs": 3,
+          "dates": 3,
+          "inventory_mae": 2.3492063492063493,
+          "inventory_rmse": 2.793740979785263,
+          "inventory_bias": -2.3492063492063493,
+          "persistence_mae": 3.0,
+          "persistence_rmse": 3.1091263510296048,
+          "mae_difference_interval": [
+            -1.333333333333333,
+            0.3333333333333339
+          ],
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.07936507936507936,
+            "brier": 0.018896447467876037,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.056689342403628114
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.23809523809523805
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.3333333333333333,
+            "predicted_probability": 0.0,
+            "brier": 0.3333333333333333,
+            "persistence_brier": 0.3333333333333333,
+            "brier_difference_interval": [
+              0.0,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              -1.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "group": "MIT Stata Center at Vassar St / Main St",
+          "pairs": 4,
+          "dates": 4,
+          "inventory_mae": 0.4761904761904765,
+          "inventory_rmse": 0.6004533434723095,
+          "inventory_bias": 0.3333333333333337,
+          "persistence_mae": 0.5,
+          "persistence_rmse": 0.7071067811865476,
+          "mae_difference_interval": [
+            -0.2857142857142847,
+            0.1785714285714286
+          ],
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.09523809523809523,
+            "brier": 0.03628117913832199,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.10884353741496597
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.2857142857142857
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.17857142857142858,
+            "brier": 0.12755102040816327,
+            "persistence_brier": 0.25,
+            "brier_difference_interval": [
+              -0.36734693877551017,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.5357142857142857
+            ]
+          }
+        },
+        {
+          "group": "MIT at Mass Ave / Amherst St",
+          "pairs": 4,
+          "dates": 4,
+          "inventory_mae": 2.238095238095238,
+          "inventory_rmse": 2.6001482602068466,
+          "inventory_bias": 2.0,
+          "persistence_mae": 2.25,
+          "persistence_rmse": 2.8722813232690143,
+          "mae_difference_interval": [
+            -0.49999999999999956,
+            0.4761904761904763
+          ],
+          "empty": {
+            "observed_fraction": 0.25,
+            "predicted_probability": 0.13095238095238093,
+            "brier": 0.12018140589569162,
+            "persistence_brier": 0.25,
+            "brier_difference_interval": [
+              -0.41666666666666663,
+              0.027210884353741492
+            ],
+            "probability_minus_observed_interval": [
+              -0.5,
+              0.14285714285714285
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "group": "Main Street/Albany Street/Technology Square",
+          "pairs": 5,
+          "dates": 4,
+          "inventory_mae": 1.838095238095238,
+          "inventory_rmse": 2.0977257958892603,
+          "inventory_bias": -0.828571428571429,
+          "persistence_mae": 2.2,
+          "persistence_rmse": 2.4899799195977463,
+          "mae_difference_interval": [
+            -1.9285714285714282,
+            0.5555555555555559
+          ],
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.06666666666666667,
+            "brier": 0.02222222222222222,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.08333333333333333
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.25
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.4,
+            "predicted_probability": 0.09523809523809523,
+            "brier": 0.23310657596371884,
+            "persistence_brier": 0.4,
+            "brier_difference_interval": [
+              -0.3576287657920311,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              -0.6530612244897959,
+              0.0
+            ]
+          }
+        },
+        {
+          "group": "Mass Ave at Albany St",
+          "pairs": 4,
+          "dates": 4,
+          "inventory_mae": 0.7500000000000002,
+          "inventory_rmse": 0.9627412675788444,
+          "inventory_bias": 0.34523809523809507,
+          "persistence_mae": 1.25,
+          "persistence_rmse": 1.3228756555322954,
+          "mae_difference_interval": [
+            -1.2380952380952381,
+            0.25000000000000006
+          ],
+          "empty": {
+            "observed_fraction": 0.25,
+            "predicted_probability": 0.13095238095238093,
+            "brier": 0.19160997732426305,
+            "persistence_brier": 0.25,
+            "brier_difference_interval": [
+              -0.2585034013605442,
+              0.08333333333333333
+            ],
+            "probability_minus_observed_interval": [
+              -0.6071428571428572,
+              0.25
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.25,
+            "predicted_probability": 0.21428571428571427,
+            "brier": 0.12755102040816324,
+            "persistence_brier": 0.5,
+            "brier_difference_interval": [
+              -0.7448979591836735,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              -0.42857142857142855,
+              0.3214285714285714
+            ]
+          }
+        },
+        {
+          "group": "Mass Ave/Lafayette Square",
+          "pairs": 8,
+          "dates": 7,
+          "inventory_mae": 1.6160714285714284,
+          "inventory_rmse": 2.357218012269891,
+          "inventory_bias": -0.00892857142857148,
+          "persistence_mae": 1.625,
+          "persistence_rmse": 2.3717082451262845,
+          "mae_difference_interval": [
+            -0.3988732993197279,
+            0.44243197278911417
+          ],
+          "empty": {
+            "observed_fraction": 0.125,
+            "predicted_probability": 0.14285714285714285,
+            "brier": 0.06377551020408162,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.011661807580174927,
+              0.15160349854227403
+            ],
+            "probability_minus_observed_interval": [
+              -0.2040816326530612,
+              0.1607142857142857
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.005952380952380952,
+            "brier": 0.00028344671201814054,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.0009718172983479104
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.02040816326530612
+            ]
+          }
+        },
+        {
+          "group": "One Kendall Square at Hampshire St / Portland St",
+          "pairs": 4,
+          "dates": 3,
+          "inventory_mae": 0.9523809523809522,
+          "inventory_rmse": 1.3540064007726602,
+          "inventory_bias": 0.9523809523809522,
+          "persistence_mae": 1.0,
+          "persistence_rmse": 1.4142135623730951,
+          "mae_difference_interval": [
+            -0.6428571428571432,
+            0.5714285714285716
+          ],
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "hour": [
+        {
+          "group": "0",
+          "pairs": 3,
+          "dates": 3,
+          "inventory_mae": 1.5873015873015872,
+          "inventory_rmse": 1.9840634910475865,
+          "inventory_bias": 0.5714285714285715,
+          "persistence_mae": 1.6666666666666667,
+          "persistence_rmse": 2.3804761428476167,
+          "mae_difference_interval": [
+            -0.7619047619047619,
+            0.4761904761904763
+          ],
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.06349206349206349,
+            "brier": 0.012093726379440664,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.03628117913832199
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.19047619047619047
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.015873015873015872,
+            "brier": 0.0007558578987150415,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.0022675736961451243
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.047619047619047616
+            ]
+          }
+        },
+        {
+          "group": "7",
+          "pairs": 1,
+          "dates": 1,
+          "inventory_mae": 0.5238095238095237,
+          "inventory_rmse": 0.5238095238095237,
+          "inventory_bias": 0.5238095238095237,
+          "persistence_mae": 0.0,
+          "persistence_rmse": 0.0,
+          "mae_difference_interval": null,
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": null,
+            "probability_minus_observed_interval": null
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": null,
+            "probability_minus_observed_interval": null
+          }
+        },
+        {
+          "group": "8",
+          "pairs": 1,
+          "dates": 1,
+          "inventory_mae": 0.8095238095238102,
+          "inventory_rmse": 0.8095238095238102,
+          "inventory_bias": -0.8095238095238102,
+          "persistence_mae": 1.0,
+          "persistence_rmse": 1.0,
+          "mae_difference_interval": null,
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": null,
+            "probability_minus_observed_interval": null
+          },
+          "full": {
+            "observed_fraction": 1.0,
+            "predicted_probability": 0.42857142857142855,
+            "brier": 0.32653061224489793,
+            "persistence_brier": 1.0,
+            "brier_difference_interval": null,
+            "probability_minus_observed_interval": null
+          }
+        },
+        {
+          "group": "9",
+          "pairs": 2,
+          "dates": 2,
+          "inventory_mae": 2.2857142857142847,
+          "inventory_rmse": 3.0687511401367655,
+          "inventory_bias": 2.2857142857142847,
+          "persistence_mae": 1.0,
+          "persistence_rmse": 1.4142135623730951,
+          "mae_difference_interval": [
+            0.23809523809523725,
+            2.333333333333332
+          ],
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.26190476190476186,
+            "brier": 0.1145124716553288,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0022675736961451243,
+              0.22675736961451246
+            ],
+            "probability_minus_observed_interval": [
+              0.047619047619047616,
+              0.47619047619047616
+            ]
+          }
+        },
+        {
+          "group": "10",
+          "pairs": 5,
+          "dates": 5,
+          "inventory_mae": 1.9,
+          "inventory_rmse": 2.180125649086536,
+          "inventory_bias": -0.261904761904762,
+          "persistence_mae": 2.4,
+          "persistence_rmse": 3.03315017762062,
+          "mae_difference_interval": [
+            -1.8523809523809522,
+            0.43809523809523815
+          ],
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.047619047619047616,
+            "brier": 0.011337868480725623,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.03401360544217687
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.14285714285714285
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "group": "11",
+          "pairs": 8,
+          "dates": 7,
+          "inventory_mae": 0.803571428571429,
+          "inventory_rmse": 1.4058712326890026,
+          "inventory_bias": 0.47023809523809557,
+          "persistence_mae": 1.125,
+          "persistence_rmse": 1.620185174601965,
+          "mae_difference_interval": [
+            -0.6394557823129244,
+            -0.06349206349206327
+          ],
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.125,
+            "predicted_probability": 0.26190476190476186,
+            "brier": 0.2060657596371882,
+            "persistence_brier": 0.5,
+            "brier_difference_interval": [
+              -0.5552316164561063,
+              -0.08134110787172172
+            ],
+            "probability_minus_observed_interval": [
+              -0.18367346938775508,
+              0.45578231292517
+            ]
+          }
+        },
+        {
+          "group": "12",
+          "pairs": 2,
+          "dates": 2,
+          "inventory_mae": 1.8571428571428568,
+          "inventory_rmse": 2.5929435028689483,
+          "inventory_bias": -1.8571428571428568,
+          "persistence_mae": 2.5,
+          "persistence_rmse": 2.9154759474226504,
+          "mae_difference_interval": [
+            -0.9523809523809523,
+            -0.3333333333333339
+          ],
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.14285714285714285,
+            "brier": 0.04081632653061224,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.08163265306122448
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.2857142857142857
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "group": "13",
+          "pairs": 4,
+          "dates": 4,
+          "inventory_mae": 2.3824404761904763,
+          "inventory_rmse": 2.807607864167331,
+          "inventory_bias": -1.2872023809523814,
+          "persistence_mae": 2.0,
+          "persistence_rmse": 2.345207879911715,
+          "mae_difference_interval": [
+            0.09523809523809512,
+            0.6696428571428577
+          ],
+          "empty": {
+            "observed_fraction": 0.25,
+            "predicted_probability": 0.0744047619047619,
+            "brier": 0.24238236961451246,
+            "persistence_brier": 0.25,
+            "brier_difference_interval": [
+              -0.06972789115646263,
+              0.046875
+            ],
+            "probability_minus_observed_interval": [
+              -0.7142857142857142,
+              0.1875
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "group": "14",
+          "pairs": 9,
+          "dates": 8,
+          "inventory_mae": 2.218253968253968,
+          "inventory_rmse": 2.9032137647388647,
+          "inventory_bias": 1.419312169312169,
+          "persistence_mae": 2.111111111111111,
+          "persistence_rmse": 2.848001248439177,
+          "mae_difference_interval": [
+            -0.23017113095238115,
+            0.49851190476190455
+          ],
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.047619047619047616,
+            "brier": 0.011337868480725622,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.024118738404452687
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.09523809523809523
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.1111111111111111,
+            "predicted_probability": 0.021164021164021163,
+            "brier": 0.072814310909549,
+            "persistence_brier": 0.1111111111111111,
+            "brier_difference_interval": [
+              -0.1292517006802721,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              -0.3035714285714286,
+              0.0
+            ]
+          }
+        },
+        {
+          "group": "15",
+          "pairs": 5,
+          "dates": 4,
+          "inventory_mae": 1.202380952380952,
+          "inventory_rmse": 1.5628599358670379,
+          "inventory_bias": 0.8952380952380953,
+          "persistence_mae": 1.8,
+          "persistence_rmse": 2.23606797749979,
+          "mae_difference_interval": [
+            -1.0793650793650797,
+            0.2544642857142856
+          ],
+          "empty": {
+            "observed_fraction": 0.2,
+            "predicted_probability": 0.05,
+            "brier": 0.15625,
+            "persistence_brier": 0.2,
+            "brier_difference_interval": [
+              -0.171875,
+              0.009375
+            ],
+            "probability_minus_observed_interval": [
+              -0.625,
+              0.075
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.047619047619047616,
+            "brier": 0.007709750566893422,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.027210884353741492
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.14285714285714285
+            ]
+          }
+        },
+        {
+          "group": "16",
+          "pairs": 2,
+          "dates": 2,
+          "inventory_mae": 0.9523809523809517,
+          "inventory_rmse": 1.0443672475933947,
+          "inventory_bias": -0.42857142857142794,
+          "persistence_mae": 1.5,
+          "persistence_rmse": 1.5811388300841898,
+          "mae_difference_interval": [
+            -1.4761904761904763,
+            0.3809523809523796
+          ],
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.16666666666666666,
+            "brier": 0.05555555555555555,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.1111111111111111
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.3333333333333333
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.023809523809523808,
+            "brier": 0.0011337868480725622,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.0022675736961451243
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.047619047619047616
+            ]
+          }
+        },
+        {
+          "group": "17",
+          "pairs": 2,
+          "dates": 2,
+          "inventory_mae": 2.9077380952380953,
+          "inventory_rmse": 3.3769704292524314,
+          "inventory_bias": -1.7172619047619047,
+          "persistence_mae": 4.0,
+          "persistence_rmse": 4.0,
+          "mae_difference_interval": [
+            -2.8095238095238093,
+            0.625
+          ],
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.16666666666666666,
+            "brier": 0.05555555555555555,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.1111111111111111
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.3333333333333333
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.5,
+            "predicted_probability": 0.0,
+            "brier": 0.5,
+            "persistence_brier": 0.5,
+            "brier_difference_interval": [
+              0.0,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              -1.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "group": "18",
+          "pairs": 1,
+          "dates": 1,
+          "inventory_mae": 1.5714285714285714,
+          "inventory_rmse": 1.5714285714285714,
+          "inventory_bias": -1.5714285714285714,
+          "persistence_mae": 1.0,
+          "persistence_rmse": 1.0,
+          "mae_difference_interval": null,
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.6190476190476191,
+            "brier": 0.3832199546485261,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": null,
+            "probability_minus_observed_interval": null
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": null,
+            "probability_minus_observed_interval": null
+          }
+        },
+        {
+          "group": "19",
+          "pairs": 4,
+          "dates": 3,
+          "inventory_mae": 1.1547619047619049,
+          "inventory_rmse": 1.3934166560380508,
+          "inventory_bias": -0.4404761904761905,
+          "persistence_mae": 1.25,
+          "persistence_rmse": 1.5,
+          "mae_difference_interval": [
+            -1.333333333333333,
+            0.4285714285714286
+          ],
+          "empty": {
+            "observed_fraction": 0.25,
+            "predicted_probability": 0.16666666666666666,
+            "brier": 0.16383219954648526,
+            "persistence_brier": 0.25,
+            "brier_difference_interval": [
+              -0.48979591836734687,
+              0.07256235827664398
+            ],
+            "probability_minus_observed_interval": [
+              -0.7142857142857143,
+              0.19047619047619047
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": [
+              0.0,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "group": "20",
+          "pairs": 5,
+          "dates": 4,
+          "inventory_mae": 3.086904761904762,
+          "inventory_rmse": 3.353841039249369,
+          "inventory_bias": -1.2654761904761904,
+          "persistence_mae": 3.6,
+          "persistence_rmse": 3.687817782917155,
+          "mae_difference_interval": [
+            -1.53125,
+            0.19047619047619063
+          ],
+          "empty": {
+            "observed_fraction": 0.2,
+            "predicted_probability": 0.05714285714285714,
+            "brier": 0.19274376417233557,
+            "persistence_brier": 0.2,
+            "brier_difference_interval": [
+              -0.03984450923226436,
+              0.04251700680272109
+            ],
+            "probability_minus_observed_interval": [
+              -0.4081632653061224,
+              0.17857142857142855
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.2,
+            "predicted_probability": 0.0,
+            "brier": 0.2,
+            "persistence_brier": 0.2,
+            "brier_difference_interval": [
+              0.0,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              -0.42857142857142855,
+              0.0
+            ]
+          }
+        },
+        {
+          "group": "21",
+          "pairs": 1,
+          "dates": 1,
+          "inventory_mae": 1.4761904761904763,
+          "inventory_rmse": 1.4761904761904763,
+          "inventory_bias": 1.4761904761904763,
+          "persistence_mae": 1.0,
+          "persistence_rmse": 1.0,
+          "mae_difference_interval": null,
+          "empty": {
+            "observed_fraction": 1.0,
+            "predicted_probability": 0.3333333333333333,
+            "brier": 0.44444444444444453,
+            "persistence_brier": 1.0,
+            "brier_difference_interval": null,
+            "probability_minus_observed_interval": null
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": null,
+            "probability_minus_observed_interval": null
+          }
+        },
+        {
+          "group": "22",
+          "pairs": 2,
+          "dates": 1,
+          "inventory_mae": 1.4047619047619047,
+          "inventory_rmse": 1.42896819886892,
+          "inventory_bias": 1.4047619047619047,
+          "persistence_mae": 0.5,
+          "persistence_rmse": 0.7071067811865476,
+          "mae_difference_interval": null,
+          "empty": {
+            "observed_fraction": 1.0,
+            "predicted_probability": 0.30952380952380953,
+            "brier": 0.49092970521541945,
+            "persistence_brier": 0.5,
+            "brier_difference_interval": null,
+            "probability_minus_observed_interval": null
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": null,
+            "probability_minus_observed_interval": null
+          }
+        },
+        {
+          "group": "23",
+          "pairs": 1,
+          "dates": 1,
+          "inventory_mae": 0.9047619047619051,
+          "inventory_rmse": 0.9047619047619051,
+          "inventory_bias": -0.9047619047619051,
+          "persistence_mae": 1.0,
+          "persistence_rmse": 1.0,
+          "mae_difference_interval": null,
+          "empty": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": null,
+            "probability_minus_observed_interval": null
+          },
+          "full": {
+            "observed_fraction": 0.0,
+            "predicted_probability": 0.0,
+            "brier": 0.0,
+            "persistence_brier": 0.0,
+            "brier_difference_interval": null,
+            "probability_minus_observed_interval": null
+          }
+        }
+      ],
+      "day_type": [
+        {
+          "group": "Weekday",
+          "pairs": 47,
+          "dates": 18,
+          "inventory_mae": 1.478216818642351,
+          "inventory_rmse": 1.971096693208117,
+          "inventory_bias": 0.21580547112462006,
+          "persistence_mae": 1.5957446808510638,
+          "persistence_rmse": 2.128829465602405,
+          "mae_difference_interval": [
+            -0.4008941825121933,
+            0.20478354978354968
+          ],
+          "empty": {
+            "observed_fraction": 0.1276595744680851,
+            "predicted_probability": 0.09321175278622086,
+            "brier": 0.10286100255705119,
+            "persistence_brier": 0.10638297872340426,
+            "brier_difference_interval": [
+              -0.04522250566893425,
+              0.03354137595209023
+            ],
+            "probability_minus_observed_interval": [
+              -0.1511922268907563,
+              0.06723272642390288
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.0851063829787234,
+            "predicted_probability": 0.07598784194528875,
+            "brier": 0.08303179427799487,
+            "persistence_brier": 0.14893617021276595,
+            "brier_difference_interval": [
+              -0.13642448432364399,
+              -0.011151719191077799
+            ],
+            "probability_minus_observed_interval": [
+              -0.11111955420466056,
+              0.08225333694083693
+            ]
+          }
+        },
+        {
+          "group": "Weekend",
+          "pairs": 11,
+          "dates": 6,
+          "inventory_mae": 2.8068181818181817,
+          "inventory_rmse": 3.3048260166005714,
+          "inventory_bias": -0.3522727272727273,
+          "persistence_mae": 3.0,
+          "persistence_rmse": 3.4509550720186013,
+          "mae_difference_interval": [
+            -0.4027777777777778,
+            0.1
+          ],
+          "empty": {
+            "observed_fraction": 0.09090909090909091,
+            "predicted_probability": 0.045454545454545456,
+            "brier": 0.07670454545454546,
+            "persistence_brier": 0.09090909090909091,
+            "brier_difference_interval": [
+              -0.0625,
+              0.021875
+            ],
+            "probability_minus_observed_interval": [
+              -0.22727272727272727,
+              0.09375
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.09090909090909091,
+            "predicted_probability": 0.0,
+            "brier": 0.09090909090909091,
+            "persistence_brier": 0.09090909090909091,
+            "brier_difference_interval": [
+              0.0,
+              0.0
+            ],
+            "probability_minus_observed_interval": [
+              -0.23076923076923078,
+              0.0
+            ]
+          }
+        }
+      ],
+      "demand_band": [
+        {
+          "group": "2\u2013<6",
+          "pairs": 17,
+          "dates": 16,
+          "inventory_mae": 1.8301820728291316,
+          "inventory_rmse": 2.3904794512404246,
+          "inventory_bias": 0.32738095238095244,
+          "persistence_mae": 1.7647058823529411,
+          "persistence_rmse": 2.3008949665421112,
+          "mae_difference_interval": [
+            -0.18713290003501384,
+            0.296965939153439
+          ],
+          "empty": {
+            "observed_fraction": 0.23529411764705882,
+            "predicted_probability": 0.10049019607843138,
+            "brier": 0.22198254301720688,
+            "persistence_brier": 0.23529411764705882,
+            "brier_difference_interval": [
+              -0.08052016356615747,
+              0.05645621855513037
+            ],
+            "probability_minus_observed_interval": [
+              -0.3318999474789916,
+              0.06771380427170866
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.11764705882352941,
+            "predicted_probability": 0.0700280112044818,
+            "brier": 0.11724689875950378,
+            "persistence_brier": 0.17647058823529413,
+            "brier_difference_interval": [
+              -0.15540216086434577,
+              0.004401760704281712
+            ],
+            "probability_minus_observed_interval": [
+              -0.21575630252100841,
+              0.09523809523809523
+            ]
+          }
+        },
+        {
+          "group": ">=6",
+          "pairs": 41,
+          "dates": 20,
+          "inventory_mae": 1.688734030197445,
+          "inventory_rmse": 2.239345522099468,
+          "inventory_bias": 0.0171312427409988,
+          "persistence_mae": 1.9024390243902438,
+          "persistence_rmse": 2.4890001910846675,
+          "mae_difference_interval": [
+            -0.4963151641705068,
+            0.10177744708994632
+          ],
+          "empty": {
+            "observed_fraction": 0.07317073170731707,
+            "predicted_probability": 0.07738095238095238,
+            "brier": 0.04645155826558266,
+            "persistence_brier": 0.04878048780487805,
+            "brier_difference_interval": [
+              -0.04895016786932031,
+              0.03395345117213549
+            ],
+            "probability_minus_observed_interval": [
+              -0.08145810955961333,
+              0.07050363053022626
+            ]
+          },
+          "full": {
+            "observed_fraction": 0.07317073170731707,
+            "predicted_probability": 0.05807200929152149,
+            "brier": 0.07095846468668768,
+            "persistence_brier": 0.12195121951219512,
+            "brier_difference_interval": [
+              -0.11247543461829176,
+              -0.002845881476617638
+            ],
+            "probability_minus_observed_interval": [
+              -0.0988118131868132,
+              0.06349206349206349
+            ]
+          }
+        }
+      ]
+    },
+    "records": [
+      {
+        "station_id": "986068c4-d11a-465a-b8d0-bd0960c57f51",
+        "name": "Mass Ave/Lafayette Square",
+        "issue": "2026-10-01T04:00:00+00:00",
+        "date": "2026-10-01",
+        "hour": 0,
+        "day_type": "Weekday",
+        "demand_band": "2\u2013<6",
+        "forecast_hourly_endpoints": 2.904761904761905,
+        "initial_seen": "2026-10-01T03:57:21+00:00",
+        "initial_source": "2026-10-01T03:55:19+00:00",
+        "followup_seen": "2026-10-01T04:28:20+00:00",
+        "followup_source": "2026-10-01T04:26:56+00:00",
+        "initial_bikes": 11,
+        "observed_bikes": 12,
+        "capacity": 14,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 10.952380952380953,
+        "p_empty": 0.0,
+        "p_full": 0.047619047619047616,
+        "bikes_p05": 9.0,
+        "bikes_p95": 12.0,
+        "provider_predicted_bikes": 10.952380952380953,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.047619047619047616,
+        "provider_bikes_p05": 9.0,
+        "provider_bikes_p95": 12.0
+      },
+      {
+        "station_id": "f8351e42-0de8-11e7-991c-3863bb43a7d0",
+        "name": "Kendall T",
+        "issue": "2026-10-01T13:00:00+00:00",
+        "date": "2026-10-01",
+        "hour": 9,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 12.238095238095237,
+        "initial_seen": "2026-10-01T12:55:20+00:00",
+        "initial_source": "2026-10-01T12:53:10+00:00",
+        "followup_seen": "2026-10-01T13:28:19+00:00",
+        "followup_source": "2026-10-01T13:26:21+00:00",
+        "initial_bikes": 22,
+        "observed_bikes": 22,
+        "capacity": 23,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 22.238095238095237,
+        "p_empty": 0.0,
+        "p_full": 0.47619047619047616,
+        "bikes_p05": 20.0,
+        "bikes_p95": 23.0,
+        "provider_predicted_bikes": 22.19047619047619,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.42857142857142855,
+        "provider_bikes_p05": 20.0,
+        "provider_bikes_p95": 23.0
+      },
+      {
+        "station_id": "0208190e-851c-417d-8bc7-1b218db97fbf",
+        "name": "Main Street/Albany Street/Technology Square",
+        "issue": "2026-10-01T17:00:00+00:00",
+        "date": "2026-10-01",
+        "hour": 13,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 8.476190476190476,
+        "initial_seen": "2026-10-01T16:54:19+00:00",
+        "initial_source": "2026-10-01T16:51:26+00:00",
+        "followup_seen": "2026-10-01T17:29:21+00:00",
+        "followup_source": "2026-10-01T17:28:02+00:00",
+        "initial_bikes": 18,
+        "observed_bikes": 21,
+        "capacity": 22,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 17.285714285714285,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 15.0,
+        "bikes_p95": 20.0,
+        "provider_predicted_bikes": 17.238095238095237,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 15.0,
+        "provider_bikes_p95": 20.0
+      },
+      {
+        "station_id": "70f20fcb-8e63-4015-9007-b97c525ab0a9",
+        "name": "Harvard St at Greene-Rose Heritage Park",
+        "issue": "2026-10-02T14:00:00+00:00",
+        "date": "2026-10-02",
+        "hour": 10,
+        "day_type": "Weekday",
+        "demand_band": "2\u2013<6",
+        "forecast_hourly_endpoints": 5.380952380952381,
+        "initial_seen": "2026-10-02T13:56:22+00:00",
+        "initial_source": "2026-10-02T13:55:06+00:00",
+        "followup_seen": "2026-10-02T14:30:22+00:00",
+        "followup_source": "2026-10-02T14:28:46+00:00",
+        "initial_bikes": 1,
+        "observed_bikes": 1,
+        "capacity": 19,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 1.5238095238095237,
+        "p_empty": 0.23809523809523808,
+        "p_full": 0.0,
+        "bikes_p05": 0.0,
+        "bikes_p95": 3.0,
+        "provider_predicted_bikes": 1.5238095238095237,
+        "provider_p_empty": 0.23809523809523808,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 0.0,
+        "provider_bikes_p95": 4.0
+      },
+      {
+        "station_id": "f6df6c1a-064f-428a-951c-2069a081b9df",
+        "name": "Mass Ave at Albany St",
+        "issue": "2026-10-02T15:00:00+00:00",
+        "date": "2026-10-02",
+        "hour": 11,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 8.571428571428571,
+        "initial_seen": "2026-10-02T14:58:21+00:00",
+        "initial_source": "2026-10-02T14:56:41+00:00",
+        "followup_seen": "2026-10-02T15:28:22+00:00",
+        "followup_source": "2026-10-02T15:26:39+00:00",
+        "initial_bikes": 16,
+        "observed_bikes": 15,
+        "capacity": 16,
+        "initial_empty": 0,
+        "initial_full": 1,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 15.0,
+        "p_empty": 0.0,
+        "p_full": 0.42857142857142855,
+        "bikes_p05": 13.0,
+        "bikes_p95": 16.0,
+        "provider_predicted_bikes": 14.952380952380953,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.42857142857142855,
+        "provider_bikes_p05": 13.0,
+        "provider_bikes_p95": 16.0
+      },
+      {
+        "station_id": "0208190e-851c-417d-8bc7-1b218db97fbf",
+        "name": "Main Street/Albany Street/Technology Square",
+        "issue": "2026-10-02T18:00:00+00:00",
+        "date": "2026-10-02",
+        "hour": 14,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 10.285714285714286,
+        "initial_seen": "2026-10-02T17:53:20+00:00",
+        "initial_source": "2026-10-02T17:51:51+00:00",
+        "followup_seen": "2026-10-02T18:29:21+00:00",
+        "followup_source": "2026-10-02T18:27:49+00:00",
+        "initial_bikes": 17,
+        "observed_bikes": 15,
+        "capacity": 22,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 16.333333333333332,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 14.0,
+        "bikes_p95": 19.0,
+        "provider_predicted_bikes": 16.142857142857142,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 14.0,
+        "provider_bikes_p95": 18.0
+      },
+      {
+        "station_id": "f8351e42-0de8-11e7-991c-3863bb43a7d0",
+        "name": "Kendall T",
+        "issue": "2026-10-04T14:00:00+00:00",
+        "date": "2026-10-04",
+        "hour": 10,
+        "day_type": "Weekend",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 9.875,
+        "initial_seen": "2026-10-04T13:56:22+00:00",
+        "initial_source": "2026-10-04T13:54:02+00:00",
+        "followup_seen": "2026-10-04T14:29:21+00:00",
+        "followup_source": "2026-10-04T14:27:27+00:00",
+        "initial_bikes": 8,
+        "observed_bikes": 12,
+        "capacity": 23,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 8,
+        "predicted_bikes": 8.5,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 3.35,
+        "bikes_p95": 11.649999999999999,
+        "provider_predicted_bikes": 8.25,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 2.7,
+        "provider_bikes_p95": 11.649999999999999
+      },
+      {
+        "station_id": "533620e8-00ff-494a-b288-bd67602bc98e",
+        "name": "MIT Hayward St at Amherst St",
+        "issue": "2026-10-04T19:00:00+00:00",
+        "date": "2026-10-04",
+        "hour": 15,
+        "day_type": "Weekend",
+        "demand_band": "2\u2013<6",
+        "forecast_hourly_endpoints": 3.625,
+        "initial_seen": "2026-10-04T18:57:21+00:00",
+        "initial_source": "2026-10-04T18:55:21+00:00",
+        "followup_seen": "2026-10-04T19:26:22+00:00",
+        "followup_source": "2026-10-04T19:24:08+00:00",
+        "initial_bikes": 2,
+        "observed_bikes": 0,
+        "capacity": 26,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 1,
+        "observed_full": 0,
+        "paths": 8,
+        "predicted_bikes": 1.625,
+        "p_empty": 0.125,
+        "p_full": 0.0,
+        "bikes_p05": 0.35000000000000003,
+        "bikes_p95": 3.0,
+        "provider_predicted_bikes": 1.625,
+        "provider_p_empty": 0.125,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 0.35000000000000003,
+        "provider_bikes_p95": 3.0
+      },
+      {
+        "station_id": "0208190e-851c-417d-8bc7-1b218db97fbf",
+        "name": "Main Street/Albany Street/Technology Square",
+        "issue": "2026-10-05T21:00:00+00:00",
+        "date": "2026-10-05",
+        "hour": 17,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 10.666666666666668,
+        "initial_seen": "2026-10-05T20:57:19+00:00",
+        "initial_source": "2026-10-05T20:56:06+00:00",
+        "followup_seen": "2026-10-05T21:31:21+00:00",
+        "followup_source": "2026-10-05T21:29:57+00:00",
+        "initial_bikes": 6,
+        "observed_bikes": 2,
+        "capacity": 23,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 3.1904761904761907,
+        "p_empty": 0.3333333333333333,
+        "p_full": 0.0,
+        "bikes_p05": 0.0,
+        "bikes_p95": 7.0,
+        "provider_predicted_bikes": 3.1904761904761907,
+        "provider_p_empty": 0.3333333333333333,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 0.0,
+        "provider_bikes_p95": 7.0
+      },
+      {
+        "station_id": "ce55d1b1-4267-40a9-ad44-5eab888ce18a",
+        "name": "Broadway at Kittie Knox Bike Path",
+        "issue": "2026-10-06T22:00:00+00:00",
+        "date": "2026-10-06",
+        "hour": 18,
+        "day_type": "Weekday",
+        "demand_band": "2\u2013<6",
+        "forecast_hourly_endpoints": 5.095238095238095,
+        "initial_seen": "2026-10-06T21:53:22+00:00",
+        "initial_source": "2026-10-06T21:52:01+00:00",
+        "followup_seen": "2026-10-06T22:34:21+00:00",
+        "followup_source": "2026-10-06T22:32:29+00:00",
+        "initial_bikes": 1,
+        "observed_bikes": 2,
+        "capacity": 21,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 0.42857142857142855,
+        "p_empty": 0.6190476190476191,
+        "p_full": 0.0,
+        "bikes_p05": 0.0,
+        "bikes_p95": 1.0,
+        "provider_predicted_bikes": 0.42857142857142855,
+        "provider_p_empty": 0.6190476190476191,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 0.0,
+        "provider_bikes_p95": 1.0
+      },
+      {
+        "station_id": "f8351e42-0de8-11e7-991c-3863bb43a7d0",
+        "name": "Kendall T",
+        "issue": "2026-10-07T23:00:00+00:00",
+        "date": "2026-10-07",
+        "hour": 19,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 12.761904761904763,
+        "initial_seen": "2026-10-07T22:58:22+00:00",
+        "initial_source": "2026-10-07T22:56:25+00:00",
+        "followup_seen": "2026-10-07T23:29:21+00:00",
+        "followup_source": "2026-10-07T23:26:48+00:00",
+        "initial_bikes": 1,
+        "observed_bikes": 0,
+        "capacity": 22,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 1,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 1.4285714285714286,
+        "p_empty": 0.2857142857142857,
+        "p_full": 0.0,
+        "bikes_p05": 0.0,
+        "bikes_p95": 4.0,
+        "provider_predicted_bikes": 1.380952380952381,
+        "provider_p_empty": 0.3333333333333333,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 0.0,
+        "provider_bikes_p95": 4.0
+      },
+      {
+        "station_id": "986068c4-d11a-465a-b8d0-bd0960c57f51",
+        "name": "Mass Ave/Lafayette Square",
+        "issue": "2026-10-08T03:00:00+00:00",
+        "date": "2026-10-07",
+        "hour": 23,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 8.095238095238095,
+        "initial_seen": "2026-10-08T02:48:21+00:00",
+        "initial_source": "2026-10-08T02:47:08+00:00",
+        "followup_seen": "2026-10-08T03:29:21+00:00",
+        "followup_source": "2026-10-08T03:27:29+00:00",
+        "initial_bikes": 8,
+        "observed_bikes": 9,
+        "capacity": 14,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 8.095238095238095,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 2.0,
+        "bikes_p95": 12.0,
+        "provider_predicted_bikes": 8.047619047619047,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 2.0,
+        "provider_bikes_p95": 12.0
+      },
+      {
+        "station_id": "986068c4-d11a-465a-b8d0-bd0960c57f51",
+        "name": "Mass Ave/Lafayette Square",
+        "issue": "2026-10-08T16:00:00+00:00",
+        "date": "2026-10-08",
+        "hour": 12,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 9.523809523809524,
+        "initial_seen": "2026-10-08T15:57:24+00:00",
+        "initial_source": "2026-10-08T15:55:12+00:00",
+        "followup_seen": "2026-10-08T16:28:24+00:00",
+        "followup_source": "2026-10-08T16:25:33+00:00",
+        "initial_bikes": 1,
+        "observed_bikes": 2,
+        "capacity": 13,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 1.9523809523809523,
+        "p_empty": 0.2857142857142857,
+        "p_full": 0.0,
+        "bikes_p05": 0.0,
+        "bikes_p95": 5.0,
+        "provider_predicted_bikes": 1.7142857142857142,
+        "provider_p_empty": 0.3333333333333333,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 0.0,
+        "provider_bikes_p95": 4.0
+      },
+      {
+        "station_id": "986068c4-d11a-465a-b8d0-bd0960c57f51",
+        "name": "Mass Ave/Lafayette Square",
+        "issue": "2026-10-08T18:00:00+00:00",
+        "date": "2026-10-08",
+        "hour": 14,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 11.666666666666668,
+        "initial_seen": "2026-10-08T17:59:24+00:00",
+        "initial_source": "2026-10-08T17:58:19+00:00",
+        "followup_seen": "2026-10-08T18:31:21+00:00",
+        "followup_source": "2026-10-08T18:30:07+00:00",
+        "initial_bikes": 2,
+        "observed_bikes": 2,
+        "capacity": 13,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 2.7142857142857144,
+        "p_empty": 0.14285714285714285,
+        "p_full": 0.0,
+        "bikes_p05": 0.0,
+        "bikes_p95": 7.0,
+        "provider_predicted_bikes": 2.5714285714285716,
+        "provider_p_empty": 0.23809523809523808,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 0.0,
+        "provider_bikes_p95": 7.0
+      },
+      {
+        "station_id": "13918b3b-9ac5-4968-a74d-e40dd3bc952e",
+        "name": "Galileo Galilei Way at Main Street",
+        "issue": "2026-10-08T19:00:00+00:00",
+        "date": "2026-10-08",
+        "hour": 15,
+        "day_type": "Weekday",
+        "demand_band": "2\u2013<6",
+        "forecast_hourly_endpoints": 5.761904761904763,
+        "initial_seen": "2026-10-08T18:56:21+00:00",
+        "initial_source": "2026-10-08T18:53:59+00:00",
+        "followup_seen": "2026-10-08T19:29:21+00:00",
+        "followup_source": "2026-10-08T19:28:11+00:00",
+        "initial_bikes": 18,
+        "observed_bikes": 17,
+        "capacity": 19,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 16.857142857142858,
+        "p_empty": 0.0,
+        "p_full": 0.19047619047619047,
+        "bikes_p05": 13.0,
+        "bikes_p95": 19.0,
+        "provider_predicted_bikes": 16.904761904761905,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.19047619047619047,
+        "provider_bikes_p05": 13.0,
+        "provider_bikes_p95": 19.0
+      },
+      {
+        "station_id": "f6df6c1a-064f-428a-951c-2069a081b9df",
+        "name": "Mass Ave at Albany St",
+        "issue": "2026-10-08T20:00:00+00:00",
+        "date": "2026-10-08",
+        "hour": 16,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 16.904761904761905,
+        "initial_seen": "2026-10-08T19:50:23+00:00",
+        "initial_source": "2026-10-08T19:48:59+00:00",
+        "followup_seen": "2026-10-08T20:28:22+00:00",
+        "followup_source": "2026-10-08T20:27:00+00:00",
+        "initial_bikes": 3,
+        "observed_bikes": 1,
+        "capacity": 17,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 1.5238095238095237,
+        "p_empty": 0.3333333333333333,
+        "p_full": 0.0,
+        "bikes_p05": 0.0,
+        "bikes_p95": 4.0,
+        "provider_predicted_bikes": 1.5238095238095237,
+        "provider_p_empty": 0.2857142857142857,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 0.0,
+        "provider_bikes_p95": 4.0
+      },
+      {
+        "station_id": "f834a7d1-0de8-11e7-991c-3863bb43a7d0",
+        "name": "One Kendall Square at Hampshire St / Portland St",
+        "issue": "2026-10-09T14:00:00+00:00",
+        "date": "2026-10-09",
+        "hour": 10,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 6.904761904761905,
+        "initial_seen": "2026-10-09T13:59:19+00:00",
+        "initial_source": "2026-10-09T13:56:06+00:00",
+        "followup_seen": "2026-10-09T14:26:21+00:00",
+        "followup_source": "2026-10-09T14:24:13+00:00",
+        "initial_bikes": 3,
+        "observed_bikes": 1,
+        "capacity": 19,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 3.5714285714285716,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 2.0,
+        "bikes_p95": 5.0,
+        "provider_predicted_bikes": 3.5238095238095237,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 2.0,
+        "provider_bikes_p95": 5.0
+      },
+      {
+        "station_id": "0208190e-851c-417d-8bc7-1b218db97fbf",
+        "name": "Main Street/Albany Street/Technology Square",
+        "issue": "2026-10-09T15:00:00+00:00",
+        "date": "2026-10-09",
+        "hour": 11,
+        "day_type": "Weekday",
+        "demand_band": "2\u2013<6",
+        "forecast_hourly_endpoints": 4.380952380952381,
+        "initial_seen": "2026-10-09T14:57:20+00:00",
+        "initial_source": "2026-10-09T14:56:01+00:00",
+        "followup_seen": "2026-10-09T15:34:20+00:00",
+        "followup_source": "2026-10-09T15:32:26+00:00",
+        "initial_bikes": 22,
+        "observed_bikes": 23,
+        "capacity": 23,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 1,
+        "paths": 21,
+        "predicted_bikes": 22.095238095238095,
+        "p_empty": 0.0,
+        "p_full": 0.2857142857142857,
+        "bikes_p05": 21.0,
+        "bikes_p95": 23.0,
+        "provider_predicted_bikes": 21.952380952380953,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.19047619047619047,
+        "provider_bikes_p05": 21.0,
+        "provider_bikes_p95": 23.0
+      },
+      {
+        "station_id": "0208190e-851c-417d-8bc7-1b218db97fbf",
+        "name": "Main Street/Albany Street/Technology Square",
+        "issue": "2026-10-09T18:00:00+00:00",
+        "date": "2026-10-09",
+        "hour": 14,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 10.285714285714286,
+        "initial_seen": "2026-10-09T17:58:20+00:00",
+        "initial_source": "2026-10-09T17:56:05+00:00",
+        "followup_seen": "2026-10-09T18:27:22+00:00",
+        "followup_source": "2026-10-09T18:26:25+00:00",
+        "initial_bikes": 22,
+        "observed_bikes": 23,
+        "capacity": 23,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 1,
+        "paths": 21,
+        "predicted_bikes": 20.952380952380953,
+        "p_empty": 0.0,
+        "p_full": 0.19047619047619047,
+        "bikes_p05": 19.0,
+        "bikes_p95": 23.0,
+        "provider_predicted_bikes": 21.047619047619047,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.19047619047619047,
+        "provider_bikes_p05": 19.0,
+        "provider_bikes_p95": 23.0
+      },
+      {
+        "station_id": "f834b99d-0de8-11e7-991c-3863bb43a7d0",
+        "name": "Ames St at Main St",
+        "issue": "2026-10-10T18:00:00+00:00",
+        "date": "2026-10-10",
+        "hour": 14,
+        "day_type": "Weekend",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 12.0,
+        "initial_seen": "2026-10-10T17:59:20+00:00",
+        "initial_source": "2026-10-10T17:58:01+00:00",
+        "followup_seen": "2026-10-10T18:34:20+00:00",
+        "followup_source": "2026-10-10T18:31:59+00:00",
+        "initial_bikes": 8,
+        "observed_bikes": 9,
+        "capacity": 16,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 8,
+        "predicted_bikes": 8.5,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 5.0,
+        "bikes_p95": 12.95,
+        "provider_predicted_bikes": 8.75,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 4.05,
+        "provider_bikes_p95": 13.95
+      },
+      {
+        "station_id": "dd05a440-f881-410c-a071-864da11c634a",
+        "name": "Ames St at Broadway",
+        "issue": "2026-10-11T18:00:00+00:00",
+        "date": "2026-10-11",
+        "hour": 14,
+        "day_type": "Weekend",
+        "demand_band": "2\u2013<6",
+        "forecast_hourly_endpoints": 4.625,
+        "initial_seen": "2026-10-11T17:59:21+00:00",
+        "initial_source": "2026-10-11T17:56:13+00:00",
+        "followup_seen": "2026-10-11T18:28:19+00:00",
+        "followup_source": "2026-10-11T18:26:19+00:00",
+        "initial_bikes": 9,
+        "observed_bikes": 4,
+        "capacity": 18,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 8,
+        "predicted_bikes": 9.0,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 8.0,
+        "bikes_p95": 10.649999999999999,
+        "provider_predicted_bikes": 9.0,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 8.0,
+        "provider_bikes_p95": 10.649999999999999
+      },
+      {
+        "station_id": "13918b3b-9ac5-4968-a74d-e40dd3bc952e",
+        "name": "Galileo Galilei Way at Main Street",
+        "issue": "2026-10-12T15:00:00+00:00",
+        "date": "2026-10-12",
+        "hour": 11,
+        "day_type": "Weekday",
+        "demand_band": "2\u2013<6",
+        "forecast_hourly_endpoints": 3.761904761904762,
+        "initial_seen": "2026-10-12T14:59:21+00:00",
+        "initial_source": "2026-10-12T14:57:36+00:00",
+        "followup_seen": "2026-10-12T15:30:19+00:00",
+        "followup_source": "2026-10-12T15:28:27+00:00",
+        "initial_bikes": 10,
+        "observed_bikes": 10,
+        "capacity": 19,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 10.19047619047619,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 8.0,
+        "bikes_p95": 12.0,
+        "provider_predicted_bikes": 10.19047619047619,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 9.0,
+        "provider_bikes_p95": 12.0
+      },
+      {
+        "station_id": "f8349de4-0de8-11e7-991c-3863bb43a7d0",
+        "name": "MIT Stata Center at Vassar St / Main St",
+        "issue": "2026-10-12T15:00:00+00:00",
+        "date": "2026-10-12",
+        "hour": 11,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 6.380952380952381,
+        "initial_seen": "2026-10-12T14:51:21+00:00",
+        "initial_source": "2026-10-12T14:50:36+00:00",
+        "followup_seen": "2026-10-12T15:31:21+00:00",
+        "followup_source": "2026-10-12T15:29:27+00:00",
+        "initial_bikes": 19,
+        "observed_bikes": 19,
+        "capacity": 35,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 18.952380952380953,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 18.0,
+        "bikes_p95": 21.0,
+        "provider_predicted_bikes": 19.0,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 18.0,
+        "provider_bikes_p95": 20.0
+      },
+      {
+        "station_id": "f8349824-0de8-11e7-991c-3863bb43a7d0",
+        "name": "Lafayette Square at Mass Ave / Main St / Columbia St",
+        "issue": "2026-10-12T17:00:00+00:00",
+        "date": "2026-10-12",
+        "hour": 13,
+        "day_type": "Weekday",
+        "demand_band": "2\u2013<6",
+        "forecast_hourly_endpoints": 3.4761904761904763,
+        "initial_seen": "2026-10-12T16:59:20+00:00",
+        "initial_source": "2026-10-12T16:57:06+00:00",
+        "followup_seen": "2026-10-12T17:34:20+00:00",
+        "followup_source": "2026-10-12T17:32:15+00:00",
+        "initial_bikes": 2,
+        "observed_bikes": 0,
+        "capacity": 14,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 1,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 2.142857142857143,
+        "p_empty": 0.047619047619047616,
+        "p_full": 0.0,
+        "bikes_p05": 1.0,
+        "bikes_p95": 4.0,
+        "provider_predicted_bikes": 2.142857142857143,
+        "provider_p_empty": 0.047619047619047616,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 1.0,
+        "provider_bikes_p95": 3.0
+      },
+      {
+        "station_id": "f6df6c1a-064f-428a-951c-2069a081b9df",
+        "name": "Mass Ave at Albany St",
+        "issue": "2026-10-13T12:00:00+00:00",
+        "date": "2026-10-13",
+        "hour": 8,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 18.333333333333336,
+        "initial_seen": "2026-10-13T11:57:21+00:00",
+        "initial_source": "2026-10-13T11:55:25+00:00",
+        "followup_seen": "2026-10-13T12:25:21+00:00",
+        "followup_source": "2026-10-13T12:23:02+00:00",
+        "initial_bikes": 17,
+        "observed_bikes": 18,
+        "capacity": 18,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 1,
+        "paths": 21,
+        "predicted_bikes": 17.19047619047619,
+        "p_empty": 0.0,
+        "p_full": 0.42857142857142855,
+        "bikes_p05": 15.0,
+        "bikes_p95": 18.0,
+        "provider_predicted_bikes": 17.047619047619047,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.3333333333333333,
+        "provider_bikes_p05": 15.0,
+        "provider_bikes_p95": 18.0
+      },
+      {
+        "station_id": "f1cafe36-f800-41f6-b74d-73953cb6394c",
+        "name": "MIT Carleton St at Amherst St",
+        "issue": "2026-10-13T20:00:00+00:00",
+        "date": "2026-10-13",
+        "hour": 16,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 11.571428571428571,
+        "initial_seen": "2026-10-13T19:57:22+00:00",
+        "initial_source": "2026-10-13T19:56:13+00:00",
+        "followup_seen": "2026-10-13T20:29:22+00:00",
+        "followup_source": "2026-10-13T20:28:56+00:00",
+        "initial_bikes": 25,
+        "observed_bikes": 24,
+        "capacity": 27,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 22.61904761904762,
+        "p_empty": 0.0,
+        "p_full": 0.047619047619047616,
+        "bikes_p05": 19.0,
+        "bikes_p95": 26.0,
+        "provider_predicted_bikes": 22.714285714285715,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.047619047619047616,
+        "provider_bikes_p05": 20.0,
+        "provider_bikes_p95": 26.0
+      },
+      {
+        "station_id": "533620e8-00ff-494a-b288-bd67602bc98e",
+        "name": "MIT Hayward St at Amherst St",
+        "issue": "2026-10-16T15:00:00+00:00",
+        "date": "2026-10-16",
+        "hour": 11,
+        "day_type": "Weekday",
+        "demand_band": "2\u2013<6",
+        "forecast_hourly_endpoints": 4.333333333333333,
+        "initial_seen": "2026-10-16T14:58:22+00:00",
+        "initial_source": "2026-10-16T14:56:20+00:00",
+        "followup_seen": "2026-10-16T15:28:19+00:00",
+        "followup_source": "2026-10-16T15:26:41+00:00",
+        "initial_bikes": 15,
+        "observed_bikes": 16,
+        "capacity": 27,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 15.619047619047619,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 15.0,
+        "bikes_p95": 17.0,
+        "provider_predicted_bikes": 15.619047619047619,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 15.0,
+        "provider_bikes_p95": 17.0
+      },
+      {
+        "station_id": "f1cafe36-f800-41f6-b74d-73953cb6394c",
+        "name": "MIT Carleton St at Amherst St",
+        "issue": "2026-10-16T16:00:00+00:00",
+        "date": "2026-10-16",
+        "hour": 12,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 7.0476190476190474,
+        "initial_seen": "2026-10-16T15:53:19+00:00",
+        "initial_source": "2026-10-16T15:50:48+00:00",
+        "followup_seen": "2026-10-16T16:33:22+00:00",
+        "followup_source": "2026-10-16T16:31:01+00:00",
+        "initial_bikes": 11,
+        "observed_bikes": 15,
+        "capacity": 26,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 11.333333333333334,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 9.0,
+        "bikes_p95": 14.0,
+        "provider_predicted_bikes": 11.333333333333334,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 9.0,
+        "provider_bikes_p95": 14.0
+      },
+      {
+        "station_id": "f83493c0-0de8-11e7-991c-3863bb43a7d0",
+        "name": "MIT at Mass Ave / Amherst St",
+        "issue": "2026-10-17T01:00:00+00:00",
+        "date": "2026-10-16",
+        "hour": 21,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 16.23809523809524,
+        "initial_seen": "2026-10-17T00:58:20+00:00",
+        "initial_source": "2026-10-17T00:56:59+00:00",
+        "followup_seen": "2026-10-17T01:30:19+00:00",
+        "followup_source": "2026-10-17T01:28:11+00:00",
+        "initial_bikes": 1,
+        "observed_bikes": 0,
+        "capacity": 26,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 1,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 1.4761904761904763,
+        "p_empty": 0.3333333333333333,
+        "p_full": 0.0,
+        "bikes_p05": 0.0,
+        "bikes_p95": 5.0,
+        "provider_predicted_bikes": 1.6666666666666667,
+        "provider_p_empty": 0.23809523809523808,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 0.0,
+        "provider_bikes_p95": 5.0
+      },
+      {
+        "station_id": "70f20fcb-8e63-4015-9007-b97c525ab0a9",
+        "name": "Harvard St at Greene-Rose Heritage Park",
+        "issue": "2026-10-17T18:00:00+00:00",
+        "date": "2026-10-17",
+        "hour": 14,
+        "day_type": "Weekend",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 6.0,
+        "initial_seen": "2026-10-17T17:54:20+00:00",
+        "initial_source": "2026-10-17T17:52:25+00:00",
+        "followup_seen": "2026-10-17T18:28:20+00:00",
+        "followup_source": "2026-10-17T18:26:06+00:00",
+        "initial_bikes": 8,
+        "observed_bikes": 3,
+        "capacity": 19,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 8,
+        "predicted_bikes": 7.75,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 5.05,
+        "bikes_p95": 9.649999999999999,
+        "provider_predicted_bikes": 8.0,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 5.4,
+        "provider_bikes_p95": 9.649999999999999
+      },
+      {
+        "station_id": "f8349824-0de8-11e7-991c-3863bb43a7d0",
+        "name": "Lafayette Square at Mass Ave / Main St / Columbia St",
+        "issue": "2026-10-17T21:00:00+00:00",
+        "date": "2026-10-17",
+        "hour": 17,
+        "day_type": "Weekend",
+        "demand_band": "2\u2013<6",
+        "forecast_hourly_endpoints": 4.625,
+        "initial_seen": "2026-10-17T20:58:21+00:00",
+        "initial_source": "2026-10-17T20:57:08+00:00",
+        "followup_seen": "2026-10-17T21:28:22+00:00",
+        "followup_source": "2026-10-17T21:26:45+00:00",
+        "initial_bikes": 11,
+        "observed_bikes": 15,
+        "capacity": 15,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 1,
+        "paths": 8,
+        "predicted_bikes": 10.375,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 8.7,
+        "bikes_p95": 11.0,
+        "provider_predicted_bikes": 10.25,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 8.7,
+        "provider_bikes_p95": 11.0
+      },
+      {
+        "station_id": "986068c4-d11a-465a-b8d0-bd0960c57f51",
+        "name": "Mass Ave/Lafayette Square",
+        "issue": "2026-10-18T00:00:00+00:00",
+        "date": "2026-10-17",
+        "hour": 20,
+        "day_type": "Weekend",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 15.125,
+        "initial_seen": "2026-10-17T23:58:19+00:00",
+        "initial_source": "2026-10-17T23:57:17+00:00",
+        "followup_seen": "2026-10-18T00:33:21+00:00",
+        "followup_source": "2026-10-18T00:31:14+00:00",
+        "initial_bikes": 7,
+        "observed_bikes": 12,
+        "capacity": 14,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 8,
+        "predicted_bikes": 7.5,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 7.0,
+        "bikes_p95": 8.0,
+        "provider_predicted_bikes": 7.5,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 7.0,
+        "provider_bikes_p95": 8.0
+      },
+      {
+        "station_id": "f83493c0-0de8-11e7-991c-3863bb43a7d0",
+        "name": "MIT at Mass Ave / Amherst St",
+        "issue": "2026-10-19T04:00:00+00:00",
+        "date": "2026-10-19",
+        "hour": 0,
+        "day_type": "Weekday",
+        "demand_band": "2\u2013<6",
+        "forecast_hourly_endpoints": 2.761904761904762,
+        "initial_seen": "2026-10-19T03:53:19+00:00",
+        "initial_source": "2026-10-19T03:51:03+00:00",
+        "followup_seen": "2026-10-19T04:30:21+00:00",
+        "followup_source": "2026-10-19T04:27:56+00:00",
+        "initial_bikes": 2,
+        "observed_bikes": 2,
+        "capacity": 25,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 1.5238095238095237,
+        "p_empty": 0.19047619047619047,
+        "p_full": 0.0,
+        "bikes_p05": 0.0,
+        "bikes_p95": 3.0,
+        "provider_predicted_bikes": 1.380952380952381,
+        "provider_p_empty": 0.23809523809523808,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 0.0,
+        "provider_bikes_p95": 3.0
+      },
+      {
+        "station_id": "986068c4-d11a-465a-b8d0-bd0960c57f51",
+        "name": "Mass Ave/Lafayette Square",
+        "issue": "2026-10-19T18:00:00+00:00",
+        "date": "2026-10-19",
+        "hour": 14,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 11.666666666666668,
+        "initial_seen": "2026-10-19T17:55:22+00:00",
+        "initial_source": "2026-10-19T17:53:44+00:00",
+        "followup_seen": "2026-10-19T18:33:21+00:00",
+        "followup_source": "2026-10-19T18:31:20+00:00",
+        "initial_bikes": 5,
+        "observed_bikes": 1,
+        "capacity": 14,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 5.523809523809524,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 2.0,
+        "bikes_p95": 10.0,
+        "provider_predicted_bikes": 5.333333333333333,
+        "provider_p_empty": 0.047619047619047616,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 2.0,
+        "provider_bikes_p95": 10.0
+      },
+      {
+        "station_id": "f8349de4-0de8-11e7-991c-3863bb43a7d0",
+        "name": "MIT Stata Center at Vassar St / Main St",
+        "issue": "2026-10-20T15:00:00+00:00",
+        "date": "2026-10-20",
+        "hour": 11,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 6.380952380952381,
+        "initial_seen": "2026-10-20T14:55:22+00:00",
+        "initial_source": "2026-10-20T14:53:29+00:00",
+        "followup_seen": "2026-10-20T15:30:20+00:00",
+        "followup_source": "2026-10-20T15:28:24+00:00",
+        "initial_bikes": 35,
+        "observed_bikes": 34,
+        "capacity": 35,
+        "initial_empty": 0,
+        "initial_full": 1,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 34.61904761904762,
+        "p_empty": 0.0,
+        "p_full": 0.7142857142857143,
+        "bikes_p05": 33.0,
+        "bikes_p95": 35.0,
+        "provider_predicted_bikes": 34.666666666666664,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.7619047619047619,
+        "provider_bikes_p05": 33.0,
+        "provider_bikes_p95": 35.0
+      },
+      {
+        "station_id": "f835141c-0de8-11e7-991c-3863bb43a7d0",
+        "name": "MIT Pacific St at Purrington St",
+        "issue": "2026-10-20T23:00:00+00:00",
+        "date": "2026-10-20",
+        "hour": 19,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 20.38095238095238,
+        "initial_seen": "2026-10-20T22:57:21+00:00",
+        "initial_source": "2026-10-20T22:55:19+00:00",
+        "followup_seen": "2026-10-20T23:32:22+00:00",
+        "followup_source": "2026-10-20T23:31:22+00:00",
+        "initial_bikes": 4,
+        "observed_bikes": 6,
+        "capacity": 18,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 5.333333333333333,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 1.0,
+        "bikes_p95": 9.0,
+        "provider_predicted_bikes": 5.0,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 1.0,
+        "provider_bikes_p95": 8.0
+      },
+      {
+        "station_id": "13918b3b-9ac5-4968-a74d-e40dd3bc952e",
+        "name": "Galileo Galilei Way at Main Street",
+        "issue": "2026-10-21T15:00:00+00:00",
+        "date": "2026-10-21",
+        "hour": 11,
+        "day_type": "Weekday",
+        "demand_band": "2\u2013<6",
+        "forecast_hourly_endpoints": 3.761904761904762,
+        "initial_seen": "2026-10-21T14:55:21+00:00",
+        "initial_source": "2026-10-21T14:54:13+00:00",
+        "followup_seen": "2026-10-21T15:29:22+00:00",
+        "followup_source": "2026-10-21T15:28:13+00:00",
+        "initial_bikes": 19,
+        "observed_bikes": 18,
+        "capacity": 19,
+        "initial_empty": 0,
+        "initial_full": 1,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 18.523809523809526,
+        "p_empty": 0.0,
+        "p_full": 0.6666666666666666,
+        "bikes_p05": 17.0,
+        "bikes_p95": 19.0,
+        "provider_predicted_bikes": 18.571428571428573,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.6666666666666666,
+        "provider_bikes_p05": 17.0,
+        "provider_bikes_p95": 19.0
+      },
+      {
+        "station_id": "2241260819676115550",
+        "name": "Center Plaza",
+        "issue": "2026-10-22T14:00:00+00:00",
+        "date": "2026-10-22",
+        "hour": 10,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 6.142857142857143,
+        "initial_seen": "2026-10-22T13:54:29+00:00",
+        "initial_source": "2026-10-22T13:53:03+00:00",
+        "followup_seen": "2026-10-22T14:26:28+00:00",
+        "followup_source": "2026-10-22T14:24:50+00:00",
+        "initial_bikes": 9,
+        "observed_bikes": 14,
+        "capacity": 23,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 12.095238095238095,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 9.0,
+        "bikes_p95": 16.0,
+        "provider_predicted_bikes": 12.095238095238095,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 9.0,
+        "provider_bikes_p95": 16.0
+      },
+      {
+        "station_id": "986068c4-d11a-465a-b8d0-bd0960c57f51",
+        "name": "Mass Ave/Lafayette Square",
+        "issue": "2026-10-22T18:00:00+00:00",
+        "date": "2026-10-22",
+        "hour": 14,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 11.666666666666668,
+        "initial_seen": "2026-10-22T17:58:31+00:00",
+        "initial_source": "2026-10-22T17:57:07+00:00",
+        "followup_seen": "2026-10-22T18:32:30+00:00",
+        "followup_source": "2026-10-22T18:31:02+00:00",
+        "initial_bikes": 1,
+        "observed_bikes": 2,
+        "capacity": 14,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 2.0476190476190474,
+        "p_empty": 0.2857142857142857,
+        "p_full": 0.0,
+        "bikes_p05": 0.0,
+        "bikes_p95": 6.0,
+        "provider_predicted_bikes": 1.9047619047619047,
+        "provider_p_empty": 0.38095238095238093,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 0.0,
+        "provider_bikes_p95": 6.0
+      },
+      {
+        "station_id": "dd05a440-f881-410c-a071-864da11c634a",
+        "name": "Ames St at Broadway",
+        "issue": "2026-10-22T18:00:00+00:00",
+        "date": "2026-10-22",
+        "hour": 14,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 7.095238095238095,
+        "initial_seen": "2026-10-22T17:55:29+00:00",
+        "initial_source": "2026-10-22T17:54:26+00:00",
+        "followup_seen": "2026-10-22T18:28:31+00:00",
+        "followup_source": "2026-10-22T18:26:07+00:00",
+        "initial_bikes": 15,
+        "observed_bikes": 15,
+        "capacity": 18,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 13.952380952380953,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 11.0,
+        "bikes_p95": 16.0,
+        "provider_predicted_bikes": 14.238095238095237,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 11.0,
+        "provider_bikes_p95": 17.0
+      },
+      {
+        "station_id": "ce55d1b1-4267-40a9-ad44-5eab888ce18a",
+        "name": "Broadway at Kittie Knox Bike Path",
+        "issue": "2026-10-23T13:00:00+00:00",
+        "date": "2026-10-23",
+        "hour": 9,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 10.571428571428571,
+        "initial_seen": "2026-10-23T12:59:29+00:00",
+        "initial_source": "2026-10-23T12:57:57+00:00",
+        "followup_seen": "2026-10-23T13:29:30+00:00",
+        "followup_source": "2026-10-23T13:28:20+00:00",
+        "initial_bikes": 12,
+        "observed_bikes": 14,
+        "capacity": 23,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 18.333333333333332,
+        "p_empty": 0.0,
+        "p_full": 0.047619047619047616,
+        "bikes_p05": 15.0,
+        "bikes_p95": 22.0,
+        "provider_predicted_bikes": 18.142857142857142,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.047619047619047616,
+        "provider_bikes_p05": 15.0,
+        "provider_bikes_p95": 22.0
+      },
+      {
+        "station_id": "f8349de4-0de8-11e7-991c-3863bb43a7d0",
+        "name": "MIT Stata Center at Vassar St / Main St",
+        "issue": "2026-10-24T14:00:00+00:00",
+        "date": "2026-10-24",
+        "hour": 10,
+        "day_type": "Weekend",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 6.75,
+        "initial_seen": "2026-10-24T13:59:29+00:00",
+        "initial_source": "2026-10-24T13:57:52+00:00",
+        "followup_seen": "2026-10-24T14:33:31+00:00",
+        "followup_source": "2026-10-24T14:32:19+00:00",
+        "initial_bikes": 8,
+        "observed_bikes": 9,
+        "capacity": 35,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 8,
+        "predicted_bikes": 10.0,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 8.35,
+        "bikes_p95": 12.299999999999999,
+        "provider_predicted_bikes": 9.875,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 8.35,
+        "provider_bikes_p95": 11.649999999999999
+      },
+      {
+        "station_id": "f834b99d-0de8-11e7-991c-3863bb43a7d0",
+        "name": "Ames St at Main St",
+        "issue": "2026-10-24T19:00:00+00:00",
+        "date": "2026-10-24",
+        "hour": 15,
+        "day_type": "Weekend",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 11.625,
+        "initial_seen": "2026-10-24T18:59:30+00:00",
+        "initial_source": "2026-10-24T18:58:28+00:00",
+        "followup_seen": "2026-10-24T19:30:29+00:00",
+        "followup_source": "2026-10-24T19:29:32+00:00",
+        "initial_bikes": 3,
+        "observed_bikes": 3,
+        "capacity": 19,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 8,
+        "predicted_bikes": 2.375,
+        "p_empty": 0.125,
+        "p_full": 0.0,
+        "bikes_p05": 0.35000000000000003,
+        "bikes_p95": 5.6499999999999995,
+        "provider_predicted_bikes": 2.625,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 1.0,
+        "provider_bikes_p95": 5.6499999999999995
+      },
+      {
+        "station_id": "f1cafe36-f800-41f6-b74d-73953cb6394c",
+        "name": "MIT Carleton St at Amherst St",
+        "issue": "2026-10-25T00:00:00+00:00",
+        "date": "2026-10-24",
+        "hour": 20,
+        "day_type": "Weekend",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 6.375,
+        "initial_seen": "2026-10-24T23:59:30+00:00",
+        "initial_source": "2026-10-24T23:58:25+00:00",
+        "followup_seen": "2026-10-25T00:30:30+00:00",
+        "followup_source": "2026-10-25T00:28:55+00:00",
+        "initial_bikes": 11,
+        "observed_bikes": 8,
+        "capacity": 25,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 8,
+        "predicted_bikes": 9.125,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 6.05,
+        "bikes_p95": 11.649999999999999,
+        "provider_predicted_bikes": 9.125,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 6.05,
+        "provider_bikes_p95": 11.649999999999999
+      },
+      {
+        "station_id": "533620e8-00ff-494a-b288-bd67602bc98e",
+        "name": "MIT Hayward St at Amherst St",
+        "issue": "2026-10-25T17:00:00+00:00",
+        "date": "2026-10-25",
+        "hour": 13,
+        "day_type": "Weekend",
+        "demand_band": "2\u2013<6",
+        "forecast_hourly_endpoints": 5.25,
+        "initial_seen": "2026-10-25T16:59:30+00:00",
+        "initial_source": "2026-10-25T16:58:33+00:00",
+        "followup_seen": "2026-10-25T17:31:29+00:00",
+        "followup_source": "2026-10-25T17:30:26+00:00",
+        "initial_bikes": 2,
+        "observed_bikes": 5,
+        "capacity": 27,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 8,
+        "predicted_bikes": 1.375,
+        "p_empty": 0.25,
+        "p_full": 0.0,
+        "bikes_p05": 0.0,
+        "bikes_p95": 3.299999999999999,
+        "provider_predicted_bikes": 1.375,
+        "provider_p_empty": 0.25,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 0.0,
+        "provider_bikes_p95": 3.299999999999999
+      },
+      {
+        "station_id": "f834a7d1-0de8-11e7-991c-3863bb43a7d0",
+        "name": "One Kendall Square at Hampshire St / Portland St",
+        "issue": "2026-10-26T11:00:00+00:00",
+        "date": "2026-10-26",
+        "hour": 7,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 10.904761904761905,
+        "initial_seen": "2026-10-26T10:52:30+00:00",
+        "initial_source": "2026-10-26T10:50:43+00:00",
+        "followup_seen": "2026-10-26T11:28:31+00:00",
+        "followup_source": "2026-10-26T11:27:00+00:00",
+        "initial_bikes": 7,
+        "observed_bikes": 7,
+        "capacity": 17,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 7.523809523809524,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 5.0,
+        "bikes_p95": 11.0,
+        "provider_predicted_bikes": 7.428571428571429,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 4.0,
+        "provider_bikes_p95": 10.0
+      },
+      {
+        "station_id": "f83493c0-0de8-11e7-991c-3863bb43a7d0",
+        "name": "MIT at Mass Ave / Amherst St",
+        "issue": "2026-10-26T15:00:00+00:00",
+        "date": "2026-10-26",
+        "hour": 11,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 15.428571428571429,
+        "initial_seen": "2026-10-26T14:59:30+00:00",
+        "initial_source": "2026-10-26T14:58:39+00:00",
+        "followup_seen": "2026-10-26T15:28:29+00:00",
+        "followup_source": "2026-10-26T15:26:01+00:00",
+        "initial_bikes": 24,
+        "observed_bikes": 20,
+        "capacity": 28,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 23.761904761904763,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 22.0,
+        "bikes_p95": 26.0,
+        "provider_predicted_bikes": 23.761904761904763,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.047619047619047616,
+        "provider_bikes_p05": 22.0,
+        "provider_bikes_p95": 27.0
+      },
+      {
+        "station_id": "f8349824-0de8-11e7-991c-3863bb43a7d0",
+        "name": "Lafayette Square at Mass Ave / Main St / Columbia St",
+        "issue": "2026-10-27T00:00:00+00:00",
+        "date": "2026-10-26",
+        "hour": 20,
+        "day_type": "Weekday",
+        "demand_band": "2\u2013<6",
+        "forecast_hourly_endpoints": 5.285714285714286,
+        "initial_seen": "2026-10-26T23:51:30+00:00",
+        "initial_source": "2026-10-26T23:49:00+00:00",
+        "followup_seen": "2026-10-27T00:28:29+00:00",
+        "followup_source": "2026-10-27T00:26:59+00:00",
+        "initial_bikes": 3,
+        "observed_bikes": 0,
+        "capacity": 15,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 1,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 3.4285714285714284,
+        "p_empty": 0.047619047619047616,
+        "p_full": 0.0,
+        "bikes_p05": 2.0,
+        "bikes_p95": 7.0,
+        "provider_predicted_bikes": 3.4285714285714284,
+        "provider_p_empty": 0.047619047619047616,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 2.0,
+        "provider_bikes_p95": 6.0
+      },
+      {
+        "station_id": "f835141c-0de8-11e7-991c-3863bb43a7d0",
+        "name": "MIT Pacific St at Purrington St",
+        "issue": "2026-10-27T00:00:00+00:00",
+        "date": "2026-10-26",
+        "hour": 20,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 17.57142857142857,
+        "initial_seen": "2026-10-26T23:57:30+00:00",
+        "initial_source": "2026-10-26T23:55:53+00:00",
+        "followup_seen": "2026-10-27T00:28:29+00:00",
+        "followup_source": "2026-10-27T00:26:31+00:00",
+        "initial_bikes": 13,
+        "observed_bikes": 17,
+        "capacity": 17,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 1,
+        "paths": 21,
+        "predicted_bikes": 12.666666666666666,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 9.0,
+        "bikes_p95": 16.0,
+        "provider_predicted_bikes": 12.761904761904763,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.09523809523809523,
+        "provider_bikes_p05": 9.0,
+        "provider_bikes_p95": 17.0
+      },
+      {
+        "station_id": "986068c4-d11a-465a-b8d0-bd0960c57f51",
+        "name": "Mass Ave/Lafayette Square",
+        "issue": "2026-10-28T02:00:00+00:00",
+        "date": "2026-10-27",
+        "hour": 22,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 12.238095238095237,
+        "initial_seen": "2026-10-28T01:49:28+00:00",
+        "initial_source": "2026-10-28T01:48:56+00:00",
+        "followup_seen": "2026-10-28T02:26:28+00:00",
+        "followup_source": "2026-10-28T02:24:23+00:00",
+        "initial_bikes": 0,
+        "observed_bikes": 0,
+        "capacity": 14,
+        "initial_empty": 1,
+        "initial_full": 0,
+        "observed_empty": 1,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 1.1428571428571428,
+        "p_empty": 0.42857142857142855,
+        "p_full": 0.0,
+        "bikes_p05": 0.0,
+        "bikes_p95": 4.0,
+        "provider_predicted_bikes": 1.0952380952380953,
+        "provider_p_empty": 0.42857142857142855,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 0.0,
+        "provider_bikes_p95": 4.0
+      },
+      {
+        "station_id": "f6df6c1a-064f-428a-951c-2069a081b9df",
+        "name": "Mass Ave at Albany St",
+        "issue": "2026-10-28T02:00:00+00:00",
+        "date": "2026-10-27",
+        "hour": 22,
+        "day_type": "Weekday",
+        "demand_band": "2\u2013<6",
+        "forecast_hourly_endpoints": 4.619047619047619,
+        "initial_seen": "2026-10-28T01:58:29+00:00",
+        "initial_source": "2026-10-28T01:57:39+00:00",
+        "followup_seen": "2026-10-28T02:28:30+00:00",
+        "followup_source": "2026-10-28T02:26:56+00:00",
+        "initial_bikes": 1,
+        "observed_bikes": 0,
+        "capacity": 17,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 1,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 1.6666666666666667,
+        "p_empty": 0.19047619047619047,
+        "p_full": 0.0,
+        "bikes_p05": 0.0,
+        "bikes_p95": 4.0,
+        "provider_predicted_bikes": 1.5714285714285714,
+        "provider_p_empty": 0.19047619047619047,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 0.0,
+        "provider_bikes_p95": 5.0
+      },
+      {
+        "station_id": "f83493c0-0de8-11e7-991c-3863bb43a7d0",
+        "name": "MIT at Mass Ave / Amherst St",
+        "issue": "2026-10-28T04:00:00+00:00",
+        "date": "2026-10-28",
+        "hour": 0,
+        "day_type": "Weekday",
+        "demand_band": "2\u2013<6",
+        "forecast_hourly_endpoints": 2.761904761904762,
+        "initial_seen": "2026-10-28T03:57:31+00:00",
+        "initial_source": "2026-10-28T03:56:43+00:00",
+        "followup_seen": "2026-10-28T04:26:30+00:00",
+        "followup_source": "2026-10-28T04:24:13+00:00",
+        "initial_bikes": 7,
+        "observed_bikes": 3,
+        "capacity": 27,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 6.238095238095238,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 4.0,
+        "bikes_p95": 8.0,
+        "provider_predicted_bikes": 6.238095238095238,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 4.0,
+        "provider_bikes_p95": 8.0
+      },
+      {
+        "station_id": "f834a7d1-0de8-11e7-991c-3863bb43a7d0",
+        "name": "One Kendall Square at Hampshire St / Portland St",
+        "issue": "2026-10-28T17:00:00+00:00",
+        "date": "2026-10-28",
+        "hour": 13,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 6.571428571428571,
+        "initial_seen": "2026-10-28T16:57:31+00:00",
+        "initial_source": "2026-10-28T16:55:14+00:00",
+        "followup_seen": "2026-10-28T17:28:31+00:00",
+        "followup_source": "2026-10-28T17:27:16+00:00",
+        "initial_bikes": 13,
+        "observed_bikes": 13,
+        "capacity": 19,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 13.047619047619047,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 11.0,
+        "bikes_p95": 15.0,
+        "provider_predicted_bikes": 12.952380952380953,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 10.0,
+        "provider_bikes_p95": 15.0
+      },
+      {
+        "station_id": "dd05a440-f881-410c-a071-864da11c634a",
+        "name": "Ames St at Broadway",
+        "issue": "2026-10-28T19:00:00+00:00",
+        "date": "2026-10-28",
+        "hour": 15,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 8.714285714285715,
+        "initial_seen": "2026-10-28T18:54:30+00:00",
+        "initial_source": "2026-10-28T18:52:11+00:00",
+        "followup_seen": "2026-10-28T19:28:29+00:00",
+        "followup_source": "2026-10-28T19:27:11+00:00",
+        "initial_bikes": 17,
+        "observed_bikes": 13,
+        "capacity": 19,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 15.952380952380953,
+        "p_empty": 0.0,
+        "p_full": 0.047619047619047616,
+        "bikes_p05": 14.0,
+        "bikes_p95": 18.0,
+        "provider_predicted_bikes": 16.142857142857142,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.047619047619047616,
+        "provider_bikes_p05": 14.0,
+        "provider_bikes_p95": 18.0
+      },
+      {
+        "station_id": "f834a7d1-0de8-11e7-991c-3863bb43a7d0",
+        "name": "One Kendall Square at Hampshire St / Portland St",
+        "issue": "2026-10-28T19:00:00+00:00",
+        "date": "2026-10-28",
+        "hour": 15,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 10.857142857142858,
+        "initial_seen": "2026-10-28T18:57:28+00:00",
+        "initial_source": "2026-10-28T18:56:17+00:00",
+        "followup_seen": "2026-10-28T19:25:30+00:00",
+        "followup_source": "2026-10-28T19:23:52+00:00",
+        "initial_bikes": 10,
+        "observed_bikes": 8,
+        "capacity": 18,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 8.666666666666666,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 5.0,
+        "bikes_p95": 11.0,
+        "provider_predicted_bikes": 8.666666666666666,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 6.0,
+        "provider_bikes_p95": 11.0
+      },
+      {
+        "station_id": "f8349824-0de8-11e7-991c-3863bb43a7d0",
+        "name": "Lafayette Square at Mass Ave / Main St / Columbia St",
+        "issue": "2026-10-28T23:00:00+00:00",
+        "date": "2026-10-28",
+        "hour": 19,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 9.095238095238095,
+        "initial_seen": "2026-10-28T22:52:31+00:00",
+        "initial_source": "2026-10-28T22:51:05+00:00",
+        "followup_seen": "2026-10-28T23:31:31+00:00",
+        "followup_source": "2026-10-28T23:29:47+00:00",
+        "initial_bikes": 8,
+        "observed_bikes": 10,
+        "capacity": 15,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 7.714285714285714,
+        "p_empty": 0.0,
+        "p_full": 0.0,
+        "bikes_p05": 3.0,
+        "bikes_p95": 12.0,
+        "provider_predicted_bikes": 7.619047619047619,
+        "provider_p_empty": 0.0,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 3.0,
+        "provider_bikes_p95": 11.0
+      },
+      {
+        "station_id": "f8349de4-0de8-11e7-991c-3863bb43a7d0",
+        "name": "MIT Stata Center at Vassar St / Main St",
+        "issue": "2026-10-28T23:00:00+00:00",
+        "date": "2026-10-28",
+        "hour": 19,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 9.333333333333332,
+        "initial_seen": "2026-10-28T22:59:29+00:00",
+        "initial_source": "2026-10-28T22:57:56+00:00",
+        "followup_seen": "2026-10-28T23:30:30+00:00",
+        "followup_source": "2026-10-28T23:28:53+00:00",
+        "initial_bikes": 1,
+        "observed_bikes": 1,
+        "capacity": 34,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 0.7619047619047619,
+        "p_empty": 0.38095238095238093,
+        "p_full": 0.0,
+        "bikes_p05": 0.0,
+        "bikes_p95": 2.0,
+        "provider_predicted_bikes": 0.9523809523809523,
+        "provider_p_empty": 0.3333333333333333,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 0.0,
+        "provider_bikes_p95": 3.0
+      },
+      {
+        "station_id": "f835141c-0de8-11e7-991c-3863bb43a7d0",
+        "name": "MIT Pacific St at Purrington St",
+        "issue": "2026-10-29T00:00:00+00:00",
+        "date": "2026-10-28",
+        "hour": 20,
+        "day_type": "Weekday",
+        "demand_band": ">=6",
+        "forecast_hourly_endpoints": 17.57142857142857,
+        "initial_seen": "2026-10-28T23:58:30+00:00",
+        "initial_source": "2026-10-28T23:56:06+00:00",
+        "followup_seen": "2026-10-29T00:31:28+00:00",
+        "followup_source": "2026-10-29T00:29:50+00:00",
+        "initial_bikes": 1,
+        "observed_bikes": 4,
+        "capacity": 18,
+        "initial_empty": 0,
+        "initial_full": 0,
+        "observed_empty": 0,
+        "observed_full": 0,
+        "paths": 21,
+        "predicted_bikes": 1.9523809523809523,
+        "p_empty": 0.23809523809523808,
+        "p_full": 0.0,
+        "bikes_p05": 0.0,
+        "bikes_p95": 4.0,
+        "provider_predicted_bikes": 2.0,
+        "provider_p_empty": 0.19047619047619047,
+        "provider_p_full": 0.0,
+        "provider_bikes_p05": 0.0,
+        "provider_bikes_p95": 4.0
+      }
+    ],
+    "runtime_seconds": 27.68379050004296
+  },
+  "runtime_seconds": 63.16041360003874
+}
