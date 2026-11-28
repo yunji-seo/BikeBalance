@@ -36,6 +36,8 @@ The labels describe **completed trips**. When a station is empty, a prospective 
 
 ## What historical availability validates
 
+The new [Observed Availability study](../docs/observed-availability.md) extends point-state checking across a prespecified hourly calendar for all 18 stations. Its stricter frozen rules retain 58 comparisons and 93,779 valid change records; these are a distinct sample, not a replacement for the original validation below. Conditional duration estimates cover only 6.71% of station-time at the primary five-minute threshold. Run `python analysis/availability_study.py` to reproduce the separate packaged `availability_results.json`; original outputs are untouched.
+
 Of 194,765 cohort change records in the window, 193,875 passed the native-ID, physical-station, service, nonnegative-count and time checks. A report qualified if both renting and returning were enabled and its provider timestamp was between zero and 15 minutes old at collection. The archive lacks a distinct installation flag. The pilot can validate **reported inventory conditions conditional on these checks**.
 
 | Measure | Observed result |

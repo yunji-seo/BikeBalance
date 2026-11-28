@@ -12,6 +12,7 @@ The [final validation report](analysis/final.md), [feedback response and readine
 
 ## Features
 
+- **Observed Availability:** inspect all 18 stations by date, plot actual change records, audit missing time, compare 2/5/10-minute conditional duration estimates, and validate forecast point states against persistence. The frozen study retains 93,779 valid records and 58 strict forecast comparisons; the original 468-pair validation remains unchanged. [Methods and findings](docs/observed-availability.md)
 - **Historical Replay:** choose an eligible date/time and transfer budget, inspect actual pre-issue observations, generate four strategies with August-only forecasts, and compare simulated counterfactual losses on the same observed historical trip path. Restricted scope, timestamp spreads, capacity diagnostics and unfavorable results are disclosed.
 - **Live Planning:** validated current inventories for all 18 stations, configurable bike budget including zero, current-clock forecasts, dynamic No Action/Greedy/Inventory MILP/Demand-aware comparison, independent feasibility checks, observed/forecast/post-transfer tables, interactive maps and measured solver/search runtime. Archived fallback is explicitly labeled and cannot generate a live plan.
 - **Dashboard:** load the saved Cambridge snapshot or try live GBFS data; edit targets and movement budget; compare No Action, deterministic Greedy and two-stage MILP; inspect maps, transfers, inventories and solver status.
@@ -41,6 +42,8 @@ For past conditions, select **Historical Replay → Load historical replay data*
 The default Cambridge view uses a 12-bike budget. Edit targets or the budget, then select **Run all strategies**. **Plan details** contains the transfer map and tables; **MILP solver status** explains the numerical result. The sidebar's **Four-station example** demonstrates why nearest-pair Greedy can use more distance than MILP. [Dashboard walkthrough and inventory methods](docs/inventory.md)
 
 Select **Demand-aware comparison** in the sidebar, then toggle **Transfer budget (bikes)** between 12 and 20. The summary, station map, transfer list, forecast/stock table and uncertainty all refer to the selected saved plan. The original budget-20 reversal is explicitly retained. Expand **Observed availability and broader validation** for the separate October evaluation. Tables scroll horizontally and support full-screen viewing and CSV download. **Save or reload scenario** in inventory mode restores inputs only for the matching snapshot.
+
+For empirical station analysis, select **Observed Availability**. Saved coverage and validation are immediately available; **Load verified availability observations** retrieves or reuses the 12.6 MB pinned archive for trajectories. Choose a station/date and inspect **Observed inventories**, **Model validation**, and **Coverage and assumptions**. The primary duration rule covers only 6.71% of station-time; unknown periods remain unknown. The model's inventory MAE is 1.730 bikes versus persistence's 1.862 on 58 selected pairs, with uncertainty including no improvement. These checks do not establish observed rider failures or rebalancing gains.
 
 ## Data sources
 
@@ -101,6 +104,8 @@ The broader frozen October evaluation covers **28 dates × three times of day**,
 The midpoint baseline had **253 passing tests**, and the preserved final integration had **278**. Live Planning adds tests for fresh/stale/incomplete feeds, hash-verified model preparation, current clock boundaries, zero/binding budgets, infeasible inputs, soft search deadlines, physical conservation, solver failures, rendered maps and repeated dashboard interactions. The suite also retains independent exhaustive optimization checks, chronological forecasting, event ordering, OD cancellation and boundary conservation. See the [live verification record](docs/live-planning.md) and [preserved final verification](docs/final-readiness.md).
 
 Historical Replay extends the suite to **345 passing tests**, including strict timestamp admission, no backward substitution past invalid rows, calendar equivalence, future-trip leakage isolation, actual linked paths, conservation and dashboard date/budget changes. Its [verification record](docs/historical-replay.md#verification-and-runtime) includes all eligible-date experiments and browser checks.
+
+Observed Availability extends the suite to **376 passing tests**, adding station-level admission, duration/gap sensitivity, point prediction, future-stock isolation, source-integrity and repeated-interface tests. Reproduce its complete frozen study with `.\.venv\Scripts\python.exe analysis/availability_study.py`; it writes a separate analytical artifact and preserves previous studies. [Protocol and verification](docs/observed-availability.md)
 
 The four-station example gives zero target deviation for both active plans: Greedy moves A→X and B→Y for **10 bike-km**, while MILP moves A→Y and B→X for the independently verified **6 bike-km** optimum.
 
