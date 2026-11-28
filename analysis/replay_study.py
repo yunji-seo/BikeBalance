@@ -70,7 +70,8 @@ def main():
                   experiment_seconds=perf_counter()-started, summaries=summaries, records=records,
                   interpretation="Coverage-selected four-station subset; actual observed trips, simulated counterfactual failures")
     # All results are analytical summaries; no individual historical ride records.
-    output = HERE / "replay_results.json"
+    # Keep the original seven-date evidence, including its unfavorable case.
+    output = HERE / "replay_audit_results.json"
     output.write_text(json.dumps(report,indent=2,allow_nan=False)+"\n",encoding="utf-8")
     (gbfs.DATA/"replay_quality.json").write_text(json.dumps(data.quality,indent=2,allow_nan=False)+"\n",encoding="utf-8")
     brief = dict(summaries=summaries, periods=len(selected), budgets=[12,20], cohort=list(data.archive.ids),
@@ -82,7 +83,7 @@ def main():
                             -r["actual"]["Inventory MILP"]["summary"]["means"]["unmet_total"],
                             fixed_difference=r["fixed"]["Demand-aware"]["summary"]["means"]["unmet_total"]
                             -r["fixed"]["Inventory MILP"]["summary"]["means"]["unmet_total"]) for r in records])
-    (gbfs.DATA/"replay_summary.json").write_text(json.dumps(brief,indent=2,allow_nan=False)+"\n",encoding="utf-8")
+    (gbfs.DATA/"replay_audit_summary.json").write_text(json.dumps(brief,indent=2,allow_nan=False)+"\n",encoding="utf-8")
     print(json.dumps(summaries,indent=2),flush=True)
 
 

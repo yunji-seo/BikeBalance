@@ -18,6 +18,8 @@ from pilot import availability, cohort
 
 
 def main():
+    # The documented final-only workflow does not run pilot.py first.
+    (HERE / "local").mkdir(exist_ok=True)
     manifest = json.loads(MANIFEST.read_text())
     fresh = json.loads((HERE / "final_inputs.json").read_text())
     for name, spec in fresh.items():

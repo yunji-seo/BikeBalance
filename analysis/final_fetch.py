@@ -25,7 +25,7 @@ def main():
         if not path.exists():
             with requests.get(url, stream=True, timeout=(20, 120)) as response:
                 # Recent operator releases have used either ZIP or CSV.
-                if response.status_code == 404 and name.endswith(".zip"):
+                if response.status_code == 404 and name.endswith(".zip") and not records:
                     name, url = name[:-4] + ".csv", url[:-4] + ".csv"
                     path = RAW / name
                     response.close()

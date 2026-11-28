@@ -202,113 +202,113 @@
   "legacy_candidates": 84,
   "legacy_eligible": 0,
   "rejection_combinations": {
-    "stale_or_future;unsynchronized;capacity_changed_before_issue": 1325,
-    "stale_or_future;invalid_latest;unsynchronized;capacity_changed_before_issue": 397,
-    "stale_or_future;unsynchronized": 31,
+    "stale_or_future;unsynchronized;capacity_changed_before_issue": 1331,
+    "stale_or_future;invalid_latest;unsynchronized;capacity_changed_before_issue": 402,
+    "stale_or_future;unsynchronized": 25,
     "invalid_latest;capacity_changed_before_issue": 10,
     "unsynchronized;capacity_changed_before_issue": 8,
     "invalid_latest;unsynchronized;capacity_changed_before_issue": 7,
     "missing;stale_or_future;unsynchronized;capacity_changed_before_issue": 6,
-    "stale_or_future;invalid_latest;unsynchronized": 6,
-    "capacity_changed_before_issue": 2
+    "capacity_changed_before_issue": 2,
+    "stale_or_future;invalid_latest;unsynchronized": 1
   },
   "full_network_issue_counts": {
     "missing": 6,
     "stale": 1765,
     "invalid": 420,
-    "unstable_capacity": 1755
+    "unstable_capacity": 1766
   },
   "full_network_synchronized": 12,
   "ranking": [
     {
       "station_id": "f834a7d1-0de8-11e7-991c-3863bb43a7d0",
       "name": "One Kendall Square at Hampshire St / Portland St",
-      "eligible_times": 418
-    },
-    {
-      "station_id": "f83513a7-0de8-11e7-991c-3863bb43a7d0",
-      "name": "University Park",
-      "eligible_times": 405
+      "eligible_times": 364
     },
     {
       "station_id": "0208190e-851c-417d-8bc7-1b218db97fbf",
       "name": "Main Street/Albany Street/Technology Square",
-      "eligible_times": 400
+      "eligible_times": 343
+    },
+    {
+      "station_id": "f83513a7-0de8-11e7-991c-3863bb43a7d0",
+      "name": "University Park",
+      "eligible_times": 334
     },
     {
       "station_id": "70f20fcb-8e63-4015-9007-b97c525ab0a9",
       "name": "Harvard St at Greene-Rose Heritage Park",
-      "eligible_times": 391
-    },
-    {
-      "station_id": "dd05a440-f881-410c-a071-864da11c634a",
-      "name": "Ames St at Broadway",
-      "eligible_times": 386
-    },
-    {
-      "station_id": "f8349824-0de8-11e7-991c-3863bb43a7d0",
-      "name": "Lafayette Square at Mass Ave / Main St / Columbia St",
-      "eligible_times": 371
+      "eligible_times": 317
     },
     {
       "station_id": "533620e8-00ff-494a-b288-bd67602bc98e",
       "name": "MIT Hayward St at Amherst St",
-      "eligible_times": 359
+      "eligible_times": 313
     },
     {
-      "station_id": "13918b3b-9ac5-4968-a74d-e40dd3bc952e",
-      "name": "Galileo Galilei Way at Main Street",
-      "eligible_times": 346
+      "station_id": "dd05a440-f881-410c-a071-864da11c634a",
+      "name": "Ames St at Broadway",
+      "eligible_times": 309
     },
     {
-      "station_id": "986068c4-d11a-465a-b8d0-bd0960c57f51",
-      "name": "Mass Ave/Lafayette Square",
-      "eligible_times": 346
+      "station_id": "f8349824-0de8-11e7-991c-3863bb43a7d0",
+      "name": "Lafayette Square at Mass Ave / Main St / Columbia St",
+      "eligible_times": 309
     },
     {
       "station_id": "f1cafe36-f800-41f6-b74d-73953cb6394c",
       "name": "MIT Carleton St at Amherst St",
-      "eligible_times": 346
+      "eligible_times": 304
+    },
+    {
+      "station_id": "13918b3b-9ac5-4968-a74d-e40dd3bc952e",
+      "name": "Galileo Galilei Way at Main Street",
+      "eligible_times": 303
+    },
+    {
+      "station_id": "986068c4-d11a-465a-b8d0-bd0960c57f51",
+      "name": "Mass Ave/Lafayette Square",
+      "eligible_times": 283
     },
     {
       "station_id": "f6df6c1a-064f-428a-951c-2069a081b9df",
       "name": "Mass Ave at Albany St",
-      "eligible_times": 336
-    },
-    {
-      "station_id": "f8349de4-0de8-11e7-991c-3863bb43a7d0",
-      "name": "MIT Stata Center at Vassar St / Main St",
-      "eligible_times": 312
+      "eligible_times": 271
     },
     {
       "station_id": "f835141c-0de8-11e7-991c-3863bb43a7d0",
       "name": "MIT Pacific St at Purrington St",
-      "eligible_times": 310
+      "eligible_times": 269
     },
     {
       "station_id": "ce55d1b1-4267-40a9-ad44-5eab888ce18a",
       "name": "Broadway at Kittie Knox Bike Path",
-      "eligible_times": 307
+      "eligible_times": 268
+    },
+    {
+      "station_id": "f8349de4-0de8-11e7-991c-3863bb43a7d0",
+      "name": "MIT Stata Center at Vassar St / Main St",
+      "eligible_times": 257
     },
     {
       "station_id": "f8351e42-0de8-11e7-991c-3863bb43a7d0",
       "name": "Kendall T",
-      "eligible_times": 298
+      "eligible_times": 255
     },
     {
       "station_id": "f834b99d-0de8-11e7-991c-3863bb43a7d0",
       "name": "Ames St at Main St",
-      "eligible_times": 260
+      "eligible_times": 217
     },
     {
       "station_id": "2241260819676115550",
       "name": "Center Plaza",
-      "eligible_times": 186
+      "eligible_times": 160
     },
     {
       "station_id": "f83493c0-0de8-11e7-991c-3863bb43a7d0",
       "name": "MIT at Mass Ave / Amherst St",
-      "eligible_times": 144
+      "eligible_times": 112
     }
   ],
   "selected_ids": [
@@ -317,7 +317,7 @@
     "f834a7d1-0de8-11e7-991c-3863bb43a7d0",
     "f83513a7-0de8-11e7-991c-3863bb43a7d0"
   ],
-  "restricted_eligible": 7,
+  "restricted_eligible": 4,
   "eligible_calendar": [
     {
       "stale": 0,
@@ -347,18 +347,6 @@
       "stale": 0,
       "invalid": 0,
       "unstable_capacity": 0,
-      "max_age_seconds": 693.0,
-      "collector_spread_seconds": 599.0,
-      "provider_spread_seconds": 520.0,
-      "missing": 0,
-      "reasons": "",
-      "eligible": true,
-      "issue_utc": "2026-10-08T12:30:00+00:00"
-    },
-    {
-      "stale": 0,
-      "invalid": 0,
-      "unstable_capacity": 0,
       "max_age_seconds": 724.0,
       "collector_spread_seconds": 419.0,
       "provider_spread_seconds": 485.0,
@@ -371,18 +359,6 @@
       "stale": 0,
       "invalid": 0,
       "unstable_capacity": 0,
-      "max_age_seconds": 639.0,
-      "collector_spread_seconds": 422.0,
-      "provider_spread_seconds": 496.0,
-      "missing": 0,
-      "reasons": "",
-      "eligible": true,
-      "issue_utc": "2026-10-14T19:30:00+00:00"
-    },
-    {
-      "stale": 0,
-      "invalid": 0,
-      "unstable_capacity": 0,
       "max_age_seconds": 514.0,
       "collector_spread_seconds": 420.0,
       "provider_spread_seconds": 415.0,
@@ -390,18 +366,6 @@
       "reasons": "",
       "eligible": true,
       "issue_utc": "2026-10-17T20:45:00+00:00"
-    },
-    {
-      "stale": 0,
-      "invalid": 0,
-      "unstable_capacity": 0,
-      "max_age_seconds": 691.0,
-      "collector_spread_seconds": 542.0,
-      "provider_spread_seconds": 533.0,
-      "missing": 0,
-      "reasons": "",
-      "eligible": true,
-      "issue_utc": "2026-10-20T01:30:00+00:00"
     }
   ],
   "restriction": "Fixed top four by individual qualifying availability coverage; selected before trip outcomes",

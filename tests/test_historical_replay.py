@@ -156,6 +156,20 @@ def test_vector_calendar_agrees_with_independent_single_issue_path(raw):
             r.missing,r.stale,r.invalid,r.unstable_capacity]
 
 
+@pytest.mark.parametrize("change_age,rejected", [(120, True), (900, True), (901, False)])
+def test_capacity_change_is_dated_at_detection_after_long_gap(raw, change_age, rejected):
+    key = IDS[0]
+    old = raw_row(key, ISSUE-pd.Timedelta(minutes=45), free=1)
+    changed = raw_row(key, ISSUE-pd.Timedelta(seconds=change_age), free=2)
+    # A fresh, unchanged observation must not erase the last detected change.
+    fresh = raw_row(key, ISSUE-pd.Timedelta(seconds=30), free=2)
+    records = pd.concat([raw.loc[raw.nuid.ne(key)], pd.DataFrame([old, changed, fresh])], ignore_index=True)
+    archive = hist.AvailabilityArchive(records, IDS)
+    result = archive.reconstruct(ISSUE)
+    assert ("capacity_changed_before_issue" in result.reasons) == rejected
+    assert archive.calendar([ISSUE]).eligible.iloc[0] == (not rejected)
+
+
 def test_no_matching_station_is_unknown_not_zero_inventory(raw):
     archive=hist.AvailabilityArchive(raw.iloc[:0],IDS)
     assert archive.reconstruct(ISSUE).missing == 4
@@ -225,7 +239,7 @@ def test_saved_audit_and_all_unfavorable_results_are_retained():
     quality=json.loads((gbfs.DATA/"replay_quality.json").read_text())
     summary=json.loads((gbfs.DATA/"replay_summary.json").read_text())
     assert quality["full_network_eligible"] == quality["legacy_eligible"] == 0
-    assert quality["restricted_eligible"] == 7
+    assert quality["restricted_eligible"] == 4
     assert set(quality["selected_ids"]) == set(IDS)
     assert set(quality["selected_ids"]) == {r["station_id"] for r in quality["ranking"][:4]}
     assert len(summary["rows"]) == 14

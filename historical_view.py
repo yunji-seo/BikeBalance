@@ -193,15 +193,21 @@ def render():
                  "There is no vehicle routing, travel delay, operator-move model or rider diversion. "
                  "Summer patterns omit October weather/events and unrecorded failures. Observed trips occurred "
                  "under actual operations, not under these hypothetical transfers.")
-        st.write("Coverage selection uses the full archive retrospectively. Only seven dates survive, including "
+        st.write("Coverage selection uses the full archive retrospectively. Only four dates survive the corrected capacity check, including "
                  "one weekend date. Conclusions apply to this selected four-station subnetwork and cannot validate "
                  "or overturn the original full-network fixed-stock October result.")
         try:
-            report = json.loads((gbfs.DATA / "replay_summary.json").read_text(encoding="utf-8"))
+            report = json.loads((gbfs.DATA / "replay_audit_summary.json").read_text(encoding="utf-8"))
             st.dataframe(pd.DataFrame(report["rows"]), hide_index=True, use_container_width=True)
             st.json(report["summaries"])
             st.caption("All eligible dates at budgets 12 and 20, with a matched fixed-stock control. "
                        "Difference = demand-aware minus Inventory MILP simulated losses; negative favors demand-aware. "
                        "Both favorable and unfavorable results are retained.")
+            st.warning("Audit correction: capacity changes are dated when first observed. Three formerly admitted "
+                       "dates (October 8, 14 and 19) fail this rule. The original seven-date experiment below "
+                       "is preserved as superseded evidence, including the unfavorable October 14 result; "
+                       "it is not the current eligible sample.")
+            original = json.loads((gbfs.DATA / "replay_summary.json").read_text(encoding="utf-8"))
+            st.dataframe(pd.DataFrame(original["rows"]), hide_index=True, use_container_width=True)
         except (OSError, ValueError) as exc:
             st.warning(f"Saved experiment summary unavailable: {exc}")

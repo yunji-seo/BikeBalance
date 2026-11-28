@@ -1,5 +1,7 @@
 # Historical Replay protocol — frozen before strategy evaluation
 
+**Audit clarification, November 28, 2026:** the unchanged rule "no observed capacity change during the preceding 15 minutes" must date a detected change at the newly collected record, not at its predecessor. Correcting that implementation removes October 8, 14 and 19 from the original seven-date sample. The rule and candidate grid were not relaxed or selected using losses. Because this correction occurred after outcomes were known, the corrected analysis is a transparent reanalysis, not a new preregistered independent test. Original results remain intact; [current and superseded findings](historical-replay.md) are distinguished explicitly.
+
 Stable starting point: Live Planning `6bdcdd6`, published on `live-rebalancing-planning`. Historical work uses `historical-replay`. Existing October results will not be overwritten.
 
 ## Eligibility established before outcome analysis

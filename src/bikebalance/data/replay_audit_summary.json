@@ -1,0 +1,161 @@
+{
+  "summaries": {
+    "actual": {
+      "12": {
+        "periods": 4,
+        "dates": 4,
+        "mean": 0.0,
+        "sd": 0.0,
+        "p05": 0.0,
+        "p95": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "better": 0,
+        "tied": 4,
+        "worse": 0
+      },
+      "20": {
+        "periods": 4,
+        "dates": 4,
+        "mean": 0.0,
+        "sd": 0.0,
+        "p05": 0.0,
+        "p95": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "better": 0,
+        "tied": 4,
+        "worse": 0
+      }
+    },
+    "fixed": {
+      "12": {
+        "periods": 4,
+        "dates": 4,
+        "mean": 0.25,
+        "sd": 1.2583057392117916,
+        "p05": -0.85,
+        "p95": 1.6999999999999993,
+        "bootstrap_95": [
+          -0.75,
+          1.5
+        ],
+        "better": 1,
+        "tied": 2,
+        "worse": 1
+      },
+      "20": {
+        "periods": 4,
+        "dates": 4,
+        "mean": 0.25,
+        "sd": 1.2583057392117916,
+        "p05": -0.85,
+        "p95": 1.6999999999999993,
+        "bootstrap_95": [
+          -0.75,
+          1.5
+        ],
+        "better": 1,
+        "tied": 2,
+        "worse": 1
+      }
+    }
+  },
+  "periods": 4,
+  "budgets": [
+    12,
+    20
+  ],
+  "cohort": [
+    "0208190e-851c-417d-8bc7-1b218db97fbf",
+    "70f20fcb-8e63-4015-9007-b97c525ab0a9",
+    "f834a7d1-0de8-11e7-991c-3863bb43a7d0",
+    "f83513a7-0de8-11e7-991c-3863bb43a7d0"
+  ],
+  "rows": [
+    {
+      "issue_utc": "2026-10-02T01:00:00+00:00",
+      "budget": 12,
+      "actual_total_bikes": 19,
+      "actual_total_capacity": 79,
+      "actual_seconds": 0.21192409994546324,
+      "capacity_changed": 2,
+      "actual_difference": 0.0,
+      "fixed_difference": 0.0
+    },
+    {
+      "issue_utc": "2026-10-02T01:00:00+00:00",
+      "budget": 20,
+      "actual_total_bikes": 19,
+      "actual_total_capacity": 79,
+      "actual_seconds": 0.3981368000386283,
+      "capacity_changed": 2,
+      "actual_difference": 0.0,
+      "fixed_difference": 0.0
+    },
+    {
+      "issue_utc": "2026-10-06T21:45:00+00:00",
+      "budget": 12,
+      "actual_total_bikes": 4,
+      "actual_total_capacity": 78,
+      "actual_seconds": 0.2509769999887794,
+      "capacity_changed": 4,
+      "actual_difference": 0.0,
+      "fixed_difference": 0.0
+    },
+    {
+      "issue_utc": "2026-10-06T21:45:00+00:00",
+      "budget": 20,
+      "actual_total_bikes": 4,
+      "actual_total_capacity": 78,
+      "actual_seconds": 0.1777023000176996,
+      "capacity_changed": 4,
+      "actual_difference": 0.0,
+      "fixed_difference": 0.0
+    },
+    {
+      "issue_utc": "2026-10-09T15:00:00+00:00",
+      "budget": 12,
+      "actual_total_bikes": 42,
+      "actual_total_capacity": 80,
+      "actual_seconds": 0.4015120000112802,
+      "capacity_changed": 3,
+      "actual_difference": 0.0,
+      "fixed_difference": 2.0
+    },
+    {
+      "issue_utc": "2026-10-09T15:00:00+00:00",
+      "budget": 20,
+      "actual_total_bikes": 42,
+      "actual_total_capacity": 80,
+      "actual_seconds": 0.36397539998870343,
+      "capacity_changed": 3,
+      "actual_difference": 0.0,
+      "fixed_difference": 2.0
+    },
+    {
+      "issue_utc": "2026-10-17T20:45:00+00:00",
+      "budget": 12,
+      "actual_total_bikes": 19,
+      "actual_total_capacity": 80,
+      "actual_seconds": 0.19731469999533147,
+      "capacity_changed": 4,
+      "actual_difference": 0.0,
+      "fixed_difference": -1.0
+    },
+    {
+      "issue_utc": "2026-10-17T20:45:00+00:00",
+      "budget": 20,
+      "actual_total_bikes": 19,
+      "actual_total_capacity": 80,
+      "actual_seconds": 0.1671270999358967,
+      "capacity_changed": 4,
+      "actual_difference": 0.0,
+      "fixed_difference": -1.0
+    }
+  ]
+}

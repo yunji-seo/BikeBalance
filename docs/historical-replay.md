@@ -1,5 +1,28 @@
 # Historical Replay with actual historical starting inventories
 
+## Current audit correction — November 28, 2026
+
+The independent audit found that a detected capacity change was incorrectly timestamped at the **preceding** observation. Across a long collection gap, a change first reported two minutes before issue could therefore pass the preceding-15-minute stability rule. Both reconstruction and the vectorized calendar now date changes at the new observation. The first row has no comparator and is not itself a detected change. Boundary tests cover 120, 900 and 901 seconds.
+
+Reprocessing the same pinned archive and unchanged candidate grid gives **0/84** and **0/1,792** eligible full-network states and **4/1,792** restricted states. The same four station IDs remain selected. Individual eligible counts are One Kendall Square **364**, Main/Albany **343**, University Park **334**, and Harvard/Greene-Rose **317**. Candidate issues with a preceding capacity change increase from 1,755 to **1,766**. Other raw-record diagnostics are unchanged.
+
+| Eligible local issue (2026, EDT) | Actual bikes / capacity | Inventory MILP losses | Demand-aware losses | Matched fixed-stock demand-aware minus MILP |
+|---|---:|---:|---:|---:|
+| October 1, 21:00 | 19 / 79 | 0 | 0 | 0 |
+| October 6, 17:45 | 4 / 78 | 0 | 0 | 0 |
+| October 9, 11:00 | 42 / 80 | 0 | 0 | +2 |
+| October 17, 16:45 | 19 / 80 | 0 | 0 | −1 |
+
+Losses are simulated counterfactual requests, **not observed rider failures**. These columns match at budgets 12 and 20; all eight actual-state runs and eight matched controls were executed again. Actual-state paired differences are all zero; the descriptive bootstrap interval [0, 0] does not demonstrate population equivalence. The matched control has one improvement, two ties and one worse result, mean **+0.25**, date-bootstrap interval **[−0.75, 1.50]**. Four retrospectively coverage-selected dates, including only one weekend date, cannot support a general service-benefit claim. Actual-state calculations took 0.167–0.402 seconds on the audit machine; timings are not guarantees.
+
+October 8, 14 and 19 are now ineligible. This removes both a favorable matched-control case and the unfavorable actual-state October 14 case by the same data-quality rule. Original evidence is preserved byte-for-byte in [replay_results.json](../analysis/replay_results.json) and [replay_summary.json](../src/bikebalance/data/replay_summary.json), including October 14. The dashboard explicitly distinguishes it from the corrected sample. Outcomes at the four surviving dates are unchanged; a regression test compares every strategy summary in both conditions.
+
+Current outputs are [replay_audit_results.json](../analysis/replay_audit_results.json), [replay_audit_summary.json](../src/bikebalance/data/replay_audit_summary.json), and [replay_quality.json](../src/bikebalance/data/replay_quality.json). Run `python analysis/replay_study.py` to regenerate these without overwriting the original reports. The code correction implements the original rule; this reanalysis occurred after outcomes were known and is not a new preregistered experiment. See [the independent audit](final-audit.md) for verification.
+
+## Preserved original milestone report — superseded eligibility
+
+**Everything below records the earlier seven-date implementation and its original verification.** Its eligible counts, results and October 14 browser example must not be presented as current admissible replay evidence. Original coverage is embedded in `analysis/replay_results.json`; standalone `replay_quality.json` now contains corrected coverage.
+
 Historical Replay is complete as a **restricted four-station workflow**. A full 18-station replay would not meet the frozen quality criteria. The dashboard therefore offers only seven eligible historical dates/times for one fixed coverage-selected subset; it never fills missing inventories or presents a partial network as complete.
 
 The [protocol](historical-replay-protocol.md) was committed before strategy evaluation (`83ff036`); the coverage-based fallback was recorded before examining policy outcomes (`a5445ec`). Live Planning remains preserved at `6bdcdd6` and was successfully published to `origin/live-rebalancing-planning` before this branch began.

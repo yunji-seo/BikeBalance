@@ -103,7 +103,10 @@ class AvailabilityArchive:
         for group in self.groups.values():
             changed = group[["usable_capacity", "nominal_capacity"]].ne(
                 group[["usable_capacity", "nominal_capacity"]].shift()).any(axis=1)
-            group["prior_capacity_seen"] = group.seen.shift().where(changed).ffill()
+            # A change is first known at the NEW observation, not the preceding
+            # one. Backdating it across a long gap could admit a recent change.
+            changed.iloc[0] = False  # the first observation has no comparator
+            group["capacity_change_seen"] = group.seen.where(changed).ffill()
         self.times = {key: group.seen.dt.as_unit("ns").astype("int64").to_numpy()
                       for key, group in self.groups.items()}
 
@@ -130,7 +133,7 @@ class AvailabilityArchive:
                 continue
             row = group.iloc[right-1]
             latest.append(row)
-            if pd.notna(row.prior_capacity_seen) and row.prior_capacity_seen >= issue - pd.Timedelta(seconds=STABILITY_SECONDS):
+            if pd.notna(row.capacity_change_seen) and row.capacity_change_seen >= issue - pd.Timedelta(seconds=STABILITY_SECONDS):
                 unstable += 1
         missing = len(self.ids) - len(latest)
         frame = pd.DataFrame(latest)
@@ -184,7 +187,7 @@ class AvailabilityArchive:
         a["stale"] = (~a.age.between(0, MAX_AGE)
                       | ~(a.issue-a.seen).dt.total_seconds().between(0, MAX_AGE)).astype(int)
         a["bad"] = a.invalid.ne("").astype(int)
-        a["unstable"] = a.prior_capacity_seen.ge(a.issue-pd.Timedelta(seconds=STABILITY_SECONDS)).astype(int)
+        a["unstable"] = a.capacity_change_seen.ge(a.issue-pd.Timedelta(seconds=STABILITY_SECONDS)).astype(int)
         grouped = a.groupby("issue")
         c = grouped.agg(count=("station_id", "size"), stale=("stale", "sum"), invalid=("bad", "sum"),
                         unstable_capacity=("unstable", "sum"), max_age_seconds=("age", "max"))

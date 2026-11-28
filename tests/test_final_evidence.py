@@ -62,3 +62,23 @@ def test_reversal_contributions_reconcile_with_the_retained_result():
         assert all(x["actual_moves"] == x["net_half_l1"] and x["total_stock"] == 135
                    for x in row["budget_checks"].values())
     assert np.mean([p["difference"] for p in r["budget_diagnostics"]["20"]["paired"]]) > 0
+
+
+def test_corrected_replay_preserves_superseded_and_unfavorable_evidence():
+    original = json.loads((ROOT / "analysis/replay_results.json").read_text())
+    corrected = json.loads((ROOT / "analysis/replay_audit_results.json").read_text())
+    brief = json.loads((ROOT / "src/bikebalance/data/replay_audit_summary.json").read_text())
+    assert len(original["records"]) == 14 and len(corrected["records"]) == 8
+    assert {r["date"] for r in corrected["records"]} == {
+        "2026-10-01", "2026-10-06", "2026-10-09", "2026-10-17"}
+    assert original["summaries"]["actual"]["12"]["worse"] == 1
+    assert brief["summaries"] == corrected["summaries"]
+    assert brief["periods"] == 4
+    for budget in ("12", "20"):
+        assert corrected["summaries"]["actual"][budget]["tied"] == 4
+        assert corrected["summaries"]["fixed"][budget]["worse"] == 1
+    prior = {(r["date"], r["budget"]): r for r in original["records"]}
+    for row in corrected["records"]:
+        for condition in ("actual", "fixed"):
+            for strategy, result in row[condition].items():
+                assert result["summary"] == prior[row["date"], row["budget"]][condition][strategy]["summary"]
