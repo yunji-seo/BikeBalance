@@ -1,8 +1,6 @@
 # Observed availability and empirical validation
 
-This milestone adds **Observed Availability** to the dashboard. The prior Live
-Planning, Historical Replay, four-station example, midpoint comparison and October
-results are preserved. It adds observational model checking, not a new optimizer.
+Inspect recorded station inventories and compare forecast point states with persistence.
 
 ## Workflow and provenance
 
@@ -176,29 +174,3 @@ The original **468-observation validation is unchanged** and uses a different
 eligibility/sample definition; numerical differences are not evidence of regression.
 No observed empty/full state is described as a failed transaction, and no hypothetical
 rebalancing gain is presented as observed.
-
-## Verification and runtime
-
-The complete frozen analysis took **63.16 seconds**, including source verification,
-coverage statistics and model loading. Point-pair selection, prediction and scoring
-took **27.68 seconds**. Dashboard comparisons read the saved artifact; changing filters
-does not rerun the study or refit a model. Runtime is machine-dependent.
-
-Final regression suite: **376 passed in 63.67 seconds** (345 prior + 31 new).
-`pip check` reports no broken requirements. The new tests exercise invalid/latest selection, temporal
-precision, nearest-time ties, unsupported gaps, capacity changes, interval assignment,
-point versus ever-empty semantics, linked same-station trips, future-stock isolation,
-source hashes, paired scoring and repeated dashboard interactions.
-
-The actual dashboard was inspected at `http://127.0.0.1:8529/`: verified source
-loading, observed/rejected markers, date selection, the 5-to-10-minute sensitivity
-control, prominent admitted/unknown minutes, coverage and exclusion diagnostics,
-the explicit eligible-date shortcut, forecast-versus-observation/persistence charts
-and demand-group controls. Source preparation took **9.61 seconds** initially and
-**3.91 seconds** after a final server restart; subsequent interactions reused the
-in-memory archive. The final restart ensured imported UI changes were actually
-loaded before inspection. Single-point chart axes and overlapping symbols were
-corrected during visual review. The four-station example still shows 6 bike-km for
-MILP versus 10 for Greedy. Live Planning/Historical Replay mode transitions are
-also covered by the regression suite. Prior numerical modules and saved experiment
-artifacts have no differences from the `historical-replay` baseline.

@@ -1,6 +1,6 @@
 # Live Rebalancing Planning
 
-This milestone adds one current-data planning workflow. The stable `final-demand-integration` branch remains at `c13d00c4cb724d0c4ad977c5df097de48cbe0654`; development is isolated on `live-rebalancing-planning`. No original analytical artifacts or historical evaluation protocols are changed.
+Plan hypothetical transfers from validated current inventories and historical demand paths.
 
 ## Dashboard workflow
 
@@ -51,32 +51,6 @@ Inventory MILP stages have two-second limits. Live service search has a **12-sec
 
 Planning and independent scoring seconds are reported per method. Total computation also includes forecast creation and validation, excluding first-use model preparation and network retrieval. A MILP backend failure is shown as no validated plan, not relabeled No Action; other strategies remain available when safe.
 
-## Executed verification
-
-The offline suite passes **316 tests in 17.53 seconds** (278 preserved + 38 live tests); `pip check` reports no broken requirements. It covers successful GBFS admission, outage/stale/incomplete/closed/physically invalid feeds, corrupt training downloads/cache, endpoint normalization and training cutoff, midnight/DST behavior, zero and binding budgets, all-plan bike conservation, common-path rescoring, input identity, post-solve expiry, time limits, infeasible solver reports, refresh/budget/radio interactions, fallback disabling, both maps, and legacy saved/four-station modes.
-
-The actual public feed was retrieved on **November 26, 2026, 23:28 EST**. All 18 stations passed, with 42 available bikes and 338 available docks. Source feed time was 23:26:34 EST. The reproducible aggregate record is [live-verification.json](live-verification.json).
-
-| Budget | Total calculation | Service result | Service bikes moved | Service bike-km | Simulated unmet total (No Action → service) |
-|---:|---:|---|---:|---:|---:|
-| 0 | 0.132 s | Global bound, unique stock | 0 | 0 | 4.1875 → 4.1875 |
-| 12 | 5.667 s | One-bike local optimum | 12 | 8.286682 | 4.1875 → 1.1875 |
-| 20 | 9.618 s | One-bike local optimum | 17 | 11.671912 | 4.1875 → 0.875 |
-
-Model preparation from the verified local archive took 2.699 seconds; feed retrieval took 0.714 seconds. Runs used 16 matching historical paths. Each budget run issued its forecast at its own current second; common conditions apply **within** each strategy comparison. These late-evening timings and estimates are a smoke check, not a benchmark for every demand period or evidence of realized operational benefit. All stations were below half capacity, so Greedy and Inventory MILP correctly had no surplus donors and moved zero bikes. Demand-aware search can still redistribute scarce stock.
-
-The uncached public download was also executed separately: 22,461,227 bytes downloaded and checksum-verified in 2.70 seconds. That timing is network-dependent and is not included in the table above.
-
-**Actual browser verification:** the running Streamlit dashboard at `http://127.0.0.1:8527/` retrieved the real feed, generated budget-12 plans, changed to zero (removing the previous result), generated the zero-transfer plan with its global-bound status, then regenerated at 12. Both the observed station map and transfer-arrow map rendered. Recommended transfer rows, observed inventory columns, forecast/post-transfer table, status and horizon labels were visually inspected. One missing map argument was found during this inspection, fixed, and covered by an explicit two-map AppTest assertion. The local server was restarted to verify the corrected code, then left open on a generated plan. Offline failure paths are exercised by injected-feed tests, not by disguising historical data as live in the browser.
-
-To repeat the optional real-feed check from the repository root:
-
-```powershell
-.\.venv\Scripts\python.exe examples/live_planning_check.py
-```
-
-It writes ignored local aggregate evidence by default and fails if a fresh complete live feed is unavailable. No manual command is needed to use the dashboard.
-
 ## Remaining limits
 
 - Historical summer completed-trip patterns do not adjust for winter, Thanksgiving/other holidays, weather, events or current trends. Failed demand is unobserved and completed trips are censored.
@@ -84,4 +58,3 @@ It writes ignored local aggregate evidence by default and fails if a fresh compl
 - Available bike types are pooled; disabled equipment is excluded. Bike-km is a straight-line movement-cost proxy.
 - Local search may stop early or reach only a local optimum. Runtime depends on path volume, hardware and solver behavior.
 - A complete 18-station live cohort and the pinned historical source must remain accessible; no silent partial or historical substitute.
-- The milestone makes no changes to the four-station example, midpoint comparison, September reversal or October validation conclusions.

@@ -4,7 +4,7 @@ The dashboard now integrates the preselected midpoint example at budgets 12 and 
 
 ## Protocol and separation of evidence
 
-The [protocol](../DEVELOPMENT.md) was committed at `d47e624` before fetching October outcomes. The demonstration was already selected at midpoint; September data had already been explored and are not a new independent test. Model structure, search limits, budgets, times of day and evaluation dates were frozen before October inspection. No model was selected or retuned using the new results.
+The [protocol](../docs/october-protocol.md) was committed at `d47e624` before fetching October outcomes. The demonstration was already selected at midpoint; September data had already been explored and are not a new independent test. Model structure, search limits, budgets, times of day and evaluation dates were frozen before October inspection. No model was selected or retuned using the new results.
 
 August 3–31 completed trips train station/clock weekday/weekend windows. The service optimizer receives only those August paths. Every strategy then faces exactly the same October paths, starting bikes and usable docks. The test includes all October 1–28 dates at 08:00, 13:53:54 and 17:00 Cambridge time: 20 weekdays and eight weekend days, 84 periods per budget. Searches are grouped by weekday/weekend and clock, so six fitted service plans are evaluated at each budget. August contributes 21 weekday or eight weekend matching paths.
 
