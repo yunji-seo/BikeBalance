@@ -6,9 +6,9 @@ BikeBalance is my MIT 1.125 Agentic Engineering term project. It studies bicycle
 
 **Live Planning** now retrieves current inventories and generates new 60-minute demand-aware plans directly in the dashboard. [Workflow, validation and limitations](docs/live-planning.md)
 
-**Historical Replay** reconstructs eligible past inventories and evaluates new plans on the exact subsequent observed trip path. Full-network quality checks yielded no eligible states, so this mode explicitly uses one coverage-selected **four-station subset at seven October times**. [Coverage, workflow and complete findings](docs/historical-replay.md)
+**Historical Replay** reconstructs eligible past inventories and evaluates new plans on the exact subsequent observed trip path. Full-network quality checks yielded no eligible states, so this mode explicitly uses one coverage-selected **four-station subset at four October times**. The final audit corrected capacity-change timing; the original seven-date evidence remains preserved and labeled superseded. [Coverage, workflow and complete findings](docs/historical-replay.md)
 
-The [final validation report](analysis/final.md), [feedback response and readiness assessment](docs/final-readiness.md), [presentation walkthrough](docs/final-demo.md), and [development record](DEVELOPMENT.md) describe the completed final stretch.
+The [independent final audit](docs/final-audit.md), [final validation report](analysis/final.md), [feedback response and readiness assessment](docs/final-readiness.md), [3:30 presentation walkthrough](docs/final-demo.md), and [development record](DEVELOPMENT.md) describe the completed project.
 
 ## Features
 
@@ -37,7 +37,7 @@ Open the local URL printed by Streamlit. On macOS/Linux, create the environment 
 
 For current planning, select **Live Planning → Refresh live inventories**, set **Transfer budget**, then **Generate live plans**. First use automatically prepares the frozen August model from a checksum-verified 22 MB public download (or existing verified analysis input). The raw archive stays in ignored local storage; later runs reuse the model in memory. Live feeds still require network access. Inspect a strategy's transfers, post-transfer inventory and map. Refreshing or changing the budget clears the previous result. Data older than 15 minutes, missing stations or failed service/physical checks disable planning; the archive is never silently substituted into this mode.
 
-For past conditions, select **Historical Replay → Load historical replay data**, choose an eligible date/time and budget, then **Generate replay plans**. Missing sources download automatically (about 66 MB including training data); subsequent calculations use cached verified data. All four strategies use the same actual historical starting observations and subsequent trip path. No future trips enter optimization. The seven-date experiment retained every outcome: demand-aware tied Inventory MILP on six dates and was worse on one. These restricted results cannot be generalized to the original 18-station network.
+For past conditions, select **Historical Replay → Load historical replay data**, choose an eligible date/time and budget, then **Generate replay plans**. Missing sources download automatically (about 66 MB including training data); subsequent calculations use cached verified data. All four strategies use the same actual historical starting observations and subsequent trip path. No future trips enter optimization. After the audit correction, demand-aware ties Inventory MILP on all four eligible dates at both budgets; this small selected sample establishes neither equivalence nor operational benefit. The superseded seven-date report, including its unfavorable October 14 result, is retained separately. These restricted results cannot be generalized to the original 18-station network.
 
 The default Cambridge view uses a 12-bike budget. Edit targets or the budget, then select **Run all strategies**. **Plan details** contains the transfer map and tables; **MILP solver status** explains the numerical result. The sidebar's **Four-station example** demonstrates why nearest-pair Greedy can use more distance than MILP. [Dashboard walkthrough and inventory methods](docs/inventory.md)
 
@@ -95,6 +95,8 @@ The broader frozen October evaluation covers **28 dates × three times of day**,
 
 ## Testing and reproducibility
 
+The independent final audit passes **383 tests**, extending the **378-test** UI/UX milestone. Clean-install results, corrected replay evidence and regression checks are recorded in [the audit report](docs/final-audit.md#verification). Earlier milestone counts below are historical records.
+
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -q
 .\.venv\Scripts\python.exe -m bikebalance
@@ -148,8 +150,8 @@ Use **Find a workspace** in the sidebar to browse Planning, Analysis and About d
 
 For current planning, choose **Planning → Live Planning**, refresh inventories, set the maximum bikes moved, then generate plans. Expand observed inventory details when needed. Refreshing data or changing a budget/date invalidates the earlier plan; generate again to compare the new inputs. Retrieval errors remain visible with retry guidance. On narrow screens, collapse the sidebar with its arrow; scroll wide tables horizontally or use their fullscreen control.
 
-The completed UI milestone passes **378 tests** and preserves all numerical methods and experimental artifacts. See the [browser checks, runtime evidence and remaining limitations](docs/ui-polish.md).
+The completed UI milestone passed **378 tests** without changing numerical methods or experimental artifacts. The subsequent independent audit passes **383 tests** and corrects historical admission while retaining the original evidence. See the [browser milestone](docs/ui-polish.md) and [final audit](docs/final-audit.md).
 
 ![Live planning metrics and hypothetical transfers](docs/screenshots/live-planning.jpg)
 
-Captured November 27, 2026; this is an example plan, not a current feed. Also see [Historical Replay](docs/screenshots/historical-replay.jpg) and [Observed Availability validation](docs/screenshots/model-validation.jpg) screenshots for presentation.
+Captured November 27, 2026; this is an example plan, not a current feed. Also see the [superseded Historical Replay screenshot](docs/screenshots/historical-replay.jpg) and [Observed Availability validation](docs/screenshots/model-validation.jpg). The replay screenshot shows October 14, which fails the corrected eligibility rule; preserve it as historical evidence, not a current admissible replay for presentation.

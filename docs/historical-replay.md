@@ -62,7 +62,7 @@ Rejection counts overlap. Missing stations refer to no prior collected row in th
 
 Collector-minus-provider lag ranges from **11 to 1,051 seconds**, median **93**, 95th percentile **157**. There are **7,331 station/provider-time groups with differing stock counts**. Thus a reused provider timestamp is not proof of a simultaneous unchanged inventory. Per-station median collection gaps range from **61–238 seconds**; station-specific 95th-percentile gaps range from **481–9,486 seconds**. The archive contains **69,893 adjacent usable-capacity changes** across the 18 station histories. These arithmetic capacity changes may reflect equipment changes, asynchronous updates or inconsistent reporting; they do not establish operator maintenance actions.
 
-Complete station-level diagnostics and the seven accepted timestamps are in [replay_quality.json](../src/bikebalance/data/replay_quality.json). Source URLs, original retrieval information and exact hashes are in [replay_sources.json](../src/bikebalance/data/replay_sources.json), copied from the prior frozen input manifest. Raw archives and individual rides remain excluded from Git.
+The original station-level diagnostics and seven accepted timestamps are preserved in the `coverage` field of [replay_results.json](../analysis/replay_results.json); [replay_quality.json](../src/bikebalance/data/replay_quality.json) now holds the corrected four-time calendar. Source URLs, original retrieval information and exact hashes are in [replay_sources.json](../src/bikebalance/data/replay_sources.json), copied from the prior frozen input manifest. Raw archives and individual rides remain excluded from Git.
 
 ## Reconstruction and selection rules
 

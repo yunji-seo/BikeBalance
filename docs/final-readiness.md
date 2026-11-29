@@ -1,61 +1,56 @@
-# Final readiness and midpoint feedback response
+# Final readiness and instructor-feedback checklist
 
-## Assignment basis
+Updated November 28, 2026 after the independent audit of `final-dashboard-polish` at `bec769f463a9df1e0a89ac4bb86cd38c0da223c7`. Current work is on `independent-final-audit`; the completed source branch and `main` are preserved. The [audit report](final-audit.md) is the current verification authority; earlier milestone counts are historical records.
 
-Recovered from the course's original Term Project text and the `Design BikeBalance architecture` chat, not inferred from midpoint feedback alone. The final requires a completed project, a GitHub repository with source/build inputs, a README covering purpose/install/design/external resources, and a concise demonstration. Grading dimensions are scope/sophistication, design/technical quality, functionality/reliability, user experience, documentation/reproducibility, presentation, and effort/craftsmanship. The initial proposal and instructor comments also require the small hand-checkable optimum, precise greedy rule, binding/unreachable/zero-budget cases, truthful solver status and reproducibility under ties.
+**Recommendation: GO for submission of the corrected audit revision, with the final video still to be recorded and submitted.** No unresolved Critical or High defect was identified in the examined scope. This is readiness for a bounded educational project, not certification of operational transportation benefit.
 
-## Feedback coverage
+## Original assignment and proposal
 
-| Feedback | Implementation or experimental evidence |
+The original course Term Project text, proposal script, development plan and instructor feedback were recovered from the project context and read directly. The proposal concerned 15–20 Cambridge stations, editable floor-half usable-capacity targets, a movement budget, lexicographic balance/distance optimization, deterministic Greedy and a visual comparison. Forecasting and routing were originally excluded. Later feedback requested an integrated demand scenario, broader held-out evaluation and observed-availability checks; the forecasting extension addresses that feedback. Truck routing remains outside scope. The assignment permits changes from the proposal and prioritizes completion and refinement.
+
+The course requires a completed working project, GitHub source/build inputs, a README explaining purpose, installation, operation, design and resources, and a concise final demonstration. The owner's requested duration is approximately 3:30, covering the problem, technology, code, working behavior, strongest results and important limits, rather than every feature.
+
+## Grading criteria
+
+| Original grading dimension | Status | Concrete evidence |
+|---|---|---|
+| Scope, complexity and sophistication | Complete | Exact two-stage inventory MILP; linked-trip simulation; local service search; live data, strict replay and empirical state validation. No new algorithms added during audit. |
+| Design and technical quality | Complete | Immutable scenarios; independent physical validators; numerical solver guards; separate ingestion, forecasting, planning, scoring and presentation. Audit corrected capacity admission and reproducibility defects. |
+| Functionality and reliability | Verified | Fresh CPython 3.12 environment, complete tests, examples, actual dashboard across six workspaces, zero-budget and changed-input checks; controlled failure tests. [Verification](final-audit.md#verification) |
+| User experience | Complete | Grouped navigation, progress/error/retry states, plan invalidation, map keys, provenance labels and horizontal tables. Desktop and compact browser inspection; dense tables favor desktop. |
+| Documentation and reproducibility | Complete | README, pinned dependencies/sources, runnable studies, aggregate artifacts, attribution and current audit. Original evidence preserved separately from corrected replay. |
+| Presentation | Prepared; owner delivery pending | [210-second walkthrough](final-demo.md) covers problem, stack, code, live behavior, numerical example, reversal and limits. Recording/upload remain owner actions. |
+| Effort and craftsmanship | Complete | Live Planning, Historical Replay, Observed Availability and UI/UX milestones; independent reproduction and correction of a defect missed by 378 prior tests. |
+
+## Instructor feedback
+
+| Feedback from proposal or midpoint | Response and evidence |
 |---|---|
-| Preserve the understandable four-station example | Original scenario, diagram and 10-versus-6 bike-km result preserved; browser and regression checks pass. |
-| Bring one demand-aware scenario into the dashboard before interface expansion | New **Demand-aware comparison** reuses the midpoint stock and plans; no new application framework or forecasting model. |
-| Compare balance, service and movement at two budgets | Budgets 12/20 expose deviation, simulated pickup/return losses, movement cost and actual bikes moved together. Four policies share initial stock and evaluation paths; different target restrictions are disclosed. |
-| Show forecast, station-level moves and inventory | August-only forecast, initial/post-transfer/expected-ending inventory, transfer table and offline map in the same view. |
-| Pick a scenario where balance and service point to different moves | At B=12 service worsens deviation 55→65 while reducing simulated losses 1.50→1.25 and increasing distance. Preselected September illustration explicitly separated from fresh evidence. |
-| Preserve cancellation of linked returns | Production simulator unchanged; existing cancellation/ledger tests retained and diagnostic ablation kept in analysis only. |
-| Evaluate more held-out periods with honest uncertainty | Frozen October 1–28 × three clocks × two budgets; August-only optimization, paired paths, date-bootstrap intervals, group breakdowns and all five worse budget-period outcomes retained. |
-| Investigate the larger-budget reversal | Reproduced exactly; per-date/station attribution, forecast differences, half-window refits, search-limit/warm-start sensitivity, objective checks, budget reconstruction and linked-endpoint ablation. [Evidence](../analysis/final.md) |
-| Compare simulation with observed availability | Fresh October diagnostic: 468 eligible pairs of 1,008; predicted point-state Brier vs persistence; underprediction and coverage bias stated. |
-| Distinguish simulated shortages, observed availability and actual rider failures | Dashboard warning/captions and reports distinguish all three. No observed failure counts are claimed. |
-| Explain operational assumptions concisely | Dashboard assumptions plus README: pre-horizon moves, distance proxy, local search, censored completed trips, missing operator moves/diversion and fixed usable capacity. |
-| Preserve modular optimization/validation/presentation | Small shared experiment-scoring adapter restores original display targets after physical validation; presentation imports core APIs; existing optimizers/simulator retained. |
+| John: verify capacity/live fields | GBFS checks freshness, IDs, stock/service flags and usable versus nominal capacity. Live feed accepted all 18 stations during audit. Historical stability now uses the time a change is first observed. |
+| John/Abel: hand-checkable optimum, binding/unreachable targets, zero budget, already balanced | Four-station 6-versus-10 result; analytic movement bound; exhaustive tiny cases and edge tests. Browser zero-budget plans conserve stock and move zero bikes. |
+| Abel: precise Greedy and common limits | Deterministic nearest admissible pair, documented ties, donor/receiver and budget limits; same attainable balance as MILP, potentially worse distance. |
+| Abel: reproducibility under solver ties | Feasibility/objectives independently evaluated; identical transfer ordering is not promised across solver versions. |
+| John: distinguish balance/service and solver guarantees | Both metrics and their tradeoff shown; local service optimum is not called globally optimal; uncertified inventory results are not labeled proven. |
+| Midpoint: integrate demand before interface expansion | Saved comparison includes two budgets, station forecast/stock, maps and four policies; still available offline. |
+| Midpoint: show different balance/service moves | B=12 deviation 55→65 and simulated loss 1.50→1.25, with more distance. Explicitly a selected illustration, not representative evidence. |
+| Midpoint: preserve linked return cancellation | Failed internal pickup cancels return; boundary/traveling/undocked ledger tests retained. Production simulator unchanged by audit. |
+| John: preserve and investigate larger-budget reversal | B=20 evaluation 1.625 versus inventory 1.50 remains visible; sensitivity artifacts reproduced unchanged. |
+| John: more held-out periods and uncertainty | October 28 dates × three clocks, August-only planning, date-cluster bootstrap; all five worse budget-period cases retained. Fixed-stock assumption disclosed. |
+| Midpoint: compare observed availability | Earlier 468-pair diagnostic retained; stricter 58-pair check, persistence benchmark, duration sensitivity and unknown time shown. No observed failed-rider counts claimed. |
+| John: explain operational assumptions and keep modularity | Pre-horizon moves; distance proxy; operator moves/diversion/latent demand absent. Domain validation remains independent of views. |
 
-## Readiness against grading dimensions
+## Completed milestones
 
-| Dimension | Assessment and evidence |
+| Milestone | Final state |
 |---|---|
-| Scope, complexity and sophistication | Ready for bounded term-project claims: exact two-stage inventory MILP, independent verification, coupled simulation and local service search. Truck routing/dispatch remain outside scope. |
-| Design and technical quality | Ready: immutable scenarios, physical validators, separate scoring, versioned recipes, source hashes and disjoint fit/evaluation inputs. |
-| Functionality and reliability | Verified offline workflows and numerical regressions; fresh environment/clean-export results recorded below. Service view is intentionally saved analysis, not a live-demand planning interface. |
-| User experience | Browser-inspected inventory/demo/service modes, budget changes, maps and station tables. Horizontal tables offer full-screen/CSV; no additional feature platform. |
-| Documentation and reproducibility | README, locked dependencies, raw-source manifests, runnable study scripts, analytical JSON, development log and licensing notices. Raw history must be downloaded from providers to rerun studies. |
-| Presentation | Script and exact screen sequence in [final-demo.md](final-demo.md). The final video/live presentation remains to be rehearsed and delivered. |
-| Effort and craftsmanship | Completed the original roadmap's integration, replay, tests, second-date loader check, empirical follow-up and handoff, retaining unfavorable evidence. |
+| Live Planning | Current 18-station admission, August model, dynamic four-policy generation, zero budget, independent checks, timestamps, persistent errors and invalidation. Archive fallback cannot masquerade as a live plan. [Details](live-planning.md) |
+| Historical Replay | As-of observations, strict quality rules, exact subsequent trip path, four corrected eligible dates in one fixed four-station subset. Full-network eligibility zero. Superseded seven-date evidence retained. [Results](historical-replay.md) |
+| Observed Availability | 93,779 valid records, unknown time, conditional duration sensitivity and 58 stringent point-state comparisons; selected sample and uncertainty limits prominent. [Details](observed-availability.md) |
+| UI/UX polish | Six workspaces, grouped discovery, terminology, maps, progress and retry guidance. October 14 screenshot explicitly superseded. [Milestone](ui-polish.md) |
+| Independent audit | Code review, clean install, actual UI, numerical reproduction, capacity-timing fix, source-pin protection, standalone-study fix and current documentation. [Report](final-audit.md) |
 
-## Verification record (2026-11-26)
+## Handoff boundaries
 
-- Clean midpoint baseline: **253 passed**.
-- Integration milestone: **274 passed**, including service view, original-target deviation, artifact corruption and scenario recipe checks.
-- Fresh CPython 3.12 virtual environment installed successfully from `requirements.lock` and the local package; cached registry wheels were used. This checks a fresh environment, not an empty machine/package cache.
-- Browser: local app launched and inspected through the in-app browser. Verified demand B=12/B=20, the unfavorable message, rendered transfer map, station stock/forecast table, and preserved four-station 6/10 result. The initial sandbox server failed to bind; the approved localhost server outside the sandbox worked. No authentication or remote hosting is needed.
-- Second dated live loader check: all 18 stations validated from a live feed timestamped **2026-11-26 22:56:43 UTC**. The original October archive and all study inputs remained unchanged. This is a transient source check, not a new archived study scenario.
-- Original midpoint demo re-executed from hashed inputs; all original evaluation numbers reproduced. October final study and all eight reversal sensitivity runs executed successfully; all searches returned `local_optimum`.
+Submit or merge the audited branch deliberately; `main` is not silently updated. Saved comparisons and tests work offline after installation. First historical/live model use depends on verified external downloads. Freshness is checked on interaction, with no continuous polling. Verification used Windows/CPython 3.12; macOS/Linux and public hosting were not independently exercised.
 
-- Final full suite in the fresh environment: **278 passed in 25.01 seconds**; `pip check`: **No broken requirements found**. The scripted numerical examples also reproduce the certified 6/10 example and Cambridge budget results.
-- Clean Git source export of `9e6c3cf`, with no raw historical downloads: **278 passed in 16.00 seconds**. Package import was verified to resolve inside the export and both packaged budgets loaded. The first export check had six temporary-fixture setup errors because the custom test-cache parent did not exist; creating that harness directory resolved them without application changes.
-- Re-running the October fetch against cached files verified both pinned SHA-256 values and produced no tracked changes. `git diff --check` is clean. No raw/local data are tracked. The original optimization and production simulation files have no diff from the published midpoint baseline.
-
-## Git handoff
-
-The final work is on `final-demand-integration`, based on published `main` at `6bd32f2`:
-
-- `d47e624` — recover milestones and freeze the evaluation protocol.
-- `e1fdd1d` — integrate the demand comparison and validated scenario replay.
-- `9e6c3cf` — October validation, reversal diagnostics and final documentation.
-
-The final verification record is committed separately. This branch is prepared for review against `main`; there is no force push, unrelated change or automatic merge. The working repository is the existing `BikeBalance-publication` checkout. The older `BikeBalance` development history and synced project reference files are preserved.
-
-## Remaining boundaries
-
-There is no evidence of actual prevented failed rider transactions, synchronized network calibration, seasonal generalization or globally optimal service. These are limitations of the study, not missing implemented claims. No prospective multiweek collection or truck-route system has been added. The final presentation/submission is an owner action. Publishing the feature branch does not by itself merge it into `main` or deploy a public web service.
+The owner needs to record/rehearse the 3:30 video, confirm the GitHub revision used for grading and submit the links/video. No further feature implementation is recommended. Seasonal validity, latent demand, operator interventions and global service optimality remain research limitations, not completed empirical claims.

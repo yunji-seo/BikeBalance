@@ -1,5 +1,7 @@
 # Cambridge station demand and availability
 
+For the completed application and independent verification, start with the [final audit](../docs/final-audit.md). The pilot below is historical context. Current Historical Replay outputs are [replay_audit_results.json](replay_audit_results.json) and the packaged `replay_audit_summary.json`; `replay_results.json` preserves the superseded seven-date analysis. Running `replay_study.py` writes the corrected outputs and current coverage without overwriting that original evidence.
+
 **Use station-specific hour and weekday/weekend patterns as the first forecasting benchmark. Keep network-wide trip endpoints.** Across eight weeks, 85.6% of the 155,648 published rides touching the cohort by ID had one known endpoint outside it. Morning returns and evening pickups dominate on weekdays. A recent inventory report helped predict completed trips, and historical availability provides direct evidence of empty and full reports at all 18 stations. The archive leaves substantial gaps between observations.
 
 ## Study and findings

@@ -1,5 +1,7 @@
 # Final dashboard polish verification
 
+**Subsequent independent audit (November 28):** this document records the completed polish milestone at `bec769f`. Its seven-time replay sample and October 14 screenshot are superseded by the corrected capacity admission check. October 14 is no longer selectable; its unfavorable result is retained as historical evidence. See the [final audit](final-audit.md) and [corrected four-date results](historical-replay.md). Other screenshots describe captured examples, not current live stock.
+
 Completed November 28, 2026 on `final-dashboard-polish`, continuing checkpoint `93dfcad`. Browser observations were collected November 27–28. This milestone changes presentation and interaction feedback only.
 
 ## Before and after
@@ -56,11 +58,11 @@ These are individual local observations, not performance guarantees. The live sc
 ## Screenshots for review and presentation
 
 - [Live strategy metrics and transfer map](screenshots/live-planning.jpg)
-- [Historical replay, including an unfavorable demand-aware result](screenshots/historical-replay.jpg)
+- [Superseded historical replay: October 14 is now ineligible; unfavorable result preserved](screenshots/historical-replay.jpg)
 - [Observed availability model validation](screenshots/model-validation.jpg)
 
 Use these with their workspace caveats: transfers are hypothetical, shortages are simulated, and point-state observations do not measure failed rider transactions.
 
 ## Remaining limitations
 
-No blocking UI defect was found in the exercised workflows. Dense analytical tables still require horizontal scrolling or fullscreen on small displays; desktop is preferable for presentation. Initial downloads depend on external sources. Live data does not automatically poll: freshness is checked on interactions, and issue/observation times are displayed. Historical replay remains restricted to the defensible four-station, seven-time sample. Local search is not a global service certificate. Capacity changes, censored completed trips, limited observation coverage and unfavorable findings remain disclosed. This milestone does not change those scientific limits or add operational dispatch.
+No blocking UI defect was found in the exercised workflows. Dense analytical tables still require horizontal scrolling or fullscreen on small displays; desktop is preferable for presentation. Initial downloads depend on external sources. Live data does not automatically poll: freshness is checked on interactions, and issue/observation times are displayed. This milestone used a four-station, seven-time sample; the subsequent audit corrected eligibility to four times, as noted above. Local search is not a global service certificate. Capacity changes, censored completed trips, limited observation coverage and unfavorable findings remain disclosed. This milestone did not add operational dispatch.

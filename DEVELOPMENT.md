@@ -114,3 +114,13 @@ Verification: 377 tests passed in 29.22 seconds; pip check passed. Added navigat
 - No changes to `bikebalance/` or `analysis/` relative to the observed-availability baseline. The unfavorable October 14 replay and budget-20 saved comparison remain visible. No algorithms, scientific assumptions or saved experimental results were changed.
 
 The dashboard polishing milestone is complete. Remaining constraints are documented data/model limits and dense-table scrolling on small screens; course submission/recording and public hosting are separate from this repository delivery.
+
+## Independent final audit — November 28, 2026
+
+- Audited completed `bec769f` in a separate clone and branch, `independent-final-audit`; original branch and `main` preserved. Recovered the original assignment, proposal, design plan and instructor feedback directly from project context.
+- Found a substantive historical-admission defect missed by the prior 378 tests: capacity changes were dated at the preceding observation, admitting some recent changes after long gaps. Corrected detection time in both reconstruction and calendar. The same four stations now qualify at four dates rather than seven; full-network eligibility remains zero.
+- Re-executed all corrected actual-stock and matched-control runs. Actual-stock policies tie at all four dates. The matched control retains one favorable and one unfavorable date. Original seven-date artifacts and the unfavorable October 14 result are preserved, explicitly superseded; the original fixed-stock October, reversal and availability artifacts remain byte-identical.
+- Fixed final-only study execution without a pilot-created output directory, and prevented a missing pinned ZIP from silently switching to an unpinned CSV. Corrections and regression evidence are committed as `8ffe46c`.
+- Reproduced the saved dashboard, final October study, reversal investigation and strict availability study: all non-runtime fields match. Added three capacity-boundary cases, a pinned-source regression and an evidence-preservation regression; the suite passes **383 tests in 29.47 seconds**.
+- Verified the actual audit dashboard across six workspaces, real live refresh/generation, zero budgets, changed-input invalidation, corrected replay dates and observed-state controls. Existing screenshots/figures were inspected; the old replay screenshot is labeled superseded.
+- Updated the [final audit](docs/final-audit.md), [readiness/feedback checklist](docs/final-readiness.md), README and [3:30 demo](docs/final-demo.md). Final clean-export installation/testing and repository checks are recorded in [audit-verification.json](docs/audit-verification.json). No new algorithms, operating claims or project scope were introduced.

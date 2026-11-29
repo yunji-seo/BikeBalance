@@ -1,0 +1,273 @@
+{
+  "audit_date_local": "2026-11-28",
+  "local_document_links_checked": 108,
+  "broken_local_document_links": [],
+  "baseline_commit": "bec769f463a9df1e0a89ac4bb86cd38c0da223c7",
+  "code_commit": "8ffe46cb21fce9521cff2d635d1ede0387305a67",
+  "branch": "independent-final-audit",
+  "platform": "Windows, CPython 3.12.7",
+  "installation_command": "python -m pip install -r requirements.lock -e .",
+  "registry_wheel_cache_reused": true,
+  "baseline_suite": {
+    "passed": 378,
+    "seconds": 26.28
+  },
+  "corrected_working_suite": {
+    "passed": 383,
+    "seconds": 29.47
+  },
+  "targeted_regressions": {
+    "passed": 37,
+    "seconds": 10.79
+  },
+  "clean_export": {
+    "code_commit": "8ffe46cb21fce9521cff2d635d1ede0387305a67",
+    "fresh_virtual_environment": true,
+    "raw_archives_absent_at_start": true,
+    "dashboard_cache_absent_at_start": true,
+    "import_origin": {
+      "exit_code": 0,
+      "wall_seconds": 0.13703560002613813,
+      "resolves_inside_export": true
+    },
+    "pip_check": {
+      "exit_code": 0,
+      "wall_seconds": 2.5888222999637946
+    },
+    "full_suite": {
+      "exit_code": 0,
+      "wall_seconds": 51.3796593999723,
+      "passed": 383,
+      "pytest_seconds": 50.28
+    },
+    "module_example": {
+      "exit_code": 0,
+      "wall_seconds": 1.4280697000212967
+    },
+    "baseline_example": {
+      "exit_code": 0,
+      "wall_seconds": 1.9778934000059962
+    }
+  },
+  "reproduction": {
+    "build_dashboard": {
+      "completed": true,
+      "seconds": 30.577786699985154
+    },
+    "final_study": {
+      "completed": true,
+      "seconds": 214.62763030000497
+    },
+    "reversal_study": {
+      "completed": true,
+      "seconds": 101.34252009994816
+    },
+    "availability_study": {
+      "completed": true,
+      "seconds": 14.267045799992047
+    },
+    "artifacts": {
+      "src/bikebalance/data/service_demo.json": {
+        "non_runtime_equal": true
+      },
+      "analysis/final_results.json": {
+        "non_runtime_equal": true
+      },
+      "src/bikebalance/data/final_validation.json": {
+        "non_runtime_equal": true
+      },
+      "analysis/reversal_results.json": {
+        "non_runtime_equal": true
+      },
+      "src/bikebalance/data/availability_results.json": {
+        "non_runtime_equal": true
+      }
+    }
+  },
+  "preserved_artifacts": {
+    "analysis/final_results.json": {
+      "git_blob": "14ccdc0cdeecf649c50c870f6f0a42e43a83222c",
+      "unchanged_from_baseline": true,
+      "repository_sha256": "5c02243c152285f504080e67f8c46370ea2ccd71164d7d661cdd4b2a3f3a6ecd"
+    },
+    "analysis/reversal_results.json": {
+      "git_blob": "8556af248abe6de0f0c7314c5332cad540151c9c",
+      "unchanged_from_baseline": true,
+      "repository_sha256": "04d678135c4282fdb66e702d86cd14feded03b6e71e0ff7d8d4c7a17ccefd732"
+    },
+    "analysis/replay_results.json": {
+      "git_blob": "49c10ebd0feff4321038d6d2f993e10edb2d429e",
+      "unchanged_from_baseline": true,
+      "repository_sha256": "e9b8d0f01d1b803a9692cdb11bbaa567728fcc6e43f33c23eebd59a891e690a9"
+    },
+    "src/bikebalance/data/replay_summary.json": {
+      "git_blob": "8b3b87c1e1fb1fa9b127ae6c298ef5e4fb6d75c3",
+      "unchanged_from_baseline": true,
+      "repository_sha256": "be840563cd219f4346977114c2efa8295878fa76f061219ed450f3ef53e9883b"
+    },
+    "src/bikebalance/data/service_demo.json": {
+      "git_blob": "4e6f28f6b54c9b9e0c80ace40ed9cd9be3f01eca",
+      "unchanged_from_baseline": true,
+      "repository_sha256": "291f06ba0a9c4475cccd6f1f2177445b909168e271dabfc166d78d3e2c07d581"
+    },
+    "src/bikebalance/data/final_validation.json": {
+      "git_blob": "44ec778560801ebd6ec676f74cbab69916900481",
+      "unchanged_from_baseline": true,
+      "repository_sha256": "235ea1292b2dbea299587a6474313529aab12168f3fb90a94e09ffa5852ec335"
+    },
+    "src/bikebalance/data/availability_results.json": {
+      "git_blob": "2dd898c95798327ba2569174cf98bffa3b02144a",
+      "unchanged_from_baseline": true,
+      "repository_sha256": "d9dc34fa464a53aaeb6ba7fd449e00c8410ec39b191ee0f8abe60dbfad3842be"
+    }
+  },
+  "credential_history_scan": {
+    "history_blobs_checked": 142,
+    "credential_pattern_findings": []
+  },
+  "repository_pattern_findings": [],
+  "external_link_checks": [
+    {
+      "url": "https://api.citybik.es/v2/",
+      "status": 200,
+      "final": "https://api.citybik.es/v2/"
+    },
+    {
+      "url": "https://assets.ctfassets.net/p6ae3zqfb1e3/3BswRZgQMp0f8XWBLY6T19/60da57a4630102788a127902bfda9888/-External-_Bluebikes_Station_List__updated_08.21.26_.csv",
+      "status": 200,
+      "final": "https://assets.ctfassets.net/p6ae3zqfb1e3/3BswRZgQMp0f8XWBLY6T19/60da57a4630102788a127902bfda9888/-External-_Bluebikes_Station_List__updated_08.21.26_.csv"
+    },
+    {
+      "url": "https://bluebikes.com/data-license-agreement",
+      "status": 200,
+      "final": "https://bluebikes.com/data-license-agreement"
+    },
+    {
+      "url": "https://bluebikes.com/how-it-works/meet-the-ebike",
+      "status": 429,
+      "final": "https://bluebikes.com/how-it-works/meet-the-ebike"
+    },
+    {
+      "url": "https://bluebikes.com/system-data",
+      "status": 200,
+      "final": "https://bluebikes.com/system-data"
+    },
+    {
+      "url": "https://data.cambridgema.gov/api/views/bdjh-g8un",
+      "status": 200,
+      "final": "https://data.cambridgema.gov/api/views/bdjh-g8un"
+    },
+    {
+      "url": "https://data.cambridgema.gov/d/9aey-9g9p",
+      "status": 200,
+      "final": "https://data.cambridgema.gov/Public-Works/Bike-Facilities/9aey-9g9p"
+    },
+    {
+      "url": "https://data.cambridgema.gov/d/bdjh-g8un",
+      "status": 200,
+      "final": "https://data.cambridgema.gov/Transportation/Cambridge-Bluebikes-Data/bdjh-g8un"
+    },
+    {
+      "url": "https://data.citybik.es/",
+      "status": 200,
+      "final": "https://data.citybik.es/"
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy-1.13.1/reference/generated/scipy.optimize.milp.html",
+      "status": 200,
+      "final": "https://docs.scipy.org/doc/scipy-1.13.1/reference/generated/scipy.optimize.milp.html"
+    },
+    {
+      "url": "https://gbfs.bluebikes.com/gbfs/gbfs.json",
+      "status": 200,
+      "final": "https://gbfs.bluebikes.com/gbfs/gbfs.json"
+    },
+    {
+      "url": "https://gbfs.org/documentation/reference/",
+      "status": 403,
+      "final": "https://gbfs.org/documentation/reference/"
+    },
+    {
+      "url": "https://github.com/MobilityData/gbfs/blob/v1.1/gbfs.md",
+      "status": 200,
+      "final": "https://github.com/MobilityData/gbfs/blob/v1.1/gbfs.md"
+    },
+    {
+      "url": "https://github.com/cambridgegis/cambridgegis_data/blob/main/Trans/Street_Centerlines/TRANS_Centerlines.geojson",
+      "status": 200,
+      "final": "https://github.com/cambridgegis/cambridgegis_data/blob/main/Trans/Street_Centerlines/TRANS_Centerlines.geojson"
+    },
+    {
+      "url": "https://github.com/citybikes/analytics/blob/master/collect.py",
+      "status": 200,
+      "final": "https://github.com/citybikes/analytics/blob/master/collect.py"
+    },
+    {
+      "url": "https://github.com/eskerda/pybikes/blob/master/pybikes/gbfs.py",
+      "status": 200,
+      "final": "https://github.com/eskerda/pybikes/blob/master/pybikes/gbfs.py"
+    },
+    {
+      "url": "https://github.com/yunji-seo/ps06",
+      "status": 200,
+      "final": "https://github.com/yunji-seo/ps06"
+    },
+    {
+      "url": "https://help.bluebikes.com/hc/en-us/articles/360035298791-How-to-dock-a-bike",
+      "status": 200,
+      "final": "https://help.bluebikes.com/hc/en-us/articles/360035298791-How-to-dock-a-bike"
+    },
+    {
+      "url": "https://mesonet.agron.iastate.edu/request/download.phtml?network=MA_ASOS",
+      "status": 200,
+      "final": "https://mesonet.agron.iastate.edu/request/download.phtml?network=MA_ASOS"
+    },
+    {
+      "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "status": 200,
+      "final": "https://opendatacommons.org/licenses/odbl/1-0/"
+    },
+    {
+      "url": "https://opendatacommons.org/licenses/pddl/1.0/",
+      "status": 200,
+      "final": "https://opendatacommons.org/licenses/pddl/1-0/"
+    },
+    {
+      "url": "https://registrar.mit.edu/calendar/current-key-dates",
+      "status": 200,
+      "final": "https://registrar.mit.edu/calendar/current-key-dates"
+    },
+    {
+      "url": "https://s3.amazonaws.com/hubway-data/index.html",
+      "status": 200,
+      "final": "https://s3.amazonaws.com/hubway-data/index.html"
+    },
+    {
+      "url": "https://www.cambridgema.gov/departments/transportation/gettingaroundcambridge/bikesincambridge/ecototem",
+      "status": 200,
+      "final": "https://www.cambridgema.gov/departments/transportation/gettingaroundcambridge/bikesincambridge/ecototem"
+    },
+    {
+      "url": "https://www.cambridgema.gov/gis/gisdatadictionary/recreation/recreation_bikefacilities",
+      "status": 200,
+      "final": "https://www.cambridgema.gov/gis/gisdatadictionary/recreation/recreation_bikefacilities"
+    },
+    {
+      "url": "https://www.cambridgema.gov/gis/gisdatadictionary/trans/trans_centerlines",
+      "status": 200,
+      "final": "https://www.cambridgema.gov/gis/gisdatadictionary/trans/trans_centerlines"
+    }
+  ],
+  "visual_checks": [
+    "six dashboard workspaces on port 8547",
+    "desktop and compact layout",
+    "five linked figures/screenshots; historical screenshot labeled superseded"
+  ],
+  "limitations": [
+    "fresh environments used cached registry wheels",
+    "Windows only",
+    "HTTP access restrictions on two references",
+    "bounded credential pattern scan",
+    "earlier exploratory weather/ridge pilot not rerun in full"
+  ]
+}
